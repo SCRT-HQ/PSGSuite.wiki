@@ -8,10 +8,10 @@
 
 # How To Manage...
 
-### Users  
-### Groups  
-### Drive Files  
-### Sheets  
+* ### Users  
+* ### Groups  
+* ### Drive Files  
+* ### Sheets  
 
 ***
 
