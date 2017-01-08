@@ -60,12 +60,13 @@ PARAMETERS
 
 
 ## Updating Users
+* To update existing users, use the _Update-GoogUser_ function:
+
+### Update-GoogUser
+
 
 
 ## Removing Users
-
-
-## Creating Users
 
 
 ***
