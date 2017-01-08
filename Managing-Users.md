@@ -27,33 +27,6 @@ SYNOPSIS
     
 SYNTAX
     New-GoogUser [-PrimaryEmail] <String> [-GivenName] <String> [-FamilyName] <String> [-Password] <String> [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
-    
-PARAMETERS
-    -PrimaryEmail <String>
-        
-    -GivenName <String>
-        
-    -FamilyName <String>
-        
-    -Password <String>
-        
-    -ChangePasswordAtNextLogin <String>
-        
-    -OrgUnitPath <String>
-        
-    -Suspended <String>
-        
-    -IncludeInGlobalAddressList <String>
-        
-    -IPWhitelisted <String>
-        
-    -AccessToken <String>
-        
-    -P12KeyPath <String>
-        
-    -AppEmail <String>
-        
-    -AdminEmail <String>
 ```
 
 
@@ -75,37 +48,7 @@ SYNOPSIS
     Updates an existing Google user
       
 SYNTAX
-    Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <String>] [[-FamilyName] <String>] [[-Password] <String>] [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] 
-    [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
-    
-PARAMETERS
-    -User <String>
-        
-    -PrimaryEmail <String>
-        
-    -GivenName <String>
-        
-    -FamilyName <String>
-        
-    -Password <String>
-        
-    -ChangePasswordAtNextLogin <String>
-        
-    -OrgUnitPath <String>
-        
-    -Suspended <String>
-        
-    -IncludeInGlobalAddressList <String>
-        
-    -IPWhitelisted <String>
-        
-    -AccessToken <String>
-        
-    -P12KeyPath <String>
-        
-    -AppEmail <String>
-        
-    -AdminEmail <String>
+    Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <String>] [[-FamilyName] <String>] [[-Password] <String>] [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
 ```
 
 ## Removing Users
