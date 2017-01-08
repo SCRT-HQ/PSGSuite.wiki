@@ -8,7 +8,7 @@ This section goes into detail on how to manage users, licenses and custom schema
 # User Management
 
 ## Creating Users
-* To create new users, use the _New-GoogUser_ function:
+To create new users, use the _New-GoogUser_ function:
 
 ### New-GoogUser
 * Scope(s) required:
