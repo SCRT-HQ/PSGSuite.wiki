@@ -12,6 +12,10 @@ This section goes into detail on how to manage users, licenses and custom schema
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
+	* PrimaryEmail (user's primary email, must be unique to the domain)
+	* GivenName (user's first name)
+	* FamilyName (user's last name)
+	* Password (user's initial password)
 
 
 ### New-GoogUser
