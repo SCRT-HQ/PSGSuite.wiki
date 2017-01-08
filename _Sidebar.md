@@ -25,7 +25,6 @@
 
 ### API Wrapper Functions
 * Add-GoogDriveACL
-* Add-GoogDriveFileTEST
 * Add-GoogGroupMember
 * Clear-GoogSheet
 * Copy-GoogDriveFile
