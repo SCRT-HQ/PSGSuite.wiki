@@ -1,8 +1,8 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
+* [Initial Setup][initial-setup]
 * [User manual][usermanual]
 
 [home]: https://github.com/nferrell/PSGoogle/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[initial-setup]: https://github.com/nferrell/PSGoogle/wiki/Initial-Setup
 [usermanual]: https://github.com/myproject/wiki/User-manual
