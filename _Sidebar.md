@@ -1,7 +1,7 @@
 # Getting Started
 * [Welcome](https://github.com/nferrell/PSGoogle/wiki/Welcome)
 * [Initial Setup](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup)
-* [Tips & Tricks]()
+* Tips & Tricks
 
 
 ***
