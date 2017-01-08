@@ -85,6 +85,6 @@
 * Update-GoogGroupSettings
 * Update-GoogLicense
 * Update-GoogSheetValue
-* Update-GoogUser
+* [Update-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googuser)
 * Update-GoogUserSchema
 
