@@ -2,8 +2,8 @@ This page walks through how to setup the module prior to using it for the first 
 
 Sections:  
 1. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
-2. Adding API Client Access in Admin Console  
-3. Creating the PSGoogle config file  
+2. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
+3. Creating the PSGoogle Configuration File  
 
 
 ***
@@ -49,3 +49,5 @@ Sections:
 10. Copy / paste the following scopes on the right field for 'One or more API scopes':
 
 [more to come soon!]
+
+### Creating the PSGoogle Configuration File
