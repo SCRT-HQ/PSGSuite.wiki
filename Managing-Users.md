@@ -56,10 +56,6 @@ PARAMETERS
     -AppEmail <String>
         
     -AdminEmail <String>
-
-    -------------------------- EXAMPLE 1 --------------------------
-    
-    PS C:\>New-GoogUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password Password123 -ChangePasswordAtNextLogin True -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList True
 ```
 
 
