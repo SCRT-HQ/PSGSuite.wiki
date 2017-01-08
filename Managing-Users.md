@@ -1,5 +1,5 @@
 # Info
-This section goes into detail on how to manage users using this module.
+This section goes into detail on how to manage users, licenses and custom schemas using this module.
 
 
 ***
