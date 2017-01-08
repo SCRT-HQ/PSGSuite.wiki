@@ -1,4 +1,4 @@
-### Getting Started
+# Getting Started
 * [Home](https://github.com/nferrell/PSGoogle/wiki)
 * [Initial Setup](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup)
 
@@ -6,7 +6,15 @@
 ***
 
 
-# Core Functions
+# Function Help
+
+
+***
+
+
+# Glossary
+
+### Core Functions
 * **Set-PSGoogleConfig**
 * **Get-PSGoogleConfig**
 * Convert-EpochToDate
@@ -15,7 +23,7 @@
 * Get-HTTPStatus
 * Get-MimeType
 
-# API Wrapper Functions
+### API Wrapper Functions
 * Add-GoogDriveACL
 * Add-GoogDriveFileTEST
 * Add-GoogGroupMember
