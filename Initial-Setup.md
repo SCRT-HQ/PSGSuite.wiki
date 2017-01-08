@@ -75,7 +75,7 @@ https://www.googleapis.com/auth/apps.licensing
 ```
 
 
-*Service Account Client Scopes*
+**Service Account Client Scopes**
 * _client type "Service account client" -- i.e. 12385839292300348843453_
 ```
 https://mail.google.com/,
