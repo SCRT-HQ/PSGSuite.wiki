@@ -1,7 +1,7 @@
 # Getting Started
 * [Welcome](https://github.com/nferrell/PSGoogle/wiki/Welcome)
 * [Initial Setup](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup)
-* [Tips & Tricks](https://github.com/nferrell/PSGoogle/wiki/Tips-&-Tricks)
+* [Using With Multiple Computers or Admins](https://github.com/nferrell/PSGoogle/wiki/Using-With-Multiple-Computers-or-Admins)
 
 
 ***
