@@ -3,8 +3,13 @@
 * [Initial Setup](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup)
 
 # Core Functions
-* Set-PSGoogleConfig
-* Get-PSGoogleConfig
+* **Set-PSGoogleConfig**
+* **Get-PSGoogleConfig**
+* Convert-EpochToDate
+* ConvertFrom-Base64String
+* Convert-WebSafeBase64ToNormal
+* Get-HTTPStatus
+* Get-MimeType
 
 # API Wrapper Functions
 * Add-GoogDriveACL
