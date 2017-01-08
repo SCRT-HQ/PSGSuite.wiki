@@ -4,9 +4,6 @@
 * [Using With Multiple Computers or Admins](https://github.com/nferrell/PSGoogle/wiki/Using-With-Multiple-Computers-or-Admins)
 
 
-***
-
-
 # Managing Google...
 
 * [Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users)
@@ -18,8 +15,6 @@
 * Drive
 * Sheets
 * Short URLs
-
-***
 
 
 # Glossary
