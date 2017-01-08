@@ -48,6 +48,44 @@ Sections:
 9. Paste the Client ID in the left field for 'Client Name'
 10. Copy / paste the following scopes on the right field for 'One or more API scopes':
 
-[more to come soon!]
+`OAUTH 2.0 Scopes (client type "Other" -- i.e. 51383842929-dkfdkasdfflklk.apps.googleusercontent.com)
+https://mail.google.com/,
+https://sites.google.com/feeds,
+https://www.googleapis.com/auth/activity,
+https://www.googleapis.com/auth/admin.datatransfer,
+https://www.googleapis.com/auth/admin.directory.customer,
+https://www.googleapis.com/auth/admin.directory.domain,
+https://www.googleapis.com/auth/admin.directory.resource.calendar,
+https://www.googleapis.com/auth/calendar,
+https://www.googleapis.com/auth/classroom.courses,
+https://www.googleapis.com/auth/classroom.guardianlinks.students,
+https://www.googleapis.com/auth/classroom.profile.emails,
+https://www.googleapis.com/auth/classroom.profile.photos,
+https://www.googleapis.com/auth/classroom.rosters,
+https://www.googleapis.com/auth/cloudprint,
+https://www.googleapis.com/auth/drive,
+https://www.googleapis.com/auth/plus.login,
+https://www.googleapis.com/auth/plus.me,
+https://www.googleapis.com/auth/siteverification,
+https://www.google.com/m8/feeds/contacts,
+https://www.googleapis.com/auth/urlshortener,
+https://www.googleapis.com/auth/apps.licensing
+
+
+Service Account Client Scopes (client type "Service account client" -- i.e. 12385839292300348843453)
+https://mail.google.com/,
+https://sites.google.com/feeds,
+https://www.google.com/m8/feeds/contacts,
+https://www.googleapis.com/auth/activity,
+https://www.googleapis.com/auth/calendar,
+https://www.googleapis.com/auth/drive,
+https://www.googleapis.com/auth/gmail.settings.basic,
+https://www.googleapis.com/auth/gmail.settings.sharing,
+https://www.googleapis.com/auth/plus.login,
+https://www.googleapis.com/auth/plus.me,
+https://www.googleapis.com/auth/userinfo.email,
+https://www.googleapis.com/auth/userinfo.profile,
+https://www.googleapis.com/auth/urlshortener,
+https://www.googleapis.com/auth/apps.licensing`
 
 ### Creating the PSGoogle Configuration File
