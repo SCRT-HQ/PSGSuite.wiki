@@ -1,7 +1,3 @@
-## Table of Contents
-* [Home][home]
-* [Initial Setup][initial-setup]
-* [User manual][usermanual]
-
-[home]: https://github.com/nferrell/PSGoogle/wiki
-[initial-setup]: https://github.com/nferrell/PSGoogle/wiki/Initial-Setup
+# Getting Started
+* [Home](https://github.com/nferrell/PSGoogle/wiki)
+* [Initial Setup](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup)
