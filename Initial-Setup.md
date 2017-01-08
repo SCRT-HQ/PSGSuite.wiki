@@ -48,7 +48,8 @@ Sections:
 9. Paste the Client ID in the left field for 'Client Name'
 10. Copy / paste the following scopes on the right field for 'One or more API scopes':
 
-`OAUTH 2.0 Scopes (client type "Other" -- i.e. 51383842929-dkfdkasdfflklk.apps.googleusercontent.com)
+```
+OAUTH 2.0 Scopes (client type "Other" -- i.e. 51383842929-dkfdkasdfflklk.apps.googleusercontent.com)
 https://mail.google.com/,
 https://sites.google.com/feeds,
 https://www.googleapis.com/auth/activity,
@@ -86,6 +87,7 @@ https://www.googleapis.com/auth/plus.me,
 https://www.googleapis.com/auth/userinfo.email,
 https://www.googleapis.com/auth/userinfo.profile,
 https://www.googleapis.com/auth/urlshortener,
-https://www.googleapis.com/auth/apps.licensing`
+https://www.googleapis.com/auth/apps.licensing
+```
 
 ### Creating the PSGoogle Configuration File
