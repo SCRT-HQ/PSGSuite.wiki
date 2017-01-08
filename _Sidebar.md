@@ -73,7 +73,7 @@
 * New-GoogOrganizationalUnit
 * New-GoogSheet
 * New-GoogShortURL
-* New-GoogUser
+* [New-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#new-googuser)
 * New-GoogUserSchema
 * Remove-GoogGmailMessage
 * Remove-GoogGroupMember
