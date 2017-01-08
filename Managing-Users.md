@@ -12,7 +12,8 @@ This section goes into detail on how to manage users, licenses and custom schema
 
 ### New-GoogUser
 
-_Example_
+_Examples_  
+`New-GoogUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password Password123
 `New-GoogUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password Password123 -ChangePasswordAtNextLogin True -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList True`
 
 _Help Contents_
