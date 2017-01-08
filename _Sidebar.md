@@ -8,7 +8,7 @@
 
 # Managing...
 
-* Users
+* [Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users)
 * Groups
 * Drive Files
 * Sheets
