@@ -6,12 +6,12 @@
 ***
 
 
-# How To Manage...
+# Managing...
 
-* ### Users  
-* ### Groups  
-* ### Drive Files  
-* ### Sheets  
+* Users
+* Groups
+* Drive Files
+* Sheets
 
 ***
 
