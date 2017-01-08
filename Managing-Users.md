@@ -64,7 +64,14 @@ PARAMETERS
 
 ### Update-GoogUser
 
+_Examples_  
+* `Update-GoogUser -User john.smith@domain.com -PrimaryEmail johnathan.smith@domain.com -GivenName Johnathan -Suspended False`
 
+
+_Help Contents_
+```
+dddddd
+```
 
 ## Removing Users
 
