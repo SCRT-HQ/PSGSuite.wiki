@@ -7,6 +7,58 @@
 * Get-PSGoogleConfig
 
 # API Wrapper Functions
-* 
-* 
+* Add-GoogDriveACL
+* Add-GoogDriveFileTEST
+* Add-GoogGroupMember
+* Clear-GoogSheet
+* Copy-GoogDriveFile
+* Copy-GoogSheet
+* Get-GoogCalendarEventList
+* Get-GoogCalendarResourceList
+* Get-GoogDriveACLList
+* Get-GoogDriveFile
+* Get-GoogDriveFileInfo
+* Get-GoogDriveFileList
+* Get-GoogGmailFilterList
+* Get-GoogGmailLabelList
+* Get-GoogGmailMessageInfo
+* Get-GoogGmailMessageList
+* Get-GoogGmailSettings
+* Get-GoogGroupList
+* Get-GoogGroupMemberList
+* Get-GoogGroupSettings
+* Get-GoogLicenseInfo
+* Get-GoogLicenseList
+* Get-GoogOrgUnitList
+* Get-GoogSheetInfo
+* Get-GoogShortURLInfo
+* Get-GoogShortURLList
+* Get-GoogToken
+* Get-GoogUser
+* Get-GoogUserList
+* Get-GoogUserPhoto
+* Get-GoogUserSchemaInfo
+* Get-GoogUserSchemaList
+* Import-GoogSheet
+* New-GoogCalendarEvent
+* New-GoogCalendarResource
+* New-GoogDriveFile
+* New-GoogGroup
+* New-GoogOrganizationalUnit
+* New-GoogSheet
+* New-GoogShortURL
+* New-GoogUser
+* New-GoogUserSchema
+* Remove-GoogGmailMessage
+* Remove-GoogGroupMember
+* Remove-GoogLicense
+* Remove-GoogUserSchema
+* Set-GoogLicense
+* Update-GoogCalendarResource
+* Update-GoogDriveFile
+* Update-GoogGroupSettings
+* Update-GoogLicense
+* Update-GoogSheetValue
+* Update-GoogUser
+* Update-GoogUserSchema
 
