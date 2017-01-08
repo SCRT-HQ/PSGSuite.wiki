@@ -8,7 +8,11 @@ This section goes into detail on how to manage users, licenses and custom schema
 # User Management
 
 ## Creating Users
-* To create new users, use the _New-GoogUser_ function:
+* To create new users, use the _New-GoogUser_ function.
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+
 
 ### New-GoogUser
 
