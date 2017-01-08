@@ -71,11 +71,12 @@ https://www.googleapis.com/auth/plus.me,
 https://www.googleapis.com/auth/siteverification,
 https://www.google.com/m8/feeds/contacts,
 https://www.googleapis.com/auth/urlshortener,
-https://www.googleapis.com/auth/apps.licensing
+https://www.googleapis.com/auth/apps.licensing```
 
 
-Service Account Client Scopes (client type "Service account client" -- i.e. 12385839292300348843453)
-https://mail.google.com/,
+*Service Account Client Scopes*
+* _client type "Service account client" -- i.e. 12385839292300348843453_
+```https://mail.google.com/,
 https://sites.google.com/feeds,
 https://www.google.com/m8/feeds/contacts,
 https://www.googleapis.com/auth/activity,
