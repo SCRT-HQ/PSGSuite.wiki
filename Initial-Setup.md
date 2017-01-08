@@ -48,8 +48,9 @@ Sections:
 9. Paste the Client ID in the left field for 'Client Name'
 10. Copy / paste the following scopes on the right field for 'One or more API scopes':
 
+**OAUTH 2.0 Scopes**
+* _client type "Other" -- i.e. 51383842929-dkfdkasdfflklk.apps.googleusercontent.com_
 ```
-OAUTH 2.0 Scopes (client type "Other" -- i.e. 51383842929-dkfdkasdfflklk.apps.googleusercontent.com)
 https://mail.google.com/,
 https://sites.google.com/feeds,
 https://www.googleapis.com/auth/activity,
