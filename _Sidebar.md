@@ -17,6 +17,7 @@
 ### Core Functions
 * **Set-PSGoogleConfig**
 * **Get-PSGoogleConfig**
+* **Get-GoogToken**
 * Convert-EpochToDate
 * ConvertFrom-Base64String
 * Convert-WebSafeBase64ToNormal
@@ -49,7 +50,6 @@
 * Get-GoogSheetInfo
 * Get-GoogShortURLInfo
 * Get-GoogShortURLList
-* Get-GoogToken
 * Get-GoogUser
 * Get-GoogUserList
 * Get-GoogUserPhoto
