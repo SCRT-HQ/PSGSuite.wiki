@@ -27,7 +27,7 @@ SYNTAX
     
     
 DESCRIPTION
-    Create a new Google user, allowing for full property setting on cration
+    Create a new Google user, allowing for full property setting on creation
     
 
 PARAMETERS
