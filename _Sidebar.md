@@ -1,7 +1,7 @@
 # Getting Started
-* [Home](https://github.com/nferrell/PSGoogle/wiki)
+* [Welcome](https://github.com/nferrell/PSGoogle/wiki/Welcome)
 * [Initial Setup](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup)
-* 
+* Managing PSGoogle Config's
 
 
 ***
