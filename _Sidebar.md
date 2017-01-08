@@ -1,17 +1,23 @@
 # Getting Started
 * [Home](https://github.com/nferrell/PSGoogle/wiki)
 * [Initial Setup](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup)
+* 
 
 
 ***
 
 
-# Managing...
+# Managing Google...
 
 * [Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users)
 * Groups
-* Drive Files
+* Organizational Units
+* Calendar Events
+* Calendar Resources
+* Gmail
+* Drive
 * Sheets
+* Short URLs
 
 ***
 
