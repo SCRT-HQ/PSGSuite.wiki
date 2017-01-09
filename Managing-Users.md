@@ -3,6 +3,7 @@ This section goes into detail on how to manage users, licenses and custom schema
 
 * [User Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#user-management)
     * [Getting User Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-info)
+    * [Getting User Photos](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-photos)
     * [Listing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#listing-users)
     * [Creating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-users)
     * [Updating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-users)
@@ -43,6 +44,25 @@ _Examples_
 _Syntax_
 ```
 Get-GoogUser [-User] <string> [-Projection {Basic | Custom | Full}] [-CustomFieldMask <string>] [-ViewType {Admin_View | Domain_Public}] [-Fields <string[]>] [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+```
+
+
+## Getting User Photos
+To get a user's photo, use the _Get-GoogUserPhoto_ function:
+
+### Get-GoogUserPhoto
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+        * https://www.googleapis.com/auth/admin.directory.user.readonly
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+
+_Examples_  
+* `Get-GoogUserPhoto john.smith@domain.com`
+
+_Syntax_
+```
+Get-GoogUserPhoto [-User] <string> [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
 ```
 
 
