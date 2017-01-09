@@ -67,7 +67,7 @@ Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <Strin
 
 
 ## Removing Users
-To update existing users, use the _Update-GoogUser_ function:
+To remove users, use the _Remove-GoogUser_ function:
 
 ### Remove-GoogUser
 * Scope(s) required:
@@ -83,6 +83,27 @@ _Examples_
 _Syntax_
 ```
 Remove-GoogUser [-User] <String> [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
+
+## Restoring Users
+To undelete users, use the _Restore-GoogUser_ function:
+
+### Restore-GoogUser
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+        * OrgUnitPath (the Org Unit path to restore the user to)
+
+_Examples_  
+* `Restore-GoogUser -User john.smith@domain.com -OrgUnitPath "/Users" -WhatIf`
+* `Restore-GoogUser -User john.smith@domain.com -OrgUnitPath "/Users" -Confirm:$false`
+
+
+_Syntax_
+```
+Restore-GoogUser [-User] <String> [-OrgUnitPath] <String> [-AccessToken <String>] [-P12KeyPath <String>] [-AppEmail <String>] [-AdminEmail <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 
