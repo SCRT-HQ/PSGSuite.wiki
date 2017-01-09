@@ -49,8 +49,8 @@
 * Get-GoogGroupList
 * Get-GoogGroupMemberList
 * Get-GoogGroupSettings
-* Get-GoogLicenseInfo
-* Get-GoogLicenseList
+* [Get-GoogLicenseInfo](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googlicenseinfo)
+* [Get-GoogLicenseList](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googlicenselist)
 * Get-GoogOrgUnitList
 * Get-GoogSheetInfo
 * Get-GoogShortURLInfo
@@ -72,13 +72,13 @@
 * New-GoogUserSchema
 * Remove-GoogGmailMessage
 * Remove-GoogGroupMember
-* Remove-GoogLicense
+* [Remove-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googlicense)
 * Remove-GoogUserSchema
-* Set-GoogLicense
+* [Set-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#set-googlicense)
 * Update-GoogCalendarResource
 * Update-GoogDriveFile
 * Update-GoogGroupSettings
-* Update-GoogLicense
+* [Update-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googlicense)
 * Update-GoogSheetValue
 * [Update-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googuser)
 * Update-GoogUserSchema
