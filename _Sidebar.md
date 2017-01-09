@@ -20,9 +20,10 @@
 # Glossary
 
 ### Core Functions
-* **Set-PSGoogleConfig**
-* **Get-PSGoogleConfig**
-* **Get-GoogToken**
+* Set-PSGoogleConfig
+* Get-PSGoogleConfig
+* Get-GoogToken
+* Revoke-GoogToken
 * Convert-EpochToDate
 * ConvertFrom-Base64String
 * Convert-WebSafeBase64ToNormal
