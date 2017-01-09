@@ -64,9 +64,7 @@ _Examples_
 
 _Syntax_
 ```
-Get-GoogUserList [-PageSize <Int32>] [-OrderBy <String>] [-SortOrder <String>] [-Query <String[]>] [-P12KeyPath <String>] [-AppEmail <String>] [-AdminEmail <String>] [-CustomerID <String>] [-Domain <String>] [-Preference <String>] [<CommonParameters>]
-    
-Get-GoogUserList [-PageSize <Int32>] [-OrderBy <String>] [-SortOrder <String>] [-Query <String[]>] [-AccessToken <String>] [-CustomerID <String>] [-Domain <String>] [-Preference <String>] [<CommonParameters>]
+Get-GoogUserList [[-Query] <String[]>] [[-PageSize] <Int32>] [[-OrderBy] <String>] [[-SortOrder] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [[-CustomerID] <String>] [[-Domain] <String>] [[-Preference] <String>] [<CommonParameters>]
 ```
 
 
