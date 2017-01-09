@@ -1,6 +1,15 @@
 # Info
 This section goes into detail on how to manage users, licenses and custom schemas using this module.
 
+* [User Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#user-management)
+    * [Creating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-users)
+        * [New-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#new-googuser)
+    * [Updating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-users)
+        * [Update-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googuser)
+    * [Removing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-users)
+        * [Remove-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googuser)
+* [License Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#license-management)
+* [Custom Schema Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#custom-schema-management)
 
 ***
 
@@ -54,7 +63,7 @@ Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <Strin
 ***
 
 
-# User License Management
+# License Management
 
 ## Creating Users
 
