@@ -74,6 +74,7 @@
 * Remove-GoogGroupMember
 * [Remove-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googlicense)
 * [Remove-GoogUserSchema](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googuserschema)
+* [Restore-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#restore-googuser)
 * [Set-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#set-googlicense)
 * Update-GoogCalendarResource
 * Update-GoogDriveFile
