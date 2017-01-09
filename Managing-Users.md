@@ -66,7 +66,7 @@ Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <Strin
 
 # License Management
 
-## Get License Info
+## Getting License Info
 To get license info, use the _Get-GoogLicenseInfo_ function:
 
 ### Get-GoogLicenseInfo
@@ -90,8 +90,8 @@ Get-GoogLicenseInfo -User <string> -License {Google-Apps-Unlimited | Google-Apps
 ```
 
 
-## Title
-To _verb_ licenses, use the _Get-GoogLicenseList_ function:
+## Getting License List
+To get a list of all licenses in the domain, use the _Get-GoogLicenseList_ function:
 
 ### Get-GoogLicenseList
 * Scope(s) required:
@@ -108,8 +108,8 @@ _Syntax_
 ```
 
 
-## Title
-To _verb_ licenses, use the _Remove-GoogLicense_ function:
+## Removing Licenses
+To remove licenses, use the _Remove-GoogLicense_ function:
 
 ### Remove-GoogLicense
 * Scope(s) required:
@@ -126,8 +126,8 @@ _Syntax_
 ```
 
 
-## Title
-To _verb_ licenses, use the _Set-GoogLicense_ function:
+## Setting Licenses
+To set licenses, use the _Set-GoogLicense_ function:
 
 ### Set-GoogLicense
 * Scope(s) required:
@@ -144,8 +144,8 @@ _Syntax_
 ```
 
 
-## Title
-To _verb_ licenses, use the _Update-GoogLicense_ function:
+## Updating Licenses
+To update licenses, use the _Update-GoogLicense_ function:
 
 ### Update-GoogLicense
 * Scope(s) required:
@@ -167,4 +167,91 @@ _Syntax_
 
 # Custom Schema Management
 
-## Creating Users
+## Getting Custom Schema Info
+To get info about a specific custom schema, use the _Get-GoogUserSchemaInfo_ function:
+
+### Get-GoogUserSchemaInfo
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must)
+
+_Examples_  
+* `Get-GoogUserSchemaInfo `
+
+_Syntax_
+```
+
+```
+
+
+## Listing Custom Schemas
+To list all custom schemas, use the _Get-GoogUserSchemaList_ function:
+
+### Get-GoogUserSchemaList
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must)
+
+_Examples_  
+* `Get-GoogUserSchemaList `
+
+_Syntax_
+```
+
+```
+
+
+## Creating Custom Schemas
+To create custom schemas, use the _New-GoogUserSchema_ function:
+
+### New-GoogUserSchema
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must)
+
+_Examples_  
+* `New-GoogUserSchema `
+
+_Syntax_
+```
+
+```
+
+
+## Removing Custom Schemas
+To remove custom schemas, use the _Remove-GoogUserSchema_ function:
+
+### Remove-GoogUserSchema
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must)
+
+_Examples_  
+* `Remove-GoogUserSchema `
+
+_Syntax_
+```
+
+```
+
+
+## Updating Custom Schemas
+To update custom schemas, use the _Update-GoogUserSchema_ function:
+
+### Update-GoogUserSchema
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must)
+
+_Examples_  
+* `Update-GoogUserSchema `
+
+_Syntax_
+```
+
+```
