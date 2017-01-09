@@ -55,8 +55,8 @@
 * Get-GoogSheetInfo
 * Get-GoogShortURLInfo
 * Get-GoogShortURLList
-* Get-GoogUser
-* Get-GoogUserList
+* [Get-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuser)
+* [Get-GoogUserList](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuserlist)
 * Get-GoogUserPhoto
 * [Get-GoogUserSchemaInfo](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuserschemainfo)
 * [Get-GoogUserSchemaList](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuserschemalist)
