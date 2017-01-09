@@ -1,9 +1,8 @@
 This page walks through how to setup the module prior to using it for the first time.
 
-Sections:  
-1. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
-2. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
-3. [Creating the PSGoogle Configuration File](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#creating-the-psgoogle-configuration-file)  
+    1. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
+    2. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
+    3. [Creating the PSGoogle Configuration File](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#creating-the-psgoogle-configuration-file)  
 
 
 ***
