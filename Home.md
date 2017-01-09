@@ -3,9 +3,14 @@ Powershell module wrapping Google Apps API calls in handy functions. Authenticat
 
 ## Prerequisites
 In order to use this module, you'll need to have the following:
-  * Service Account Key created and downloaded as **a P12 key file**.
-  * API Client access allowed for the Service Account that will be used towards the API scopes that you intend to utilize
-  * Domain-Wide Delegation enabled for the service account
+* Service Account Key created and downloaded as **a P12 key file**.
+* API Client access allowed for the Service Account that will be used towards the API scopes that you intend to utilize
+* Domain-Wide Delegation enabled for the service account
+
+## Tips & Tricks
+* All functions support pre-acquired Access Tokens (using the _AccessToken_ parameter).
+    * This is useful if you have a lot of recurring commands that leverage the same admin and scope(s) so you do not overrun the user API call quota, i.e. pulling info for a large set of emails in a user's inbox.
+    * If the access token is not pre-acquired, then the _P12KeyPath_, _AppEmail_, _AdminEmail_, _CustomerID_, and _Domain_ parameters will default to reading from the PSGoogle config file.
 
 ## Credits
 Handling the Service Account OAuth procedure in Powershell:
