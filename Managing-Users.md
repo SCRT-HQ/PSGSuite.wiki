@@ -66,6 +66,22 @@ Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <Strin
 
 
 ## Removing Users
+To update existing users, use the _Update-GoogUser_ function:
+
+### Remove-GoogUser
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+
+_Examples_  
+* `Update-GoogUser -User john.smith@domain.com -PrimaryEmail johnathan.smith@domain.com -GivenName Johnathan -Suspended False`
+
+
+_Syntax_
+```
+Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <String>] [[-FamilyName] <String>] [[-Password] <String>] [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
+```
 
 
 ***
