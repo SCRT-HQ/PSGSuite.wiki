@@ -10,7 +10,7 @@ In order to use this module, you'll need to have the following:
 ## Tips & Tricks
 * All functions support pre-acquired Access Tokens (using the _AccessToken_ parameter).
     * This is useful if you have a lot of recurring commands that leverage the same admin and scope(s) so you do not overrun the user API call quota, i.e. pulling info for a large set of emails in a user's inbox.
-    * If the access token is not pre-acquired, then the _P12KeyPath_, _AppEmail_, _AdminEmail_, _CustomerID_, and _Domain_ parameters will default to reading from the PSGoogle config file.
+    * If the access token is not pre-acquired, then the _P12KeyPath_, _AppEmail_, _AdminEmail_, _CustomerID_, and _Domain_ parameters will default to reading from the PSGoogle config file (these can also be named in each function call, if preferred).
 
 ## Credits
 Handling the Service Account OAuth procedure in Powershell:
