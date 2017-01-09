@@ -2,12 +2,14 @@
 This section goes into detail on how to manage users, licenses and custom schemas using this module.
 
 * [User Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#user-management)
+    * [Getting User Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-info)
+    * [Getting User List](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-list)
     * [Creating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-users)
     * [Updating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-users)
     * [Removing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-users)
     * [Restoring Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#restoring-users)
 * [License Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#license-management)
-    * [Getting License Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-ingo)
+    * [Getting License Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-info)
     * [Getting License List](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-list)
     * [Removing Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-licenses)
     * [Setting Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#setting-licenses)
@@ -23,6 +25,50 @@ This section goes into detail on how to manage users, licenses and custom schema
 
 
 # User Management
+
+## Getting User Info
+To get user info, use the _Get-GoogUser_ function:
+
+### Get-GoogUser
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+        * https://www.googleapis.com/auth/admin.directory.user.readonly
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+
+_Examples_  
+* `Get-GoogUser -User john.smith@domain.com -Projection Full -ViewType Admin_View`
+* `Get-GoogUser john.smith@domain.com`
+
+_Syntax_
+```
+Get-GoogUser [-User] <string> [-Projection {Basic | Custom | Full}] [-CustomFieldMask <string>] [-ViewType {Admin_View | Domain_Public}] [-Fields <string[]>] [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+```
+
+
+## Getting User List
+To get a list of all users in the domain or in a specific organizational unit, use the _Get-GoogUserList_ function:
+
+### Get-GoogUserList
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+        * https://www.googleapis.com/auth/admin.directory.user.readonly
+* Mandatory parameters:
+	* _None_
+
+_Examples_  
+* `Get-GoogUserList -Verbose`
+* `Get-GoogUserList -Query "orgUnitPath='/Users/New Hires'" -Verbose`
+* `Get-GoogUserList -MaxResults 300 -Query "orgUnitPath=/Users","email=john.smith@domain.com" -Verbose`
+
+
+_Syntax_
+```
+Get-GoogUserList [-PageSize <Int32>] [-OrderBy <String>] [-SortOrder <String>] [-Query <String[]>] [-P12KeyPath <String>] [-AppEmail <String>] [-AdminEmail <String>] [-CustomerID <String>] [-Domain <String>] [-Preference <String>] [<CommonParameters>]
+    
+Get-GoogUserList [-PageSize <Int32>] [-OrderBy <String>] [-SortOrder <String>] [-Query <String[]>] [-AccessToken <String>] [-CustomerID <String>] [-Domain <String>] [-Preference <String>] [<CommonParameters>]
+```
+
 
 ## Creating Users
 To create new users, use the _New-GoogUser_ function:
