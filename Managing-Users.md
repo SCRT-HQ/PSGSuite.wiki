@@ -59,7 +59,7 @@ To get a list of all users in the domain or in a specific organizational unit, u
 _Examples_  
 * `Get-GoogUserList -Verbose`
 * `Get-GoogUserList -Query "orgUnitPath='/Users/New Hires'" -Verbose`
-* `Get-GoogUserList -MaxResults 300 -Query "orgUnitPath=/Users","email=john.smith@domain.com" -Verbose`
+* `Get-GoogUserList -MaxResults 300 -Query "orgUnitPath='/Users'","email=john.smith@domain.com" -Verbose`
 
 
 _Syntax_
