@@ -57,6 +57,7 @@ _Syntax_
 Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <String>] [[-FamilyName] <String>] [[-Password] <String>] [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
 ```
 
+
 ## Removing Users
 
 
@@ -65,7 +66,100 @@ Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <Strin
 
 # License Management
 
-## Creating Users
+## Get License Info
+To get license info, use the _Get-GoogLicenseInfo_ function:
+
+### Get-GoogLicenseInfo
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+        * Either of the following:
+            * CheckAllLicenseTypes (checks each license type and returns what's currently assigned to the user)
+            * License <type> (checks for a specific license, returning that license info if so)
+
+_Examples_  
+* `Get-GoogLicenseInfo -User john.smith@domain.com -CheckAllLicenseTypes`
+* `Get-GoogLicenseInfo -User john.smith@domain.com -License Google-Vault-Former-Employee`
+
+_Syntax_
+```
+Get-GoogLicenseInfo -User <string> -CheckAllLicenseTypes [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+
+Get-GoogLicenseInfo -User <string> -License {Google-Apps-Unlimited | Google-Apps-For-Business | Google-Apps-For-Postini | Google-Apps-Lite | Google-Drive-storage-20GB | Google-Drive-storage-50GB | Google-Drive-storage-200GB | Google-Drive-storage-400GB | Google-Drive-storage-1TB | Google-Drive-storage-2TB | Google-Drive-storage-4TB | Google-Drive-storage-8TB | Google-Drive-storage-16TB | Google-Vault | Google-Vault-Former-Employee} [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+```
+
+
+## Title
+To _verb_ licenses, use the _Get-GoogLicenseList_ function:
+
+### Get-GoogLicenseList
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+
+_Examples_  
+* `Get-GoogLicenseList `
+
+_Syntax_
+```
+
+```
+
+
+## Title
+To _verb_ licenses, use the _Remove-GoogLicense_ function:
+
+### Remove-GoogLicense
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+
+_Examples_  
+* `Remove-GoogLicense `
+
+_Syntax_
+```
+
+```
+
+
+## Title
+To _verb_ licenses, use the _Set-GoogLicense_ function:
+
+### Set-GoogLicense
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+
+_Examples_  
+* `Set-GoogLicense `
+
+_Syntax_
+```
+
+```
+
+
+## Title
+To _verb_ licenses, use the _Update-GoogLicense_ function:
+
+### Update-GoogLicense
+* Scope(s) required:
+	* https://www.googleapis.com/auth/admin.directory.user
+* Mandatory parameters:
+	* User (must be the primary email address of an existing user in the domain)
+
+_Examples_  
+* `Update-GoogLicense `
+
+_Syntax_
+```
+
+```
 
 
 ***
