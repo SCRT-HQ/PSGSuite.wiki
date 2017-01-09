@@ -10,6 +10,16 @@ This section goes into detail on how to manage users, licenses and custom schema
         * [Remove-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googuser)
 * [License Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#license-management)
 * [Custom Schema Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#custom-schema-management)
+    * [Getting Custom Schema Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-custom-schema-info)
+        * [Get-GoogUserSchemaInfo](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuserschemainfo)
+    * [Getting Custom Schema List](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-custom-schema-list)
+        * [Get-GoogUserSchemaList](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuserschemalist)
+    * [Creating Custom Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-custom-schemas)
+        * [New-GoogUserSchema](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#new-googuserschema)
+    * [Removing Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-schemas)
+        * [Remove-GoogUserSchema](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googuserschema)
+    * [Updating Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-schemas)
+        * [Update-GoogUserSchema](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googuserschema)
 
 ***
 
