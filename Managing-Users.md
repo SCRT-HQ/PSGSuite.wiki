@@ -3,20 +3,20 @@ This section goes into detail on how to manage users, licenses and custom schema
 
 * [User Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#user-management)
     * [Getting User Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-info)
-    * [Getting User List](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-list)
+    * [Listing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#listing-users)
     * [Creating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-users)
     * [Updating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-users)
     * [Removing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-users)
     * [Restoring Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#restoring-users)
 * [License Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#license-management)
     * [Getting License Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-info)
-    * [Getting License List](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-list)
+    * [Listing Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#listing-licenses)
     * [Removing Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-licenses)
     * [Setting Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#setting-licenses)
     * [Updating Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-license)
 * [Custom Schema Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#custom-schema-management)
     * [Getting Custom Schema Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-custom-schema-info)
-    * [Getting Custom Schema List](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-custom-schema-list)
+    * [Listing Custom Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#listing-custom-schemas)
     * [Creating Custom Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-custom-schemas)
     * [Removing Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-schemas)
     * [Updating Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-schemas)
@@ -46,8 +46,8 @@ Get-GoogUser [-User] <string> [-Projection {Basic | Custom | Full}] [-CustomFiel
 ```
 
 
-## Getting User List
-To get a list of all users in the domain or in a specific organizational unit, use the _Get-GoogUserList_ function:
+## Listing Users
+To list all users in the domain or in a specific organizational unit, use the _Get-GoogUserList_ function:
 
 ### Get-GoogUserList
 * Scope(s) required:
@@ -180,8 +180,8 @@ Get-GoogLicenseInfo -User <string> -License {Google-Apps-Unlimited | Google-Apps
 ```
 
 
-## Getting License List
-To get a list of all licenses in the domain, use the _Get-GoogLicenseList_ function:
+## Listing Licenses
+To list all licenses in the domain, use the _Get-GoogLicenseList_ function:
 
 ### Get-GoogLicenseList
 * Scope(s) required:
