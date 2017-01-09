@@ -29,7 +29,7 @@ This section goes into detail on how to manage users, licenses and custom schema
 
 ## Getting User Info
 ### Get-GoogUser
-_This function pulls info for a specific user, including orgUnitPath, aliases, etc._
+_This function pulls info for a specific user, including orgUnitPath, aliases, custom schema values, etc._
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
         * https://www.googleapis.com/auth/admin.directory.user.readonly
