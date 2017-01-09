@@ -5,6 +5,7 @@ This section goes into detail on how to manage users, licenses and custom schema
     * [Creating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-users)
     * [Updating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-users)
     * [Removing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-users)
+    * [Restoring Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#restoring-users)
 * [License Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#license-management)
     * [Getting License Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-ingo)
     * [Getting License List](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-list)
@@ -75,12 +76,13 @@ To update existing users, use the _Update-GoogUser_ function:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Update-GoogUser -User john.smith@domain.com -PrimaryEmail johnathan.smith@domain.com -GivenName Johnathan -Suspended False`
+* `Remove-GoogUser -User john.smith@domain.com -WhatIf`
+* `Remove-GoogUser -User john.smith@domain.com -Confirm:$false`
 
 
 _Syntax_
 ```
-Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <String>] [[-FamilyName] <String>] [[-Password] <String>] [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
+Remove-GoogUser [-User] <String> [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 
