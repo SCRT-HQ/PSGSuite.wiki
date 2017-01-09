@@ -58,8 +58,8 @@
 * Get-GoogUser
 * Get-GoogUserList
 * Get-GoogUserPhoto
-* Get-GoogUserSchemaInfo
-* Get-GoogUserSchemaList
+* [Get-GoogUserSchemaInfo](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuserschemainfo)
+* [Get-GoogUserSchemaList](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#get-googuserschemalist)
 * Import-GoogSheet
 * New-GoogCalendarEvent
 * New-GoogCalendarResource
@@ -69,11 +69,11 @@
 * New-GoogSheet
 * New-GoogShortURL
 * [New-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#new-googuser)
-* New-GoogUserSchema
+* [New-GoogUserSchema](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#new-googuserschema)
 * Remove-GoogGmailMessage
 * Remove-GoogGroupMember
 * [Remove-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googlicense)
-* Remove-GoogUserSchema
+* [Remove-GoogUserSchema](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#remove-googuserschema)
 * [Set-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#set-googlicense)
 * Update-GoogCalendarResource
 * Update-GoogDriveFile
@@ -81,5 +81,5 @@
 * [Update-GoogLicense](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googlicense)
 * Update-GoogSheetValue
 * [Update-GoogUser](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googuser)
-* Update-GoogUserSchema
+* [Update-GoogUserSchema](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#update-googuserschema)
 
