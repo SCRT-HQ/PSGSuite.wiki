@@ -12,76 +12,60 @@ This page walks through how to setup the module prior to using it for the first 
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
 2. Create a new project (or choose an existing one to use)
 3. Under API Manager >> Credentials, select the "OAuth Consent Screen" tab
-4. In the "Product name shown to users" field, enter a product name (i.e. PSGoogle), then click Save
-5. Under API Manager >> Library, choose the API's that you'd like to access via Powershell. Some essentials are...
-  * **Admin SDK** (Anything user, group, directory related -- HIGHLY recommend!)
-  * Apps Activity API (Drive file activity reports)
-  * Contacts API (Google Contact management)
-  * **Drive API** (Drive file management -- HIGHLY recommend)
-  * Enterprise License Manager API (user license management API)
-  * Gmail API (Gmail management)
-  * **Calendar API** (Google Calendar management -- HIGHLY recommend)
-  * Google+ API (Google+ management)
-  * **Groups Settings API** (for more granular Groups Settings management -- HIGHLY recommend)
-6. Under Credentials, click the blue **Create credentials** drop-down (again), then select Service Account Key
-7. On the Service Account drop down, create a new Service Account or choose a previously existing one
+4. In the "Product name shown to users" field, enter a product name (i.e. PSGoogle), then click Save. You will be taken back to the main Credentials tab.
+5. Under API Manager >> Credentials, click the blue **Create credentials** drop-down, then select Service Account Key
+6. On the Service Account drop down, create a new Service Account or choose a previously existing one
   * If creating a new Service Account, choose a memorable name and appropriate role in the project.
+7. Set the Service Account Role to Owner.
 8. **Select P12 for the key type**
-9. Click the blue **Create** button to initiate the download of your P12 key file. Once created, you will be taken back to the Credentials page.
+9. Click the blue **Create** button to create the service account key and download the P12 key file. Once done, you will be taken back to the Credentials page.
   * **Save your P12 key file somewhere safe and treat it like a password -- Do not give this to anyone!!**
 10. On the mid-right side of the credentials page, click 'Manage service accounts'
 11. Click the menu icon on the far right next to the chosen/newly created service account, then select 'Edit'
 12. Check the box to enable 'Enable Google Apps Domain-wide Delegation', then click Save
-13. **Keep the Developer's Console open on the API Manager >> Credentials tab while you move on to the next section!**
+13. Under API Manager >> Library, choose the API's that you'd like to access via Powershell. Here are all the API's that this module uses so far:
+  * Admin SDK
+  * Apps Activity API
+  * Contacts API
+  * Enterprise License Manager API
+  * Gmail API
+  * Google Calendar API
+  * Google Drive API
+  * Google Sheets API
+  * Google+ API (Coming soon)
+  * Groups Settings API
+  * URL Shortener API
 
 
 ### Adding API Client Access in Admin Console
-1. Open a new tab the [Google Admin Console](https://admin.google.com/)
-2. Go to the Security section
+1. Open a new tab or window to the [Google Admin Console](https://admin.google.com/)
+2. Go to Security
 3. Expand 'Advanced Settings'
 4. Click 'Manage API client access'
 5. Open your Developer's Console tab back up to the API Manager >> Credentials tab
-6. Under OAuth 2.0 client IDs, find the Service Account associated with your OAuth 2.0. It will be named 'Client for [service account name]' and have a type of 'Service account client'
-7. Click the Service Account Client name to open up the details
-8. Copy the Client ID, then switch tabs back to the Admin Console
+6. Under OAuth 2.0 client IDs, find the OAuth 2.0 client for your service account. It will be named 'Client for [service account name]' and have a type of 'Service account client'
+7. Find the Client ID listed on the credentials page. It should look like a long string of numbers, i.e. '11738838218296787661322'
+8. Copy the Client ID, then switch back to the Admin Console
 9. Paste the Client ID in the left field for 'Client Name'
 10. Copy / paste the following scopes on the right field for 'One or more API scopes':
 
-**OAUTH 2.0 Scopes**
-* _client type "Other" -- i.e. 51383842929-dkfdkasdfflklk.apps.googleusercontent.com_
 ```
 https://mail.google.com/,
 https://sites.google.com/feeds,
+https://www.google.com/m8/feeds/contacts,
 https://www.googleapis.com/auth/activity,
 https://www.googleapis.com/auth/admin.datatransfer,
+https://www.googleapis.com/auth/admin.directory,
 https://www.googleapis.com/auth/admin.directory.customer,
 https://www.googleapis.com/auth/admin.directory.domain,
+https://www.googleapis.com/auth/admin.directory.group,
+https://www.googleapis.com/auth/admin.directory.orgunit,
 https://www.googleapis.com/auth/admin.directory.user,
+https://www.googleapis.com/auth/admin.directory.user.readonly,
 https://www.googleapis.com/auth/admin.directory.resource.calendar,
-https://www.googleapis.com/auth/calendar,
-https://www.googleapis.com/auth/classroom.courses,
-https://www.googleapis.com/auth/classroom.guardianlinks.students,
-https://www.googleapis.com/auth/classroom.profile.emails,
-https://www.googleapis.com/auth/classroom.profile.photos,
-https://www.googleapis.com/auth/classroom.rosters,
-https://www.googleapis.com/auth/cloudprint,
-https://www.googleapis.com/auth/drive,
-https://www.googleapis.com/auth/plus.login,
-https://www.googleapis.com/auth/plus.me,
-https://www.googleapis.com/auth/siteverification,
-https://www.google.com/m8/feeds/contacts,
-https://www.googleapis.com/auth/urlshortener,
-https://www.googleapis.com/auth/apps.licensing
-```
-
-
-**Service Account Client Scopes**
-* _client type "Service account client" -- i.e. 12385839292300348843453_
-```
-https://mail.google.com/,
-https://sites.google.com/feeds,
-https://www.google.com/m8/feeds/contacts,
-https://www.googleapis.com/auth/activity,
+https://www.googleapis.com/auth/admin.directory.userschema,
+https://www.googleapis.com/auth/apps.groups.settings,
+https://www.googleapis.com/auth/apps.licensing,
 https://www.googleapis.com/auth/calendar,
 https://www.googleapis.com/auth/drive,
 https://www.googleapis.com/auth/gmail.settings.basic,
@@ -90,8 +74,7 @@ https://www.googleapis.com/auth/plus.login,
 https://www.googleapis.com/auth/plus.me,
 https://www.googleapis.com/auth/userinfo.email,
 https://www.googleapis.com/auth/userinfo.profile,
-https://www.googleapis.com/auth/urlshortener,
-https://www.googleapis.com/auth/apps.licensing
+https://www.googleapis.com/auth/urlshortener
 ```
 
 ### Creating the PSGoogle Configuration File
