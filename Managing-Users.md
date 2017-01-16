@@ -1,26 +1,26 @@
 # Info
 This section goes into detail on how to manage users, licenses and custom schemas using this module.
 
-* [User Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#user-management)
-    * [Getting User Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-info)
-    * [Getting User Photos](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-user-photos)
-    * [Listing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#listing-users)
-    * [Creating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-users)
-    * [Updating Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-users)
-    * [Removing Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-users)
-    * [Restoring Users](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#restoring-users)
-* [License Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#license-management)
-    * [Getting License Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-license-info)
-    * [Listing Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#listing-licenses)
-    * [Removing Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-licenses)
-    * [Setting Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#setting-licenses)
-    * [Updating Licenses](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-license)
-* [Custom Schema Management](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#custom-schema-management)
-    * [Getting Custom Schema Info](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#getting-custom-schema-info)
-    * [Listing Custom Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#listing-custom-schemas)
-    * [Creating Custom Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#creating-custom-schemas)
-    * [Removing Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#removing-schemas)
-    * [Updating Schemas](https://github.com/nferrell/PSGoogle/wiki/Managing-Users#updating-schemas)
+* [User Management](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#user-management)
+    * [Getting User Info](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#getting-user-info)
+    * [Getting User Photos](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#getting-user-photos)
+    * [Listing Users](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#listing-users)
+    * [Creating Users](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#creating-users)
+    * [Updating Users](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#updating-users)
+    * [Removing Users](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#removing-users)
+    * [Restoring Users](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#restoring-users)
+* [License Management](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#license-management)
+    * [Getting License Info](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#getting-license-info)
+    * [Listing Licenses](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#listing-licenses)
+    * [Removing Licenses](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#removing-licenses)
+    * [Setting Licenses](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#setting-licenses)
+    * [Updating Licenses](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#updating-license)
+* [Custom Schema Management](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#custom-schema-management)
+    * [Getting Custom Schema Info](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#getting-custom-schema-info)
+    * [Listing Custom Schemas](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#listing-custom-schemas)
+    * [Creating Custom Schemas](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#creating-custom-schemas)
+    * [Removing Schemas](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#removing-schemas)
+    * [Updating Schemas](https://github.com/nferrell/PSGSuite/wiki/Managing-Users#updating-schemas)
 
 ***
 
@@ -28,7 +28,7 @@ This section goes into detail on how to manage users, licenses and custom schema
 # User Management
 
 ## Getting User Info
-### Get-GoogUser
+### Get-GSUser
 _This function pulls info for a specific user, including orgUnitPath, aliases, custom schema values, etc._
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
@@ -37,19 +37,19 @@ _This function pulls info for a specific user, including orgUnitPath, aliases, c
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Get-GoogUser -User john.smith@domain.com -Projection Full -ViewType Admin_View`
-* `Get-GoogUser john.smith@domain.com`
+* `Get-GSUser -User john.smith@domain.com -Projection Full -ViewType Admin_View`
+* `Get-GSUser john.smith@domain.com`
 
 _Syntax_
 ```
-Get-GoogUser [-User] <string> [-Projection {Basic | Custom | Full}] [-CustomFieldMask <string>] [-ViewType {Admin_View | Domain_Public}] [-Fields <string[]>] [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+Get-GSUser [-User] <string> [-Projection {Basic | Custom | Full}] [-CustomFieldMask <string>] [-ViewType {Admin_View | Domain_Public}] [-Fields <string[]>] [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
 ```
 
 
 ## Getting User Photos
-To get a user's photo, use the _Get-GoogUserPhoto_ function:
+To get a user's photo, use the _Get-GSUserPhoto_ function:
 
-### Get-GoogUserPhoto
+### Get-GSUserPhoto
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
         * https://www.googleapis.com/auth/admin.directory.user.readonly
@@ -57,18 +57,18 @@ To get a user's photo, use the _Get-GoogUserPhoto_ function:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Get-GoogUserPhoto john.smith@domain.com`
+* `Get-GSUserPhoto john.smith@domain.com`
 
 _Syntax_
 ```
-Get-GoogUserPhoto [-User] <string> [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+Get-GSUserPhoto [-User] <string> [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
 ```
 
 
 ## Listing Users
-To list all users in the domain or in a specific organizational unit, use the _Get-GoogUserList_ function:
+To list all users in the domain or in a specific organizational unit, use the _Get-GSUserList_ function:
 
-### Get-GoogUserList
+### Get-GSUserList
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
         * https://www.googleapis.com/auth/admin.directory.user.readonly
@@ -76,21 +76,21 @@ To list all users in the domain or in a specific organizational unit, use the _G
 	* _None_
 
 _Examples_  
-* `Get-GoogUserList -Verbose`
-* `Get-GoogUserList -Query "orgUnitPath='/Users/New Hires'" -Verbose`
-* `Get-GoogUserList -MaxResults 300 -Query "orgUnitPath='/Users'","email=john.smith@domain.com" -Verbose`
+* `Get-GSUserList -Verbose`
+* `Get-GSUserList -Query "orgUnitPath='/Users/New Hires'" -Verbose`
+* `Get-GSUserList -MaxResults 300 -Query "orgUnitPath='/Users'","email=john.smith@domain.com" -Verbose`
 
 
 _Syntax_
 ```
-Get-GoogUserList [[-Query] <String[]>] [[-PageSize] <Int32>] [[-OrderBy] <String>] [[-SortOrder] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [[-CustomerID] <String>] [[-Domain] <String>] [[-Preference] <String>] [<CommonParameters>]
+Get-GSUserList [[-Query] <String[]>] [[-PageSize] <Int32>] [[-OrderBy] <String>] [[-SortOrder] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [[-CustomerID] <String>] [[-Domain] <String>] [[-Preference] <String>] [<CommonParameters>]
 ```
 
 
 ## Creating Users
-To create new users, use the _New-GoogUser_ function:
+To create new users, use the _New-GSUser_ function:
 
-### New-GoogUser
+### New-GSUser
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
@@ -100,59 +100,59 @@ To create new users, use the _New-GoogUser_ function:
 	* Password (user's initial password)
 
 _Examples_  
-* `New-GoogUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password Password123`  
-* `New-GoogUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password Password123 -ChangePasswordAtNextLogin True -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList True`
+* `New-GSUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password Password123`  
+* `New-GSUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password Password123 -ChangePasswordAtNextLogin True -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList True`
 
 
 _Syntax_
 ```
-New-GoogUser [-PrimaryEmail] <String> [-GivenName] <String> [-FamilyName] <String> [-Password] <String> [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
+New-GSUser [-PrimaryEmail] <String> [-GivenName] <String> [-FamilyName] <String> [-Password] <String> [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
 ```
 
 
 ## Updating Users
-To update existing users, use the _Update-GoogUser_ function:
+To update existing users, use the _Update-GSUser_ function:
 
-### Update-GoogUser
+### Update-GSUser
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Update-GoogUser -User john.smith@domain.com -PrimaryEmail johnathan.smith@domain.com -GivenName Johnathan -Suspended False`
+* `Update-GSUser -User john.smith@domain.com -PrimaryEmail johnathan.smith@domain.com -GivenName Johnathan -Suspended False`
 
 
 _Syntax_
 ```
-Update-GoogUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <String>] [[-FamilyName] <String>] [[-Password] <String>] [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
+Update-GSUser [-User] <String> [[-PrimaryEmail] <String>] [[-GivenName] <String>] [[-FamilyName] <String>] [[-Password] <String>] [[-ChangePasswordAtNextLogin] <String>] [[-OrgUnitPath] <String>] [[-Suspended] <String>] [[-IncludeInGlobalAddressList] <String>] [[-IPWhitelisted] <String>] [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [<CommonParameters>]
 ```
 
 
 ## Removing Users
-To remove users, use the _Remove-GoogUser_ function:
+To remove users, use the _Remove-GSUser_ function:
 
-### Remove-GoogUser
+### Remove-GSUser
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Remove-GoogUser -User john.smith@domain.com -WhatIf`
-* `Remove-GoogUser -User john.smith@domain.com -Confirm:$false`
+* `Remove-GSUser -User john.smith@domain.com -WhatIf`
+* `Remove-GSUser -User john.smith@domain.com -Confirm:$false`
 
 
 _Syntax_
 ```
-Remove-GoogUser [-User] <String> [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-GSUser [-User] <String> [[-AccessToken] <String>] [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 
 ## Restoring Users
-To undelete users, use the _Restore-GoogUser_ function:
+To undelete users, use the _Restore-GSUser_ function:
 
-### Restore-GoogUser
+### Restore-GSUser
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
@@ -160,13 +160,13 @@ To undelete users, use the _Restore-GoogUser_ function:
         * OrgUnitPath (the Org Unit path to restore the user to)
 
 _Examples_  
-* `Restore-GoogUser -User john.smith@domain.com -OrgUnitPath "/Users" -WhatIf`
-* `Restore-GoogUser -User john.smith@domain.com -OrgUnitPath "/Users" -Confirm:$false`
+* `Restore-GSUser -User john.smith@domain.com -OrgUnitPath "/Users" -WhatIf`
+* `Restore-GSUser -User john.smith@domain.com -OrgUnitPath "/Users" -Confirm:$false`
 
 
 _Syntax_
 ```
-Restore-GoogUser [-User] <String> [-OrgUnitPath] <String> [-AccessToken <String>] [-P12KeyPath <String>] [-AppEmail <String>] [-AdminEmail <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Restore-GSUser [-User] <String> [-OrgUnitPath] <String> [-AccessToken <String>] [-P12KeyPath <String>] [-AppEmail <String>] [-AdminEmail <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 
@@ -176,9 +176,9 @@ Restore-GoogUser [-User] <String> [-OrgUnitPath] <String> [-AccessToken <String>
 # License Management
 
 ## Getting License Info
-To get license info, use the _Get-GoogLicenseInfo_ function:
+To get license info, use the _Get-GSLicenseInfo_ function:
 
-### Get-GoogLicenseInfo
+### Get-GSLicenseInfo
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
@@ -188,28 +188,28 @@ To get license info, use the _Get-GoogLicenseInfo_ function:
             * License <type> (checks for a specific license, returning that license info if so)
 
 _Examples_  
-* `Get-GoogLicenseInfo -User john.smith@domain.com -CheckAllLicenseTypes`
-* `Get-GoogLicenseInfo -User john.smith@domain.com -License Google-Vault-Former-Employee`
+* `Get-GSLicenseInfo -User john.smith@domain.com -CheckAllLicenseTypes`
+* `Get-GSLicenseInfo -User john.smith@domain.com -License Google-Vault-Former-Employee`
 
 _Syntax_
 ```
-Get-GoogLicenseInfo -User <string> -CheckAllLicenseTypes [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+Get-GSLicenseInfo -User <string> -CheckAllLicenseTypes [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
 
-Get-GoogLicenseInfo -User <string> -License {Google-Apps-Unlimited | Google-Apps-For-Business | Google-Apps-For-Postini | Google-Apps-Lite | Google-Drive-storage-20GB | Google-Drive-storage-50GB | Google-Drive-storage-200GB | Google-Drive-storage-400GB | Google-Drive-storage-1TB | Google-Drive-storage-2TB | Google-Drive-storage-4TB | Google-Drive-storage-8TB | Google-Drive-storage-16TB | Google-Vault | Google-Vault-Former-Employee} [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
+Get-GSLicenseInfo -User <string> -License {Google-Apps-Unlimited | Google-Apps-For-Business | Google-Apps-For-Postini | Google-Apps-Lite | Google-Drive-storage-20GB | Google-Drive-storage-50GB | Google-Drive-storage-200GB | Google-Drive-storage-400GB | Google-Drive-storage-1TB | Google-Drive-storage-2TB | Google-Drive-storage-4TB | Google-Drive-storage-8TB | Google-Drive-storage-16TB | Google-Vault | Google-Vault-Former-Employee} [-AccessToken <string>] [-P12KeyPath <string>] [-AppEmail <string>] [-AdminEmail <string>]  [<CommonParameters>]
 ```
 
 
 ## Listing Licenses
-To list all licenses in the domain, use the _Get-GoogLicenseList_ function:
+To list all licenses in the domain, use the _Get-GSLicenseList_ function:
 
-### Get-GoogLicenseList
+### Get-GSLicenseList
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Get-GoogLicenseList `
+* `Get-GSLicenseList `
 
 _Syntax_
 ```
@@ -218,16 +218,16 @@ _Syntax_
 
 
 ## Removing Licenses
-To remove licenses, use the _Remove-GoogLicense_ function:
+To remove licenses, use the _Remove-GSLicense_ function:
 
-### Remove-GoogLicense
+### Remove-GSLicense
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Remove-GoogLicense `
+* `Remove-GSLicense `
 
 _Syntax_
 ```
@@ -236,16 +236,16 @@ _Syntax_
 
 
 ## Setting Licenses
-To set licenses, use the _Set-GoogLicense_ function:
+To set licenses, use the _Set-GSLicense_ function:
 
-### Set-GoogLicense
+### Set-GSLicense
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Set-GoogLicense `
+* `Set-GSLicense `
 
 _Syntax_
 ```
@@ -254,16 +254,16 @@ _Syntax_
 
 
 ## Updating Licenses
-To update licenses, use the _Update-GoogLicense_ function:
+To update licenses, use the _Update-GSLicense_ function:
 
-### Update-GoogLicense
+### Update-GSLicense
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must be the primary email address of an existing user in the domain)
 
 _Examples_  
-* `Update-GoogLicense `
+* `Update-GSLicense `
 
 _Syntax_
 ```
@@ -277,16 +277,16 @@ _Syntax_
 # Custom Schema Management
 
 ## Getting Custom Schema Info
-To get info about a specific custom schema, use the _Get-GoogUserSchemaInfo_ function:
+To get info about a specific custom schema, use the _Get-GSUserSchemaInfo_ function:
 
-### Get-GoogUserSchemaInfo
+### Get-GSUserSchemaInfo
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must)
 
 _Examples_  
-* `Get-GoogUserSchemaInfo `
+* `Get-GSUserSchemaInfo `
 
 _Syntax_
 ```
@@ -295,16 +295,16 @@ _Syntax_
 
 
 ## Listing Custom Schemas
-To list all custom schemas, use the _Get-GoogUserSchemaList_ function:
+To list all custom schemas, use the _Get-GSUserSchemaList_ function:
 
-### Get-GoogUserSchemaList
+### Get-GSUserSchemaList
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must)
 
 _Examples_  
-* `Get-GoogUserSchemaList `
+* `Get-GSUserSchemaList `
 
 _Syntax_
 ```
@@ -313,16 +313,16 @@ _Syntax_
 
 
 ## Creating Custom Schemas
-To create custom schemas, use the _New-GoogUserSchema_ function:
+To create custom schemas, use the _New-GSUserSchema_ function:
 
-### New-GoogUserSchema
+### New-GSUserSchema
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must)
 
 _Examples_  
-* `New-GoogUserSchema `
+* `New-GSUserSchema `
 
 _Syntax_
 ```
@@ -331,16 +331,16 @@ _Syntax_
 
 
 ## Removing Custom Schemas
-To remove custom schemas, use the _Remove-GoogUserSchema_ function:
+To remove custom schemas, use the _Remove-GSUserSchema_ function:
 
-### Remove-GoogUserSchema
+### Remove-GSUserSchema
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must)
 
 _Examples_  
-* `Remove-GoogUserSchema `
+* `Remove-GSUserSchema `
 
 _Syntax_
 ```
@@ -349,16 +349,16 @@ _Syntax_
 
 
 ## Updating Custom Schemas
-To update custom schemas, use the _Update-GoogUserSchema_ function:
+To update custom schemas, use the _Update-GSUserSchema_ function:
 
-### Update-GoogUserSchema
+### Update-GSUserSchema
 * Scope(s) required:
 	* https://www.googleapis.com/auth/admin.directory.user
 * Mandatory parameters:
 	* User (must)
 
 _Examples_  
-* `Update-GoogUserSchema `
+* `Update-GSUserSchema `
 
 _Syntax_
 ```
