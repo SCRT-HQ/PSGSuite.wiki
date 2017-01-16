@@ -31,14 +31,14 @@
 * Get-MimeType
 
 ### API Wrapper Functions
-* Add-GSDriveACL
+* Add-GSDriveFilePermissions
 * Add-GSGroupMember
 * Clear-GSSheet
 * Copy-GSDriveFile
 * Copy-GSSheet
 * Get-GSCalendarEventList
 * Get-GSCalendarResourceList
-* Get-GSDriveACLList
+* Get-GSDriveFilePermissionsList
 * Get-GSDriveFile
 * Get-GSDriveFileInfo
 * Get-GSDriveFileList
