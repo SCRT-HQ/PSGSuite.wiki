@@ -1,8 +1,8 @@
 This page walks through how to setup the module prior to using it for the first time.
 
-1. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
-2. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
-3. [Creating the PSGoogle Configuration File](https://github.com/nferrell/PSGoogle/wiki/Initial-Setup#creating-the-psgoogle-configuration-file)  
+1. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
+2. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
+3. [Creating the PSGSuite Configuration File](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#creating-the-PSGSuite-configuration-file)  
 
 
 ***
@@ -12,7 +12,7 @@ This page walks through how to setup the module prior to using it for the first 
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
 2. Create a new project (or choose an existing one to use)
 3. Under API Manager >> Credentials, select the "OAuth Consent Screen" tab
-4. In the "Product name shown to users" field, enter a product name (i.e. PSGoogle), then click Save. You will be taken back to the main Credentials tab.
+4. In the "Product name shown to users" field, enter a product name (i.e. PSGSuite), then click Save. You will be taken back to the main Credentials tab.
 5. Under API Manager >> Credentials, click the blue **Create credentials** drop-down, then select Service Account Key
 6. On the Service Account drop down, create a new Service Account or choose a previously existing one
   * If creating a new Service Account, choose a memorable name and appropriate role in the project.
@@ -77,4 +77,4 @@ https://www.googleapis.com/auth/userinfo.profile,
 https://www.googleapis.com/auth/urlshortener
 ```
 
-### Creating the PSGoogle Configuration File
+### Creating the PSGSuite Configuration File
