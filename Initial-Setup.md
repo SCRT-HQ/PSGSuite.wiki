@@ -1,12 +1,16 @@
 This page walks through how to setup the module prior to using it for the first time.
 
-1. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
-2. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
-3. [Creating the PSGSuite Configuration File](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#creating-the-psgsuite-configuration-file)  
+1. [Installing the Module](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#installing-the-module)  
+2. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
+3. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
+4. [Creating the PSGSuite Configuration File](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#creating-the-psgsuite-configuration-file)  
 
 
 ***
-
+### Installing the Module
+## From the Powershell Gallery
+_Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_
+1. 
 
 ### Configuring the Service Account & OAuth Client
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
