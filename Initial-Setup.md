@@ -9,7 +9,7 @@ This page walks through how to setup the module prior to using it for the first 
 ***
 ## Installing the Module
 ### From the Powershell Gallery
-**This will be slightly behind the GitHub repo. Please see below for GitHub repo download instructions**
+**This will be slightly behind the GitHub repo. Please see below for GitHub repo download instructions**  
 _Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_  
 
 1. Open Powershell and run the following command:  
