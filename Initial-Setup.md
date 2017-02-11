@@ -14,7 +14,7 @@ _Installing items from the Gallery requires the latest version of the PowerShell
 1. Open Powershell and run the following command:  
     ```Install-Module -Name PSGSuite```
 
-[PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)
+For more information, please visit the [PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)
 
 ## Configuring the Service Account & OAuth Client
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
