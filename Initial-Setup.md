@@ -7,12 +7,12 @@ This page walks through how to setup the module prior to using it for the first 
 
 
 ***
-### Installing the Module
-## From the Powershell Gallery
+## Installing the Module
+### From the Powershell Gallery
 _Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_  
 1. 
 
-### Configuring the Service Account & OAuth Client
+## Configuring the Service Account & OAuth Client
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
 2. Create a new project (or choose an existing one to use)
 3. Under API Manager >> Credentials, select the "OAuth Consent Screen" tab
@@ -41,7 +41,7 @@ _Installing items from the Gallery requires the latest version of the PowerShell
   * URL Shortener API
 
 
-### Adding API Client Access in Admin Console
+## Adding API Client Access in Admin Console
 1. Open a new tab or window to the [Google Admin Console](https://admin.google.com/)
 2. Go to Security
 3. Expand 'Advanced Settings'
@@ -81,4 +81,5 @@ https://www.googleapis.com/auth/userinfo.profile,
 https://www.googleapis.com/auth/urlshortener
 ```
 
-### Creating the PSGSuite Configuration File
+## Creating the PSGSuite Configuration File
+1. 
