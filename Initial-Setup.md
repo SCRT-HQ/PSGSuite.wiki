@@ -10,7 +10,11 @@ This page walks through how to setup the module prior to using it for the first 
 ## Installing the Module
 ### From the Powershell Gallery
 _Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_  
-1. 
+
+1. Open Powershell and run the following command:
+    ```Install-Module -Name PSGSuite```
+
+[PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)
 
 ## Configuring the Service Account & OAuth Client
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
