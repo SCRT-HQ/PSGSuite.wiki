@@ -16,13 +16,12 @@ _**This will be slightly behind the GitHub repo. Please see below for installati
 
 For more information, please visit the [PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)  
 
-### From GitHub  
-1. [Click here](https://github.com/nferrell/PSGSuite/archive/master.zip) to download the repo as a zip file  
+### From the GitHub release page  
+1. [Click here](https://github.com/nferrell/PSGSuite/releases) to go to the latest releases, then download the *PSGSuite.zip* file attached to the release  
 2. Right-click the downloaded zip, select Properties, then unblock the file.  
     _This is to prevent having to unblock each file individually after unzipping._ 
-3. Rename zip file and remove the "-master" from the name.
-4. Unzip the archive.
-5. (Optional) Place the module somewhere in your PSModulePath.  
+3. Unzip the archive.
+4. (Optional) Place the module somewhere in your PSModulePath.  
     * You can view the paths listed by running: ```$env:PSModulePath```  
 
 ## Configuring the Service Account & OAuth Client
@@ -33,7 +32,7 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
 5. Under API Manager >> Credentials, click the blue **Create credentials** drop-down, then select Service Account Key
 6. On the Service Account drop down, create a new Service Account or choose a previously existing one
   * If creating a new Service Account, choose a memorable name and appropriate role in the project.
-7. Set the Service Account Role to Owner.
+7. Set the Service Account Role to Project Owner.
 8. **Select P12 for the key type**
 9. Click the blue **Create** button to create the service account key and download the P12 key file. Once done, you will be taken back to the Credentials page.
   * **Save your P12 key file somewhere safe and treat it like a password -- Do not give this to anyone!!**
@@ -98,3 +97,7 @@ https://www.googleapis.com/auth/urlshortener
 1. Import the module:
     * Module located in PSModulePath: ```Import-Module PSGSuite```
     * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
+2. Have the following information available to paste into the parameter values:
+    * *P12 Key Path*: This is the full path to the P12 file that you created during Step 9 of [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
+    * *App Email*: This is email address for the service account created earlier. It will look something like this:
+        * _{service account name}_@_{project name}_.iam.gserviceaccount.com
