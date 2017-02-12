@@ -17,7 +17,14 @@ _**This will be slightly behind the GitHub repo. Please see below for installati
 For more information, please visit the [PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)  
 
 ### From GitHub  
-1. Download this repo as 
+1. [Click here](https://github.com/nferrell/PSGSuite/archive/master.zip) to download the repo as a zip file  
+2. Right-click the downloaded zip, select Properties, then unblock the file.  
+    _This is to prevent having to unblock each file individually after unzipping._  
+3. (Optional) Place the module in a folder in your PSModulePath.  
+    * You can view the paths listed by running: ```$env:PSModulePath```  
+4. Import the module:
+    * Module located in PSModulePath: ```Import-Module PSGSuite```
+    * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
 
 ## Configuring the Service Account & OAuth Client
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
