@@ -21,8 +21,8 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
 2. Right-click the downloaded zip, select Properties, then unblock the file.  
     _This is to prevent having to unblock each file individually after unzipping._ 
 3. Rename zip file and remove the "-master" from the name.
-4. Unzip
-5. (Optional) Place the module in a folder in your PSModulePath.  
+4. Unzip the archive.
+5. (Optional) Place the module somewhere in your PSModulePath.  
     * You can view the paths listed by running: ```$env:PSModulePath```  
 6. Import the module:
     * Module located in PSModulePath: ```Import-Module PSGSuite```
