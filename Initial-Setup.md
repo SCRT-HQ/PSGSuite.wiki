@@ -98,6 +98,6 @@ https://www.googleapis.com/auth/urlshortener
     * Module located in PSModulePath: ```Import-Module PSGSuite```
     * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
 2. Have the following information available to paste into the parameter values:
-    * *P12 Key Path*: This is the full path to the P12 file that you created during Step 9 of [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
-    * *App Email*: This is email address for the service account created earlier. It will look something like this:
+    * **P12 Key Path**: This is the full path to the P12 file that you created during Step 9 of [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
+    * **App Email**: This is email address for the service account created earlier. It will look something like this:
         * _{service account name}_@_{project name}_.iam.gserviceaccount.com
