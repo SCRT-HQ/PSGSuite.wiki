@@ -97,7 +97,14 @@ https://www.googleapis.com/auth/urlshortener
 1. Import the module:
     * Module located in PSModulePath: ```Import-Module PSGSuite```
     * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
-2. Have the following information available to paste into the parameter values:
+2. Have the following information available to paste during Step 3:
     * **P12 Key Path**: This is the full path to the P12 file that you created during Step 9 of [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
     * **App Email**: This is email address for the service account created earlier. It will look something like this:
         * _{service account name}_@_{project name}_.iam.gserviceaccount.com
+    * **Admin Email**: This is email address for the SuperAdmin account that created the project (usually your email)
+    * **Customer ID**: This is the Customer ID of the G Suite account. If you do not know it currently, you can set it later. After importing the module, you can run ```Get-GSUser``` and view the Customer ID in the response.
+    * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_  
+    * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.  
+    * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
+3. Run the following command to create the config file using the values from Step 2 of this section:
+    ```Set-PSGSuiteConfig -P12KeyPath _{**P12 Key Path**}_ -AppEmail _{**App Email**}_ -AdminEmail _{**Admin Email**}_ -CustomerID _{**Customer ID**}_ -Domain _{**Domain**}_ -Preference _{**Preference**}_ -ServiceAccountClientID _{**Service Account Client ID**}_
