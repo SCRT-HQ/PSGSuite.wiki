@@ -18,6 +18,11 @@ In order to use this module, you'll need to have the following:
 * If you plan on using this module on multiple computers or between multiple accounts on the same computer, you will need a new PSGoogle config created for each computer / user account pair. Read more here: [Using With Multiple Computers or Admins](https://github.com/nferrell/PSGSuite/wiki/Using-With-Multiple-Computers-or-Admins)
 
 ## Credits
+Deep dive into creation of encrypted config files and proper building of Powershell modules (Thanks, Warren!):
+* https://github.com/RamblingCookieMonster
+* https://github.com/RamblingCookieMonster/PSSlack
+* http://ramblingcookiemonster.github.io/Building-A-PowerShell-Module/
+
 Handling the Service Account OAuth procedure in Powershell:
 * http://www.thingsthatmademeangry.com/2014/11/google-apps-oauth2-service-account.html
 
