@@ -24,9 +24,6 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
 4. Unzip the archive.
 5. (Optional) Place the module somewhere in your PSModulePath.  
     * You can view the paths listed by running: ```$env:PSModulePath```  
-6. Import the module:
-    * Module located in PSModulePath: ```Import-Module PSGSuite```
-    * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
 
 ## Configuring the Service Account & OAuth Client
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
@@ -98,4 +95,6 @@ https://www.googleapis.com/auth/urlshortener
 ```
 
 ## Creating the PSGSuite Configuration File
-1. 
+1. Import the module:
+    * Module located in PSModulePath: ```Import-Module PSGSuite```
+    * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
