@@ -19,7 +19,7 @@ In order to use this module, you'll need to have the following:
 
 ## Credits
 Handling the Service Account OAuth procedure in Powershell:
-- http://www.thingsthatmademeangry.com/2014/11/google-apps-oauth2-service-account.html
+* http://www.thingsthatmademeangry.com/2014/11/google-apps-oauth2-service-account.html
 
 Initial expoloration into Google Apps management via command line:
-- https://github.com/jay0lee/GAM  (thank you for all of your help along the way Jay & Ross!)
+* https://github.com/jay0lee/GAM  (thank you for all of your help along the way Jay & Ross!)
