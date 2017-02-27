@@ -30,6 +30,20 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
 4. (Optional) Place the module somewhere in your PSModulePath.  
     * You can view the paths listed by running: ```$env:PSModulePath```  
 
+## Creating the project in Google's Developer Console
+* [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com):
+    * Admin SDK
+    * Apps Activity API
+    * Calendar API
+    * Drive API
+    * Gmail API
+    * Group Settings API
+    * Licensing API
+    * Google Plus API
+    * Contacts API
+    * URL Shortener API
+    * Sheets API
+
 ## Configuring the Service Account & OAuth Client
 1. Connect to the [Google Developer's console](https://console.developers.google.com/)
 2. Create a new project (or choose an existing one to use)
