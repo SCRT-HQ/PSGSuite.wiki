@@ -22,13 +22,23 @@ _**This will be slightly behind the GitHub repo. Please see below for installati
 
 For more information, please visit the [PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)  
 
+
 ### From the GitHub release page  
+_**This will be equivalent to the Powershell Gallery, usually**_
+
 1. [Click here](https://github.com/nferrell/PSGSuite/releases) to go to the latest releases, then download the *PSGSuite.zip* file attached to the release  
 2. Right-click the downloaded zip, select Properties, then unblock the file.  
     _This is to prevent having to unblock each file individually after unzipping._ 
 3. Unzip the archive.
 4. (Optional) Place the module somewhere in your PSModulePath.  
     * You can view the paths listed by running: ```$env:PSModulePath```  
+
+
+### Build from the GitHub repo  
+_**This will be the most bleeding edge**_
+
+1. 
+
 
 ## Creating the Project, Service Account and P12 Keyfile in Google's Developer Console
 1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com):
