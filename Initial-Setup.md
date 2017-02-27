@@ -43,6 +43,9 @@ _**This will be the most bleeding edge**_
 3. Unzip the archive.
 4. (Optional) Place the module somewhere in your PSModulePath.  
     * You can view the paths listed by running: ```$env:PSModulePath```  
+**OR**
+1. Fork the repo to your local
+2. Import the module by loading the PSD1 file via full path or making the local repo folder somewhere in your ```$env:PSMODULEPATH```
 
 
 ## Creating the Project, Service Account and P12 Keyfile in Google's Developer Console
