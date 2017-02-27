@@ -57,7 +57,7 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
     * Enter a name in bottom field for 'Product name for the consent screen'
 6. Click the blue 'CREATE' button
 7. You should have downloaded a P12 key file in your browser and be back on the Service Accounts screen. You should now see your new service account listed, with DwD showing under the Options column on the far right.
-8. Click the link under where it says DwD to 'View Client ID'. You will be taken to a page that lists the AppEmail (e.g. _psgsuite@kindred-spirit-20183.iam.googledevelopers.com_) and the ServiceAccountClientID (e.g. _10264827741861193783987_). Save these two in a Notepad, you will need them when you fill out the configuration.
+8. Click the link under where it says DwD to 'View Client ID'. You will be taken to a page that lists the AppEmail (e.g. _psgsuite@kindred-spirit-20183.iam.gserviceaccount.com_) and the ServiceAccountClientID (e.g. _10264827741861193783987_). Save these two in a Notepad, you will need them when you fill out the configuration.
 9. Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
   * Admin SDK
   * Apps Activity API
