@@ -1,4 +1,9 @@
-This page walks through how to setup the module prior to using it for the first time.
+This page walks through how to setup the module prior to using it for the first time.  
+
+Prerequites for this are:
+* Powershell 3.0+
+* G Suite SuperAdmin account
+
 
 1. [Installing the Module](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#installing-the-module)  
 2. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
