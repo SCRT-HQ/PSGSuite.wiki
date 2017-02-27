@@ -7,7 +7,7 @@ Prerequites for this are:
 
 ## Sections
 1. [Installing the Module](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#installing-the-module)  
-2. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
+2. [Creating the Project, Service Account and P12 Keyfile in Google's Developer Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#creating-the-project-service-account-and-p12-keyfile-in-googles-developer-console)  
 3. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
 4. [Creating the PSGSuite Configuration File](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#creating-the-psgsuite-configuration-file)  
 
@@ -57,20 +57,8 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
     * Enter a name in bottom field for 'Product name for the consent screen'
 6. Click the blue 'CREATE' button
 7. You should have downloaded a P12 key file in your browser and be back on the Service Accounts screen. You should now see your new service account listed, with DwD showing under the Options column on the far right.
-
-3. Under API Manager >> Credentials, select the "OAuth Consent Screen" tab
-4. In the "Product name shown to users" field, enter a product name (i.e. PSGSuite), then click Save. You will be taken back to the main Credentials tab.
-5. Under API Manager >> Credentials, click the blue **Create credentials** drop-down, then select Service Account Key
-6. On the Service Account drop down, create a new Service Account or choose a previously existing one
-  * If creating a new Service Account, choose a memorable name and appropriate role in the project.
-7. Set the Service Account Role to Project Owner.
-8. **Select P12 for the key type**
-9. Click the blue **Create** button to create the service account key and download the P12 key file. Once done, you will be taken back to the Credentials page.
-  * **Save your P12 key file somewhere safe and treat it like a password -- Do not give this to anyone!!**
-10. On the mid-right side of the credentials page, click 'Manage service accounts'
-11. Click the menu icon on the far right next to the chosen/newly created service account, then select 'Edit'
-12. Check the box to enable 'Enable Google Apps Domain-wide Delegation', then click Save
-13. Under API Manager >> Library, choose the API's that you'd like to access via Powershell. Here are all the API's that this module uses so far:
+8. Click the link under where it says DwD to 'View Client ID'. You will be taken to a page that lists the AppEmail (e.g. _psgsuite@kindred-spirit-20183.iam.googledevelopers.com_) and the ServiceAccountClientID (e.g. _10264827741861193783987_). Save these two in a Notepad, you will need them when you fill out the configuration.
+9. Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
   * Admin SDK
   * Apps Activity API
   * Contacts API
@@ -79,7 +67,7 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
   * Google Calendar API
   * Google Drive API
   * Google Sheets API
-  * Google+ API (Coming soon)
+  * Google+ API
   * Groups Settings API
   * URL Shortener API
 
