@@ -30,23 +30,34 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
 4. (Optional) Place the module somewhere in your PSModulePath.  
     * You can view the paths listed by running: ```$env:PSModulePath```  
 
-## Creating the project in Google's Developer Console
-* [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com):
-    * Admin SDK
-    * Apps Activity API
-    * Calendar API
-    * Drive API
-    * Gmail API
-    * Group Settings API
-    * Licensing API
-    * Google Plus API
-    * Contacts API
-    * URL Shortener API
-    * Sheets API
+## Creating the Project, Service Account and P12 Keyfile in Google's Developer Console
+1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com):
+  * Admin SDK
+  * Apps Activity API
+  * Contacts API
+  * Enterprise License Manager API
+  * Gmail API
+  * Google Calendar API
+  * Google Drive API
+  * Google Sheets API
+  * Google+ API (Coming soon)
+  * Groups Settings API
+  * URL Shortener API
+2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button
+3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
+4. On the Service Accounts page, click the blue button on the top of the screen to 'CREATE SERVICE ACCOUNT'
+5. Set the following information on the Service Account creation window:
+    * Service account name
+        * _This is whatever you want to make it_
+    * Role
+        * _Set this to Project > Owner_
+    * CHECK the box to **Furnish a new private key**
+    * Set **Key type** to **P12**
+    * CHECK the box to **Enable G Suite Domain-wide Delegation**
+    * Enter a name in bottom field for 'Product name for the consent screen'
+6. Click the blue 'CREATE' button
+7. You should have downloaded a P12 key file in your browser and be back on the Service Accounts screen. You should now see your new service account listed, with DwD showing under the Options column on the far right.
 
-## Configuring the Service Account & OAuth Client
-1. Connect to the [Google Developer's console](https://console.developers.google.com/)
-2. Create a new project (or choose an existing one to use)
 3. Under API Manager >> Credentials, select the "OAuth Consent Screen" tab
 4. In the "Product name shown to users" field, enter a product name (i.e. PSGSuite), then click Save. You will be taken back to the main Credentials tab.
 5. Under API Manager >> Credentials, click the blue **Create credentials** drop-down, then select Service Account Key
