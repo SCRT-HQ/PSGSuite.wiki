@@ -77,12 +77,8 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
 2. Go to Security
 3. Expand 'Advanced Settings'
 4. Click 'Manage API client access'
-5. Open your Developer's Console tab back up to the API Manager >> Credentials tab
-6. Under OAuth 2.0 client IDs, find the OAuth 2.0 client for your service account. It will be named 'Client for [service account name]' and have a type of 'Service account client'
-7. Find the Client ID listed on the credentials page. It should look like a long string of numbers, i.e. '11738838218296787661322'
-8. Copy the Client ID, then switch back to the Admin Console
-9. Paste the Client ID in the left field for 'Client Name'
-10. Copy / paste the following scopes on the right field for 'One or more API scopes':
+5. Take the ServiceAccountClientID you copied to Notepad earlier (e.g. _10264827741861193783987_) and paste it in the left field for 'Client Name'
+6. Copy / paste the following scopes together on the right field for 'One or more API scopes':
 
 ```
 https://mail.google.com/,
