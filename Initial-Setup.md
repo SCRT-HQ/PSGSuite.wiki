@@ -37,7 +37,12 @@ _**This will be equivalent to the Powershell Gallery, usually**_
 ### Build from the GitHub repo  
 _**This will be the most bleeding edge**_
 
-1. 
+1. Download the repo to your PC
+2. Right-click the downloaded zip, select Properties, then unblock the file.  
+    _This is to prevent having to unblock each file individually after unzipping._ 
+3. Unzip the archive.
+4. (Optional) Place the module somewhere in your PSModulePath.  
+    * You can view the paths listed by running: ```$env:PSModulePath```  
 
 
 ## Creating the Project, Service Account and P12 Keyfile in Google's Developer Console
