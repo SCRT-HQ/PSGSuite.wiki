@@ -5,6 +5,7 @@ Prerequites for this are:
 * G Suite SuperAdmin account
 
 
+## Sections
 1. [Installing the Module](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#installing-the-module)  
 2. [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
 3. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
