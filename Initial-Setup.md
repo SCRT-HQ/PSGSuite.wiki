@@ -142,4 +142,6 @@ https://www.googleapis.com/auth/urlshortener
     * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.  
     * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
 3. Run the following command to create the config file using the values from Step 2 of this section:
-    ```Set-PSGSuiteConfig -P12KeyPath {P12 Key Path} -AppEmail {App Email} -AdminEmail {Admin Email} -CustomerID {Customer ID} -Domain {Domain} -Preference {Preference} -ServiceAccountClientID {Service Account Client ID}```
+```powershell
+Set-PSGSuiteConfig -P12KeyPath {P12 Key Path} -AppEmail {App Email} -AdminEmail {Admin Email} -CustomerID {Customer ID} -Domain {Domain} -Preference {Preference} -ServiceAccountClientID {Service Account Client ID}
+```
