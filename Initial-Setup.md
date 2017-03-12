@@ -1,18 +1,25 @@
-This page walks through how to setup the module prior to using it for the first time.  
+<!-- TOC -->
 
-Prerequites for this are:
+- [Prerequisites](#prerequisites)
+- [Installing the Module](#installing-the-module)
+    - [From the Powershell Gallery](#from-the-powershell-gallery)
+    - [From the GitHub release page](#from-the-github-release-page)
+    - [Build from the GitHub repo](#build-from-the-github-repo)
+- [Creating the Project, Service Account and P12 Keyfile in Google's Developer Console](#creating-the-project-service-account-and-p12-keyfile-in-googles-developer-console)
+- [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
+- [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
+
+<!-- /TOC -->
+
+***
+
+## Prerequisites
+In order to use this module, you will need the following:
 * Powershell 3.0+
 * G Suite SuperAdmin account
 
-
-## Sections
-1. [Installing the Module](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#installing-the-module)  
-2. [Creating the Project, Service Account and P12 Keyfile in Google's Developer Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#creating-the-project-service-account-and-p12-keyfile-in-googles-developer-console)  
-3. [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
-4. [Creating the PSGSuite Configuration File](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#creating-the-psgsuite-configuration-file)  
-
-
 ***
+
 ## Installing the Module
 ### From the Powershell Gallery
 _**This will be slightly behind the GitHub repo. Please see below for installation instructions from the GitHub repo.** Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_  
@@ -35,7 +42,7 @@ _**This will be equivalent to the Powershell Gallery, usually**_
 
 
 ### Build from the GitHub repo  
-_**This will be the most bleeding edge**_
+_**Bleeding edge fans, contributors, etc**_
 
 1. Download the repo to your PC
 2. Right-click the downloaded zip, select Properties, then unblock the file.  
@@ -49,6 +56,7 @@ _**This will be the most bleeding edge**_
 1. Fork the repo to your local
 2. Import the module by loading the PSD1 file via full path or making the local repo folder somewhere in your ```$env:PSMODULEPATH```
 
+***
 
 ## Creating the Project, Service Account and P12 Keyfile in Google's Developer Console
 1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com):
@@ -91,6 +99,7 @@ _**This will be the most bleeding edge**_
   * Groups Settings API
   * URL Shortener API
 
+***
 
 ## Adding API Client Access in Admin Console
 1. Open a new tab or window to the [Google Admin Console](https://admin.google.com/)
@@ -128,6 +137,8 @@ https://www.googleapis.com/auth/userinfo.profile,
 https://www.googleapis.com/auth/urlshortener
 ```
 
+***
+
 ## Creating the PSGSuite Configuration File
 1. Import the module:
     * Module located in PSModulePath: ```Import-Module PSGSuite```
@@ -141,7 +152,8 @@ https://www.googleapis.com/auth/urlshortener
     * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_  
     * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.  
     * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
-3. Run the following command to create the config file using the values from Step 2 of this section:
+3. Run the following command to create the config file using the values from Step 2 of this section to replace the variables below:
+
 ```powershell
-Set-PSGSuiteConfig -P12KeyPath {P12 Key Path} -AppEmail {App Email} -AdminEmail {Admin Email} -CustomerID {Customer ID} -Domain {Domain} -Preference {Preference} -ServiceAccountClientID {Service Account Client ID}
+Set-PSGSuiteConfig -P12KeyPath $P12KeyPath -AppEmail $AppEmail -AdminEmail $AdminEmail -CustomerID $CustomerID -Domain $Domain -Preference $Preference -ServiceAccountClientID $ServiceAccountClientID
 ```
