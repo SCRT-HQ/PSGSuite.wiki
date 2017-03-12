@@ -49,12 +49,12 @@ _**Bleeding edge fans, contributors, etc**_
     _This is to prevent having to unblock each file individually after unzipping._ 
 3. Unzip the archive.
 4. (Optional) Place the module somewhere in your PSModulePath.  
-    * You can view the paths listed by running: ```$env:PSModulePath```  
+    * You can view the paths listed by running the environment variable `$env:PSModulePath`  
 
 **OR**
 
 1. Fork the repo to your local
-2. Import the module by loading the PSD1 file via full path or making the local repo folder somewhere in your ```$env:PSMODULEPATH```
+2. Import the module by loading the PSD1 file via full path or placing the local repo folder somewhere in your `$env:PSMODULEPATH`
 
 ***
 
