@@ -38,7 +38,7 @@ _**This will be equivalent to the Powershell Gallery, usually**_
     _This is to prevent having to unblock each file individually after unzipping._ 
 3. Unzip the archive.
 4. (Optional) Place the module somewhere in your PSModulePath.  
-    * You can view the paths listed by running: ```$env:PSModulePath```  
+    * You can view the paths listed by running the environment variable `$env:PSModulePath`  
 
 
 ### Build from the GitHub repo  
