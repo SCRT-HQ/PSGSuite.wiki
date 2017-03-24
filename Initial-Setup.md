@@ -110,6 +110,7 @@ _**Bleeding edge fans, contributors, etc**_
 6. Copy / paste the following scopes together on the right field for 'One or more API scopes':
 
 ```
+https://apps-apis.google.com/a/feeds/emailsettings/2.0/,
 https://mail.google.com/,
 https://sites.google.com/feeds,
 https://www.google.com/m8/feeds/contacts,
