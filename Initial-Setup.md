@@ -140,6 +140,8 @@ https://www.googleapis.com/auth/userinfo.email,
 https://www.googleapis.com/auth/userinfo.profile
 ```
 
+* _Although the module does not use all of these scopes currently, additional functions are being built to leverage this entire list._
+
 ***
 
 ## Creating the PSGSuite Configuration File
