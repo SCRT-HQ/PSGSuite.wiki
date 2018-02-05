@@ -3,6 +3,12 @@
 * [Initial Setup](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup)
 * [Using With Multiple Computers or Admins](https://github.com/nferrell/PSGSuite/wiki/Using-With-Multiple-Computers-or-Admins)
 
+# Example Snippets
+
+### User Automation
+
+### Drive Management
+
 # Function Help
 
 ### Calendar
