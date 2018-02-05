@@ -1,0 +1,270 @@
+---
+external help file: PSGSuite-help.xml
+Module Name: PSGSuite
+online version:
+schema: 2.0.0
+---
+
+# Update-GSUser
+
+## SYNOPSIS
+Updates a user
+
+## SYNTAX
+
+```
+Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
+ [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
+ [-Suspended] [-Addresses <UserAddress[]>] [-Phones <UserPhone[]>] [-ExternalIds <UserExternalId[]>]
+ [-IncludeInGlobalAddressList] [-IpWhitelisted] [<CommonParameters>]
+```
+
+## DESCRIPTION
+Updates a user
+
+## EXAMPLES
+
+### EXAMPLE 1
+```
+Update-GSUser -User john.smith@domain.com -PrimaryEmail johnathan.smith@domain.com -GivenName Johnathan -Suspended:$false
+```
+
+Updates user john.smith@domain.com with a new primary email of "johnathan.smith@domain.com", sets their Given Name to "Johnathan" and unsuspends them.
+Their previous primary email "john.smith@domain.com" will become an alias on their account automatically
+
+## PARAMETERS
+
+### -User
+The primary email or unique Id of the user to update
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases: Id, UserKey, Mail
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -PrimaryEmail
+The new primary email for the user.
+The previous primary email will become an alias automatically
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -GivenName
+The new given (first) name for the user
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -FamilyName
+The new family (last) name for the user
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -FullName
+The new full name for the user
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Password
+The new password for the user as a SecureString
+
+```yaml
+Type: SecureString
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ChangePasswordAtNextLogin
+If set, user will need to change their password on their next login
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -OrgUnitPath
+The new OrgUnitPath for the user
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Suspended
+If set to $true or passed as a bare switch (-Suspended), user will be suspended.
+If set to $false, user will be unsuspended.
+If excluded, user's suspension status will remain as-is
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Addresses
+The address objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserAddress\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserAddress'
+
+```yaml
+Type: UserAddress[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Phones
+The phone objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserPhone\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserPhone'
+
+```yaml
+Type: UserPhone[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ExternalIds
+The externalId objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserExternalId\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserExternalId'
+
+```yaml
+Type: UserExternalId[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IncludeInGlobalAddressList
+Indicates if the user's profile is visible in the G Suite global address list when the contact sharing feature is enabled for the domain.
+For more information about excluding user profiles, see the administration help center: http://support.google.com/a/bin/answer.py?answer=1285988
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -IpWhitelisted
+If true, the user's IP address is white listed: http://support.google.com/a/bin/answer.py?answer=60752
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+## RELATED LINKS
