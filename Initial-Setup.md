@@ -160,5 +160,5 @@ https://www.googleapis.com/auth/userinfo.profile
 3. Run the following command to create the config file using the values from Step 2 of this section to replace the variables below:
 
 ```powershell
-Set-PSGSuiteConfig -P12KeyPath $P12KeyPath -AppEmail $AppEmail -AdminEmail $AdminEmail -CustomerID $CustomerID -Domain $Domain -Preference $Preference -ServiceAccountClientID $ServiceAccountClientID
+Set-PSGSuiteConfig -ConfigName MyConfig -SetAsDefaultConfig -P12KeyPath $P12KeyPath -AppEmail $AppEmail -AdminEmail $AdminEmail -CustomerID $CustomerID -Domain $Domain -Preference $Preference -ServiceAccountClientID $ServiceAccountClientID
 ```
