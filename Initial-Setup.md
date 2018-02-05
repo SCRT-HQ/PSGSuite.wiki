@@ -168,26 +168,25 @@ Here's another way to set multiple configs at the same time:
 ```powershell
 @(
     @{
-        ConfigName             = "pnmac"
-        P12KeyPath             = "C:\GDrive\GoogleApps\Access\PSGoogle.p12"
-        ClientSecretsPath      = "C:\GDrive\GoogleApps\Access\client_secret_PSGSuite_pnmac.json"
-        AppEmail               = "psgoogle@nf-gam-project.iam.gserviceaccount.com"
-        AdminEmail             = "nathaniel.ferrell@pnmac.com"
-        CustomerID             = "C00jnnszb"
-        Domain                 = "pnmac.com"
+        SetAsDefaultConfig     = $true
+        ConfigName             = "main"
+        P12KeyPath             = "C:\P12s\PSGSuite.p12"
+        AppEmail               = "psgsuite@developer-shore.iam.gserviceaccount.com"
+        AdminEmail             = "admin@mydomain.io"
+        CustomerID             = "C021xxxxxx"
+        Domain                 = "mydomain.io"
         Preference             = "CustomerID"
-        ServiceAccountClientID = "117579888572163351841"
+        ServiceAccountClientID = "98723498723489723498239"
     }
     @{
-        ConfigName             = "scrthq"
-        P12KeyPath             = "C:\GDrive\GoogleApps\Access\PSGSuite-scrthq.com.p12"
-        AppEmail               = "psgsuite@psgsuite.iam.gserviceaccount.com"
-        AdminEmail             = "n@ferrell.io"
-        CustomerID             = "C02ojcp58"
-        Domain                 = "ferrell.io"
+        ConfigName             = "client1"
+        P12KeyPath             = "C:\P12s\PSGSuite-theirdomain.p12"
+        AppEmail               = "psgsuite@theirdomain.iam.gserviceaccount.com"
+        AdminEmail             = "admin@theirdomain.io"
+        CustomerID             = "C092xxxxxx"
+        Domain                 = "theirdomain.io"
         Preference             = "CustomerID"
-        ServiceAccountClientID = "117611319616787661322"
-        SetAsDefaultConfig     = $true
+        ServiceAccountClientID = "12399898494949494994949"
     }
 ) | ForEach-Object {
     $props = $_
