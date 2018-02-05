@@ -23,45 +23,9 @@
 * [Show-PSGSuiteConfig](Show-PSGSuiteConfig)
 * [Switch-PSGSuiteConfig](Switch-PSGSuiteConfig)
 
-### Directory
-* [Add-GSGroupMember](Add-GSGroupMember)
-* [Add-GSPrincipalGroupMembership](Add-GSPrincipalGroupMembership)
+### Data Transfer
 * [Get-GSDataTransferApplication](Get-GSDataTransferApplication)
-* [Get-GSGroup](Get-GSGroup)
-* [Get-GSGroupMember](Get-GSGroupMember)
-* [Get-GSMobileDevice](Get-GSMobileDevice)
-* [Get-GSOrganizationalUnit](Get-GSOrganizationalUnit)
-* [Get-GSResource](Get-GSResource)
-* [Get-GSUser](Get-GSUser)
-* [Get-GSUserASP](Get-GSUserASP)
-* [Get-GSUserPhoto](Get-GSUserPhoto)
-* [Get-GSUserSchema](Get-GSUserSchema)
-* [Get-GSUserToken](Get-GSUserToken)
-* [Get-GSUserVerificationCodes](Get-GSUserVerificationCodes)
-* [New-GSGroup](New-GSGroup)
-* [New-GSOrganizationalUnit](New-GSOrganizationalUnit)
-* [New-GSResource](New-GSResource)
-* [New-GSUser](New-GSUser)
-* [New-GSUserSchema](New-GSUserSchema)
-* [New-GSUserVerificationCodes](New-GSUserVerificationCodes)
-* [Remove-GSGroup](Remove-GSGroup)
-* [Remove-GSGroupMember](Remove-GSGroupMember)
-* [Remove-GSMobileDevice](Remove-GSMobileDevice)
-* [Remove-GSOrganizationalUnit](Remove-GSOrganizationalUnit)
-* [Remove-GSPrincipalGroupMembership](Remove-GSPrincipalGroupMembership)
-* [Remove-GSResource](Remove-GSResource)
-* [Remove-GSUser](Remove-GSUser)
-* [Remove-GSUserASP](Remove-GSUserASP)
-* [Remove-GSUserSchema](Remove-GSUserSchema)
-* [Remove-GSUserToken](Remove-GSUserToken)
-* [Restore-GSUser](Restore-GSUser)
-* [Revoke-GSUserVerificationCodes](Revoke-GSUserVerificationCodes)
-* [Set-GSUserSchema](Set-GSUserSchema)
 * [Start-GSDataTransfer](Start-GSDataTransfer)
-* [Update-GSOrganizationalUnit](Update-GSOrganizationalUnit)
-* [Update-GSResource](Update-GSResource)
-* [Update-GSUser](Update-GSUser)
-* [Update-GSUserSchema](Update-GSUserSchema)
 
 ### Drive
 * [Add-GSDrivePermission](Add-GSDrivePermission)
@@ -92,8 +56,16 @@
 * [Restore-GSGmailMessage](Restore-GSGmailMessage)
 * [Send-GmailMessage](Send-GmailMessage)
 
-### Group Settings
+### Groups
+* [Add-GSGroupMember](Add-GSGroupMember)
+* [Add-GSPrincipalGroupMembership](Add-GSPrincipalGroupMembership)
+* [Get-GSGroup](Get-GSGroup)
+* [Get-GSGroupMember](Get-GSGroupMember)
 * [Get-GSGroupSettings](Get-GSGroupSettings)
+* [New-GSGroup](New-GSGroup)
+* [Remove-GSGroup](Remove-GSGroup)
+* [Remove-GSGroupMember](Remove-GSGroupMember)
+* [Remove-GSPrincipalGroupMembership](Remove-GSPrincipalGroupMembership)
 * [Set-GSGroupSettings](Set-GSGroupSettings)
 * [Update-GSGroupSettings](Update-GSGroupSettings)
 
@@ -111,6 +83,36 @@
 * [Set-GSUserLicense](Set-GSUserLicense)
 * [Update-GSUserLicense](Update-GSUserLicense)
 
+### Org Units
+* [Get-GSOrganizationalUnit](Get-GSOrganizationalUnit)
+* [New-GSOrganizationalUnit](New-GSOrganizationalUnit)
+* [Remove-GSOrganizationalUnit](Remove-GSOrganizationalUnit)
+* [Update-GSOrganizationalUnit](Update-GSOrganizationalUnit)
+
+### Resources
+* [Get-GSResource](Get-GSResource)
+* [New-GSResource](New-GSResource)
+* [Remove-GSResource](Remove-GSResource)
+* [Update-GSResource](Update-GSResource)
+
+### Schemas
+* [Get-GSUserSchema](Get-GSUserSchema)
+* [New-GSUserSchema](New-GSUserSchema)
+* [Remove-GSUserSchema](Remove-GSUserSchema)
+* [Set-GSUserSchema](Set-GSUserSchema)
+* [Update-GSUserSchema](Update-GSUserSchema)
+
+### Security
+* [Get-GSMobileDevice](Get-GSMobileDevice)
+* [Get-GSUserASP](Get-GSUserASP)
+* [Get-GSUserToken](Get-GSUserToken)
+* [Get-GSUserVerificationCodes](Get-GSUserVerificationCodes)
+* [New-GSUserVerificationCodes](New-GSUserVerificationCodes)
+* [Remove-GSMobileDevice](Remove-GSMobileDevice)
+* [Remove-GSUserASP](Remove-GSUserASP)
+* [Remove-GSUserToken](Remove-GSUserToken)
+* [Revoke-GSUserVerificationCodes](Revoke-GSUserVerificationCodes)
+
 ### Sheets
 * [Clear-GSSheet](Clear-GSSheet)
 * [Copy-GSSheet](Copy-GSSheet)
@@ -122,3 +124,11 @@
 ### URL Shortener
 * [Get-GSShortUrl](Get-GSShortUrl)
 * [New-GSShortUrl](New-GSShortUrl)
+
+### Users
+* [Get-GSUser](Get-GSUser)
+* [Get-GSUserPhoto](Get-GSUserPhoto)
+* [New-GSUser](New-GSUser)
+* [Remove-GSUser](Remove-GSUser)
+* [Restore-GSUser](Restore-GSUser)
+* [Update-GSUser](Update-GSUser)
