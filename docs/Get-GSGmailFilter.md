@@ -1,10 +1,3 @@
----
-external help file: PSGSuite-help.xml
-Module Name: PSGSuite
-online version:
-schema: 2.0.0
----
-
 # Get-GSGmailFilter
 
 ## SYNOPSIS
