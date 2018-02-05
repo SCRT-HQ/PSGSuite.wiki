@@ -2,7 +2,7 @@
 
 - [Prerequisites](#prerequisites)
 - [Installing the Module](#installing-the-module)
-    - [From the Powershell Gallery](#from-the-powershell-gallery)
+    - [From the PowerShell Gallery](#from-the-powershell-gallery)
     - [From the GitHub release page](#from-the-github-release-page)
     - [Build from the GitHub repo](#build-from-the-github-repo)
 - [Creating the Project, Service Account and P12 Keyfile in Google's Developer Console](#creating-the-project-service-account-and-p12-keyfile-in-googles-developer-console)
@@ -15,23 +15,23 @@
 
 ## Prerequisites
 In order to use this module, you will need the following:
-* Powershell 3.0+
-* G Suite SuperAdmin account
+* PowerShell 4.0+ or PowerShell Core 6+
+* G Suite account (SuperAdmin needed for full functionality of the module)
 
 ***
 
 ## Installing the Module
-### From the Powershell Gallery
+### From the PowerShell Gallery
 _**This will be slightly behind the GitHub repo. Please see below for installation instructions from the GitHub repo.** Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_  
 
 1. Open Powershell and run the following command:  
-    ```Install-Module -Name PSGSuite```
+    `Install-Module -Name PSGSuite -Scope CurrentUser`
 
 For more information, please visit the [PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)  
 
 
 ### From the GitHub release page  
-_**This will be equivalent to the Powershell Gallery, usually**_
+_**This will be equal to the Powershell Gallery, usually**_
 
 1. [Click here](https://github.com/nferrell/PSGSuite/releases) to go to the latest releases, then download the *PSGSuite.zip* file attached to the release  
 2. Right-click the downloaded zip, select Properties, then unblock the file.  
