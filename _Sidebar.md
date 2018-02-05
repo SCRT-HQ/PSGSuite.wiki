@@ -3,21 +3,7 @@
 * [Initial Setup](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup)
 * [Using With Multiple Computers or Admins](https://github.com/nferrell/PSGSuite/wiki/Using-With-Multiple-Computers-or-Admins)
 
-
-# Managing G Suite...
-
-* [Users](https://github.com/nferrell/PSGSuite/wiki/Managing-Users)
-* Groups
-* Organizational Units
-* Calendar Events
-* Calendar Resources
-* Gmail
-* Drive
-* Sheets
-* Short URLs
-
-
-# Glossary
+# Function Help
 
 ### Calendar
 * [Get-GSCalendarEventList](/docs/Get-GSCalendarEventList.md)
