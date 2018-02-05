@@ -6,8 +6,10 @@
 # Example Snippets
 
 ### User Automation
+* _Content needed_
 
 ### Drive Management
+* _Content needed_
 
 # Function Help
 
