@@ -5,11 +5,12 @@
 - [Google API To PSGSuite Function Map](#google-api-to-psgsuite-function-map)
     - [Admin Reports API](#admin-reports-api)
     - [Admin Directory API](#admin-directory-api)
+    - [Calendar API](#calendar-api)
     - [Drive API](#drive-api)
     - [Gmail API](#gmail-api)
 
 <!-- /TOC -->
-## Admin Reports API
+## Admin Reports API 
 
 - [ ] ActivitiesResource: The "activities" collection of methods. 
     - [x] ListRequest: Retrieves a list of activities for a specific customer and application. **Get-GSActivityReport**
