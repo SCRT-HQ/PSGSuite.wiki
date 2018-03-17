@@ -1,0 +1,349 @@
+# Google API To PSGSuite Function Map
+
+<!-- TOC -->
+
+- [Google API To PSGSuite Function Map](#google-api-to-psgsuite-function-map)
+    - [Admin Reports API](#admin-reports-api)
+    - [Admin Directory API](#admin-directory-api)
+    - [Drive API](#drive-api)
+    - [Gmail API](#gmail-api)
+
+<!-- /TOC -->
+## Admin Reports API
+
+- [ ] ActivitiesResource: The "activities" collection of methods. 
+    - [x] ListRequest: Retrieves a list of activities for a specific customer and application. **Get-GSActivityReport**
+    - [ ] WatchRequest: Push changes to activities
+- [ ] ChannelsResource: The "channels" collection of methods.
+    - [ ] StopRequest: Stop watching resources through this channel
+- [x] CustomerUsageReportsResource: The "customerUsageReports" collection of methods.
+    - [x] GetRequest: Retrieves a report which is a collection of properties / statistics for a specific customer. **Get-GSUsageReport**
+- [x] EntityUsageReportsResource: The "entityUsageReports" collection of methods.
+    - [x] GetRequest: Retrieves a report which is a collection of properties / statistics for a set of objects. **Get-GSUsageReport**
+- [x] UserUsageReportResource: The "userUsageReport" collection of methods.
+    - [x] GetRequest: Retrieves a report which is a collection of properties / statistics for a set of users. **Get-GSUsageReport**
+
+## Admin Directory API
+
+- [x] AspsResource:	The "asps" collection of methods.
+    - [x] DeleteRequest:	Delete an ASP issued by a user. **Remove-GSUserASP**
+    - [x] GetRequest:	Get information about an ASP issued by a user. **Get-GSUserASP**
+    - [x] ListRequest:	List the ASPs issued by a user. **Get-GSUserASP**
+- [ ] ChannelsResource:	The "channels" collection of methods.
+    - [ ] StopRequest:	Stop watching resources through this channel
+- [ ] ChromeosdevicesResource:	The "chromeosdevices" collection of methods.
+    - [ ] ActionRequest:	Take action on Chrome OS Device
+    - [ ] GetRequest:	Retrieve Chrome OS Device
+    - [ ] ListRequest:	Retrieve all Chrome OS Devices of a customer (paginated)
+    - [ ] MoveDevicesToOuRequest:	Move or insert multiple Chrome OS Devices to organizational unit
+    - [ ] PatchRequest:	Update Chrome OS Device. This method supports patch semantics.
+    - [ ] UpdateRequest:	Update Chrome OS Device
+- [ ] CustomersResource:	The "customers" collection of methods.
+    - [ ] GetRequest:	Retrieves a customer.
+    - [ ] PatchRequest:	Updates a customer. This method supports patch semantics.
+    - [ ] UpdateRequest:	Updates a customer.
+- [ ] DomainAliasesResource:	The "domainAliases" collection of methods.
+    - [ ] DeleteRequest:	Deletes a Domain Alias of the customer.
+    - [ ] GetRequest:	Retrieves a domain alias of the customer.
+    - [ ] InsertRequest:	Inserts a Domain alias of the customer.
+    - [ ] ListRequest:	Lists the domain aliases of the customer.
+- [ ] DomainsResource:	The "domains" collection of methods.
+    - [ ] DeleteRequest:	Deletes a domain of the customer.
+    - [ ] GetRequest:	Retrieves a domain of the customer.
+    - [ ] InsertRequest:	Inserts a domain of the customer.
+    - [ ] ListRequest:	Lists the domains of the customer.
+- [ ] GroupsResource:	The "groups" collection of methods.
+    - [ ] AliasesResource:	The "aliases" collection of methods.
+        - [ ] DeleteRequest:	Remove a alias for the group
+        - [ ] InsertRequest:	Add a alias for the group
+        - [ ] ListRequest:	List all aliases for a group
+    - [x] DeleteRequest:	Delete Group **Remove-GSGroup**
+    - [x] GetRequest:	Retrieve Group **Get-GSGroup**
+    - [x] InsertRequest:	Create Group **New-GSGroup**
+    - [x] ListRequest:	Retrieve all groups in a domain (paginated) **Get-GSGroup**
+    - [ ] PatchRequest:	Update Group. This method supports patch semantics.
+    - [ ] UpdateRequest:	Update Group
+- [ ] MembersResource:	The "members" collection of methods.
+    - [x] DeleteRequest:	Remove membership. **Remove-GSGroupMember** **Remove-GSPrincipalGroupMembership**
+    - [x] GetRequest:	Retrieve Group Member **Get-GSGroupMember**
+    - [ ] HasMemberRequest:	Checks Membership of an user within a Group
+    - [x] InsertRequest:	Add user to the specified group **Add-GSGroupMember** **Add-GSPrincipalGroupMembership**
+    - [x] ListRequest:	Retrieve all members in a group (paginated) **Get-GSGroupMember**
+    - [ ] PatchRequest:	Update membership of a user in the specified group. This method supports patch semantics.
+    - [ ] UpdateRequest:	Update membership of a user in the specified group.
+- [ ] MobiledevicesResource:	The "mobiledevices" collection of methods.
+    - [ ] ActionRequest:	Take action on Mobile Device
+    - [x] DeleteRequest:	Delete Mobile Device **Remove-GSMobileDevice**
+    - [x] GetRequest:	Retrieve Mobile Device **Get-GSMobileDevice**
+    - [x] ListRequest:	Retrieve all Mobile Devices of a customer (paginated) **Get-GSMobileDevice**
+- [ ] NotificationsResource:	The "notifications" collection of methods.
+    - [ ] DeleteRequest:	Deletes a notification
+    - [ ] GetRequest:	Retrieves a notification.
+    - [ ] ListRequest:	Retrieves a list of notifications.
+    - [ ] PatchRequest:	Updates a notification. This method supports patch semantics.
+    - [ ] UpdateRequest:	Updates a notification.
+- [ ] OrgunitsResource:	The "orgunits" collection of methods.
+    - [x] DeleteRequest:	Remove organizational unit **Remove-GSOrganizationalUnit**
+    - [x] GetRequest:	Retrieve organizational unit **Get-GSOrganizationalUnit**
+    - [x] InsertRequest:	Add organizational unit **New-GSOrganizationalUnit**
+    - [x] ListRequest:	Retrieve all organizational units **Get-GSOrganizationalUnit**
+    - [x] PatchRequest:	Update organizational unit. This method supports patch semantics. **Update-GSOrganizationalUnit**
+    - [ ] UpdateRequest:	Update organizational unit
+- [ ] PrivilegesResource:	The "privileges" collection of methods.
+    - [ ] ListRequest:	Retrieves a paginated list of all privileges for a customer.
+- [ ] ResolvedAppAccessSettingsResource:	The "resolvedAppAccessSettings" collection of methods.
+    - [ ] GetSettingsRequest:	Retrieves resolved app access settings of the logged in user.
+    - [ ] ListTrustedAppsRequest:	Retrieves the list of apps trusted by the admin of the logged in user.
+- [ ] ResourcesResource:	The "resources" collection of methods.
+    - [ ] BuildingsResource:	The "buildings" collection of methods.
+        - [x] DeleteRequest:	Deletes a building. **Remove-GSResource**
+        - [x] GetRequest:	Retrieves a building. **Get-GSResource**
+        - [x] InsertRequest:	Inserts a building. **New-GSResource**
+        - [x] ListRequest:	Retrieves a list of buildings for an account. **Get-GSResource**
+        - [x] PatchRequest:	Updates a building. This method supports patch semantics. **Update-GSResource**
+        - [ ] UpdateRequest:	Updates a building.
+    - [ ] CalendarsResource:	The "calendars" collection of methods.
+        - [x] DeleteRequest:	Deletes a calendar resource. **Remove-GSResource**
+        - [x] GetRequest:	Retrieves a calendar resource. **Get-GSResource**
+        - [x] InsertRequest:	Inserts a calendar resource. **New-GSResource**
+        - [x] ListRequest:	Retrieves a list of calendar resources for an account. **Get-GSResource**
+        - [x] PatchRequest:	Updates a calendar resource **Update-GSResource**
+        - [ ] UpdateRequest:	Updates a calendar resource
+    - [ ] FeaturesResource:	The "features" collection of methods.
+        - [x] DeleteRequest:	Deletes a feature. **Remove-GSResource**
+        - [x] GetRequest:	Retrieves a feature. **Get-GSResource**
+        - [x] InsertRequest:	Inserts a feature. **New-GSResource**
+        - [x] ListRequest:	Retrieves a list of features for an account. **Get-GSResource**
+        - [x] PatchRequest:	Updates a feature. This method supports patch semantics. **Update-GSResource**
+        - [ ] RenameRequest:	Renames a feature.
+        - [ ] UpdateRequest:	Updates a feature.
+- [ ] RoleAssignmentsResource:	The "roleAssignments" collection of methods.
+    - [ ] DeleteRequest:	Deletes a role assignment.
+    - [ ] GetRequest:	Retrieve a role assignment.
+    - [ ] InsertRequest:	Creates a role assignment.
+    - [ ] ListRequest:	Retrieves a paginated list of all roleAssignments.
+- [ ] RolesResource:	The "roles" collection of methods.
+    - [ ] DeleteRequest:	Deletes a role.
+    - [ ] GetRequest:	Retrieves a role.
+    - [ ] InsertRequest:	Creates a role.
+    - [ ] ListRequest:	Retrieves a paginated list of all the roles in a domain.
+    - [ ] PatchRequest:	Updates a role. This method supports patch semantics.
+    - [ ] UpdateRequest:	Updates a role.
+- [x] SchemasResource:	The "schemas" collection of methods.
+    - [x] DeleteRequest:	Delete schema **Remove-GSUserSchema**
+    - [x] GetRequest:	Retrieve schema **Get-GSUserSchema**
+    - [x] InsertRequest:	Create schema. **New-GSUserSchema**
+    - [x] ListRequest:	Retrieve all schemas for a customer **Get-GSUserSchema**
+    - [x] PatchRequest:	Update schema. This method supports patch semantics. **Update-GSUserSchema**
+    - [x] UpdateRequest:	Update schema **Set-GSUserSchema**
+- [x] TokensResource:	The "tokens" collection of methods.
+    - [x] DeleteRequest:	Delete all access tokens issued by a user for an application. **Remove-GSUserToken**
+    - [x] GetRequest:	Get information about an access token issued by a user. **Get-GSUserToken**
+    - [x] ListRequest:	Returns the set of tokens specified user has issued to 3rd party applications. **Get-GSUserToken**
+- [ ] UsersResource:	The "users" collection of methods.
+    - [ ] AliasesResource:	The "aliases" collection of methods.
+        - [ ] DeleteRequest:	Remove a alias for the user
+        - [ ] InsertRequest:	Add a alias for the user
+        - [ ] ListRequest:	List all aliases for a user
+        - [ ] WatchRequest:	Watch for changes in user aliases list
+    - [x] DeleteRequest:	Delete user **Remove-GSUser**
+    - [x] GetRequest:	retrieve user **Get-GSUser**
+    - [x] InsertRequest:	create user.
+    - [x] ListRequest:	Retrieve either deleted users or all users in a domain (paginated) **Get-GSUser**
+    - [ ] MakeAdminRequest:	change admin status of a user
+    - [x] PatchRequest:	update user. This method supports patch semantics. **Update-GSUser**
+    - [ ] PhotosResource:	The "photos" collection of methods.
+        - [ ] DeleteRequest:	Remove photos for the user
+        - [x] GetRequest:	Retrieve photo of a user **Get-GSUserPhoto**
+        - [ ] PatchRequest:	Add a photo for the user. This method supports patch semantics.
+        - [ ] UpdateRequest:	Add a photo for the user
+    - [x] UndeleteRequest:	Undelete a deleted user **Restore-GSUser**
+    - [ ] UpdateRequest:	update user
+    - [ ] WatchRequest:	Watch for changes in users list
+    - [x] VerificationCodesResource:	The "verificationCodes" collection of methods.
+        - [x] GenerateRequest:	Generate new backup verification codes for the user. **New-GSUserVerificationCodes**
+        - [x] InvalidateRequest:	Invalidate the current backup verification codes for the user. **Revoke-GSUserVerificationCodes**
+        - [x] ListRequest:	Returns the current set of valid backup verification codes for the specified user. **Get-GSUserVerificationCodes**
+
+## Calendar API
+
+- [ ] AclResource	The "acl" collection of methods.
+    - [ ] DeleteRequest	Deletes an access control rule.
+    - [ ] GetRequest	Returns an access control rule.
+    - [ ] InsertRequest	Creates an access control rule.
+    - [ ] ListRequest	Returns the rules in the access control list for the calendar.
+    - [ ] PatchRequest	Updates an access control rule. This method supports patch semantics.
+    - [ ] UpdateRequest	Updates an access control rule.
+    - [ ] WatchRequest	Watch for changes to ACL resources.
+- [ ] CalendarListResource	The "calendarList" collection of methods.
+    - [ ] DeleteRequest	Deletes an entry on the user's calendar list.
+    - [ ] GetRequest	Returns an entry on the user's calendar list.
+    - [ ] InsertRequest	Adds an entry to the user's calendar list.
+    - [ ] ListRequest	Returns entries on the user's calendar list.
+    - [ ] PatchRequest	Updates an entry on the user's calendar list. This method supports patch semantics.
+    - [ ] UpdateRequest	Updates an entry on the user's calendar list.
+    - [ ] WatchRequest	Watch for changes to CalendarList resources.
+- [ ] CalendarsResource	The "calendars" collection of methods.
+    - [ ] ClearRequest	Clears a primary calendar. This operation deletes all events associated with the primary calendar of an account.
+    - [ ] DeleteRequest	Deletes a secondary calendar. Use calendars.clear for clearing all events on primary calendars.
+    - [ ] GetRequest	Returns metadata for a calendar.
+    - [ ] InsertRequest	Creates a secondary calendar.
+    - [ ] PatchRequest	Updates metadata for a calendar. This method supports patch semantics.
+    - [ ] UpdateRequest	Updates metadata for a calendar.
+- [ ] ChannelsResource	The "channels" collection of methods.
+    - [ ] StopRequest	Stop watching resources through this channel
+- [ ] ColorsResource	The "colors" collection of methods.
+    - [ ] GetRequest	Returns the color definitions for calendars and events.
+- [ ] EventsResource	The "events" collection of methods.
+    - [ ] DeleteRequest	Deletes an event.
+    - [ ] GetRequest	Returns an event.
+    - [ ] ImportRequest	Imports an event. This operation is used to add a private copy of an existing event to a calendar.
+    - [ ] InsertRequest	Creates an event.
+    - [ ] InstancesRequest	Returns instances of the specified recurring event.
+    - [ ] ListRequest	Returns events on the specified calendar.
+    - [ ] MoveRequest	Moves an event to another calendar, i.e. changes an event's organizer.
+    - [ ] PatchRequest	Updates an event. This method supports patch semantics.
+    - [ ] QuickAddRequest	Creates an event based on a simple text string.
+    - [ ] UpdateRequest	Updates an event.
+    - [ ] WatchRequest	Watch for changes to Events resources.
+- [ ] FreebusyResource	The "freebusy" collection of methods.
+    - [ ] QueryRequest	Returns free/busy information for a set of calendars.
+- [ ] SettingsResource	The "settings" collection of methods.
+    - [ ] GetRequest	Returns a single user setting.
+    - [ ] ListRequest	Returns all user settings for the authenticated user.
+    - [ ] WatchRequest	Watch for changes to Settings resource   
+    
+## Drive API
+
+- [ ] AboutResource:	The "about" collection of methods.
+    - [ ] GetRequest:	Gets information about the user, the user's Drive, and system capabilities.
+- [ ] ChangesResource:	The "changes" collection of methods.
+    - [ ] GetStartPageTokenRequest:	Gets the starting pageToken for listing future changes.
+    - [ ] ListRequest:	Lists the changes for a user or Team Drive.
+    - [ ] WatchRequest:	Subscribes to changes for a user.
+- [ ] ChannelsResource:	The "channels" collection of methods.
+    - [ ] StopRequest:	Stop watching resources through this channel
+- [ ] CommentsResource:	The "comments" collection of methods.
+    - [ ] CreateRequest:	Creates a new comment on a file.
+    - [ ] DeleteRequest:	Deletes a comment.
+    - [ ] GetRequest:	Gets a comment by ID.
+    - [ ] ListRequest:	Lists a file's comments.
+    - [ ] UpdateRequest:	Updates a comment with patch semantics.
+- [ ] FilesResource:	The "files" collection of methods.
+    - [x] CopyRequest:	Creates a copy of a file and applies any requested updates with patch semantics. **Copy-GSDriveFile**
+    - [x] CreateMediaUpload:	Create media upload which supports resumable upload. **Start-GSDriveFileUpload**
+    - [x] CreateRequest:	Creates a new file. **New-GSDriveFile** **Start-GSDriveFileUpload**
+    - [ ] DeleteRequest:	Permanently deletes a file owned by the user without moving it to the trash. If the file belongs to a Team Drive the user must be an organizer on the parent. If the target is a folder, all descendants owned by the user are also deleted.
+    - [ ] EmptyTrashRequest:	Permanently deletes all of the user's trashed files.
+    - [x] ExportRequest:	Exports a Google Doc to the requested MIME type and returns the exported content. Please note that the exported content is limited to 10MB. **Export-GSDriveFile**
+    - [ ] GenerateIdsRequest:	Generates a set of file IDs which can be provided in create requests.
+    - [x] GetRequest:	Gets a file's metadata or content by ID. **Get-GSDriveFile**
+    - [x] ListRequest:	Lists or searches files. **Get-GSDriveFileList**
+    - [ ] UpdateMediaUpload:	Update media upload which supports resumable upload.
+    - [x] UpdateRequest:	Updates a file's metadata and/or content with patch semantics. **Update-GSDriveFile**
+    - [ ] WatchRequest:	Subscribes to changes to a file
+- [ ] PermissionsResource:	The "permissions" collection of methods.
+    - [x] CreateRequest:	Creates a permission for a file or Team Drive. **Add-GSDrivePermission**
+    - [ ] DeleteRequest:	Deletes a permission.
+    - [x] GetRequest:	Gets a permission by ID. **Get-GSDrivePermission**
+    - [x] ListRequest:	Lists a file's or Team Drive's permissions. **Get-GSDrivePermission**
+    - [ ] UpdateRequest:	Updates a permission with patch semantics.
+- [ ] RepliesResource:	The "replies" collection of methods.
+    - [ ] CreateRequest:	Creates a new reply to a comment.
+    - [ ] DeleteRequest:	Deletes a reply.
+    - [ ] GetRequest:	Gets a reply by ID.
+    - [ ] ListRequest:	Lists a comment's replies.
+    - [ ] UpdateRequest:	Updates a reply with patch semantics.
+- [ ] RevisionsResource:	The "revisions" collection of methods.
+    - [ ] DeleteRequest:	Permanently deletes a revision. This method is only applicable to files with binary content in Drive.
+    - [ ] GetRequest:	Gets a revision's metadata or content by ID.
+    - [ ] ListRequest:	Lists a file's revisions.
+    - [ ] UpdateRequest:	Updates a revision with patch semantics.
+- [x] TeamdrivesResource:	The "teamdrives" collection of methods.
+    - [x] CreateRequest:	Creates a new Team Drive. **New-GSTeamDrive**
+    - [x] DeleteRequest:	Permanently deletes a Team Drive for which the user is an organizer. The Team Drive cannot contain any untrashed items. **Remove-GSTeamDrive**
+    - [x] GetRequest:	Gets a Team Drive's metadata by ID. **Get-GSTeamDrive**
+    - [x] ListRequest:	Lists the user's Team Drives. **Get-GSTeamDrive**
+    - [x] UpdateRequest:	Updates a Team Drive's metadata **Update-GSTeamDrive**
+
+## Gmail API
+
+- [ ] DraftsResource:	The "drafts" collection of methods.
+    - [ ] CreateMediaUpload:	Create media upload which supports resumable upload.
+    - [ ] CreateRequest:	Creates a new draft with the DRAFT label.
+    - [ ] DeleteRequest:	Immediately and permanently deletes the specified draft. Does not simply trash it.
+    - [ ] GetRequest:	Gets the specified draft.
+    - [ ] ListRequest:	Lists the drafts in the user's mailbox.
+    - [ ] SendMediaUpload:	Send media upload which supports resumable upload.
+    - [ ] SendRequest:	Sends the specified, existing draft to the recipients in the To, Cc, and Bcc headers.
+    - [ ] UpdateMediaUpload:	Update media upload which supports resumable upload.
+    - [ ] UpdateRequest:	Replaces a draft's content.
+- [ ] GetProfileRequest:	Gets the current user's Gmail profile.
+- [ ] HistoryResource:	The "history" collection of methods.
+    - [ ] ListRequest:	Lists the history of all changes to the given mailbox. History results are returned in chronological order (increasing historyId).
+- [ ] LabelsResource:	The "labels" collection of methods.
+    - [ ] CreateRequest:	Creates a new label.
+    - [ ] DeleteRequest:	Immediately and permanently deletes the specified label and removes it from any messages and threads that it is applied to.
+    - [x] GetRequest:	Gets the specified label. **Get-GSGmailLabel**
+    - [x] ListRequest:	Lists all labels in the user's mailbox. **Get-GSGmailLabel**
+    - [ ] PatchRequest:	Updates the specified label. This method supports patch semantics.
+    - [ ] UpdateRequest:	Updates the specified label.
+- [ ] MessagesResource:	The "messages" collection of methods.
+    - [ ] AttachmentsResource:	The "attachments" collection of methods.
+        - [ ] GetRequest:	Gets the specified message attachment.
+    - [ ] BatchDeleteRequest:	Deletes many messages by message ID. Provides no guarantees that messages were not already deleted or even existed at all.
+    - [ ] BatchModifyRequest:	Modifies the labels on the specified messages.
+    - [x] DeleteRequest:	Immediately and permanently deletes the specified message. This operation cannot be undone. Prefer messages.trash instead. **Remove-GSGmailMessage**
+    - [x] GetRequest:	Gets the specified message. **Get-GSGmailMessage**
+    - [ ] ImportMediaUpload:	Import media upload which supports resumable upload.
+    - [ ] ImportRequest:	Imports a message into only this user's mailbox, with standard email delivery scanning and classification similar to receiving via SMTP. Does not send a message.
+    - [ ] InsertMediaUpload:	Insert media upload which supports resumable upload.
+    - [ ] InsertRequest:	Directly inserts a message into only this user's mailbox similar to IMAP APPEND, bypassing most scanning and classification. Does not send a message.
+    - [x] ListRequest:	Lists the messages in the user's mailbox. **Get-GSGmailMessageList**
+    - [ ] ModifyRequest:	Modifies the labels on the specified message.
+    - [ ] SendMediaUpload:	Send media upload which supports resumable upload.
+    - [x] SendRequest:	Sends the specified message to the recipients in the To, Cc, and Bcc headers. **Send-GmailMessage**
+    - [x] TrashRequest:	Moves the specified message to the trash. **Remove-GSGmailMessage**
+    - [x] UntrashRequest:	Removes the specified message from the trash. **Restore-GSGmailMessage**
+- [ ] SettingsResource:	The "settings" collection of methods.
+    - [x] FiltersResource:	The "filters" collection of methods.
+        - [x] CreateRequest:	Creates a filter. **Add-GSGmailFilter**
+        - [x] DeleteRequest:	Deletes a filter. **Remove-GSGmailFilter**
+        - [x] GetRequest:	Gets a filter. **Get-GSGmailFilter**
+        - [x] ListRequest:	Lists the message filters of a Gmail user. **Get-GSGmailFilter**
+    - [ ] ForwardingAddressesResource:	The "forwardingAddresses" collection of methods.
+        - [ ] CreateRequest:	Creates a forwarding address. If ownership verification is required, a message will be sent to the recipient and the resource's verification status will be set to pending; otherwise, the resource will be created with verification status set to accepted
+        - [ ] DeleteRequest:	Deletes the specified forwarding address and revokes any verification that may have been required
+        - [x] GetRequest:	Gets the specified forwarding address. **Get-GSGmailForwardingAddress**
+        - [x] ListRequest:	Lists the forwarding addresses for the specified account. **Get-GSGmailForwardingAddress**
+    - [ ] GetAutoForwardingRequest:	Gets the auto-forwarding setting for the specified account.
+    - [ ] GetImapRequest:	Gets IMAP settings.
+    - [ ] GetPopRequest:	Gets POP settings.
+    - [ ] GetVacationRequest:	Gets vacation responder settings.
+    - [ ] SendAsResource:	The "sendAs" collection of methods.
+        - [ ] CreateRequest:	Creates a custom "from" send-as alias. If an SMTP MSA is specified, Gmail will attempt to connect to the SMTP service to validate the configuration before creating the alias. If ownership verification is required for the alias, a message will be sent to the email address and the resource's verification status will be set to pending; otherwise, the resource will be created with verification status set to accepted. If a signature is provided, Gmail will sanitize the HTML before saving it with the alias
+        - [ ] DeleteRequest:	Deletes the specified send-as alias. Revokes any verification that may have been required for using it
+        - [ ] GetRequest:	Gets the specified send-as alias. Fails with an HTTP 404 error if the specified address is not a member of the collection.
+        - [ ] ListRequest:	Lists the send-as aliases for the specified account. The result includes the primary send- as address assiated with the account as well as any custom "from" aliases.
+        - [ ] PatchRequest:	Updates a send-as alias. If a signature is provided, Gmail will sanitize the HTML before saving it with the alias
+        - [ ] SmimeInfoResource:	The "smimeInfo" collection of methods.
+            - [ ] DeleteRequest:	Deletes the specified S/MIME config for the specified send-as alias.
+            - [ ] GetRequest:	Gets the specified S/MIME config for the specified send-as alias.
+            - [ ] InsertRequest:	Insert (upload) the given S/MIME config for the specified send-as alias. Note that pkcs12 format is required for the key.
+            - [ ] ListRequest:	Lists S/MIME configs for the specified send-as alias.
+            - [ ] SetDefaultRequest:	Sets the default S/MIME config for the specified send-as alias.
+            - [ ] UpdateRequest:	Updates a send-as alias. If a signature is provided, Gmail will sanitize the HTML before saving it with the alias
+            - [ ] VerifyRequest:	Sends a verification email to the specified send-as alias address. The verification status must be pending
+    - [ ] UpdateAutoForwardingRequest:	Updates the auto-forwarding setting for the specified account. A verified forwarding address must be specified when auto-forwarding is enabled
+    - [ ] UpdateImapRequest:	Updates IMAP settings.
+    - [ ] UpdatePopRequest:	Updates POP settings.
+    - [ ] UpdateVacationRequest:	Updates vacation responder settings.
+- [ ] StopRequest:	Stop receiving push notifications for the given user mailbox.
+- [ ] ThreadsResource:	The "threads" collection of methods.
+    - [ ] DeleteRequest:	Immediately and permanently deletes the specified thread. This operation cannot be undone. Prefer threads.trash instead.
+    - [ ] GetRequest:	Gets the specified thread.
+    - [ ] ListRequest:	Lists the threads in the user's mailbox.
+    - [ ] ModifyRequest:	Modifies the labels applied to the thread. This applies to all messages in the thread.
+    - [ ] TrashRequest:	Moves the specified thread to the trash.
+    - [ ] UntrashRequest:	Removes the specified thread from the trash.
+- [ ] WatchRequest:	Set up or update a push notification watch on the given user mailbox.

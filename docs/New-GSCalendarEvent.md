@@ -5,11 +5,20 @@ Creates a new calendar event
 
 ## SYNTAX
 
+### AttendeeEmails (Default)
 ```
-New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-User <String[]>] [-CalendarID <String>]
- [-Location <String>] [-EventColor <String>] [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>]
- [-StartDate <String>] [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>]
- [<CommonParameters>]
+New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-User <String[]>] [-CalendarID <String[]>]
+ [-AttendeeEmails <String[]>] [-Location <String>] [-EventColor <String>] [-LocalStartDateTime <DateTime>]
+ [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>] [-UTCStartDateTime <String>]
+ [-UTCEndDateTime <String>] [<CommonParameters>]
+```
+
+### AttendeeObjects
+```
+New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-User <String[]>] [-CalendarID <String[]>]
+ [-Attendees <EventAttendee[]>] [-Location <String>] [-EventColor <String>] [-LocalStartDateTime <DateTime>]
+ [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>] [-UTCStartDateTime <String>]
+ [-UTCEndDateTime <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -80,7 +89,7 @@ The calendar ID of the calendar you would like to list events from.
 Defaults to the user's primary calendar.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases:
 
@@ -88,6 +97,40 @@ Required: False
 Position: Named
 Default value: Primary
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -AttendeeEmails
+The email addresses of the attendees to add. 
+
+NOTE: This performs simple adds without additional attendee options.
+If additional options are needed, use the Attendees parameter instead.
+
+```yaml
+Type: String[]
+Parameter Sets: AttendeeEmails
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Attendees
+The EventAttendee object(s) to add.
+Use Add-GSEventAttendee with this parameter for best results.
+
+```yaml
+Type: EventAttendee[]
+Parameter Sets: AttendeeObjects
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

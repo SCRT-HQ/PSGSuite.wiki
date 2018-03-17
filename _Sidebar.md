@@ -16,6 +16,7 @@
 ### Calendar
 * [Get-GSCalendarEventList](Get-GSCalendarEventList)
 * [New-GSCalendarEvent](New-GSCalendarEvent)
+* [Update-GSCalendarEvent](Update-GSCalendarEvent)
 
 ### Configuration
 * [Get-PSGSuiteConfig](Get-PSGSuiteConfig)
@@ -46,15 +47,24 @@
 
 ### Gmail
 * [Add-GSGmailFilter](Add-GSGmailFilter)
+* [Add-GSGmailForwardingAddress](Add-GSGmailForwardingAddress)
+* [Get-GSGmailAutoForwardingSettings](Get-GSGmailAutoForwardingSettings)
 * [Get-GSGmailFilter](Get-GSGmailFilter)
 * [Get-GSGmailForwardingAddress](Get-GSGmailForwardingAddress)
+* [Get-GSGmailImapSettings](Get-GSGmailImapSettings)
 * [Get-GSGmailLabel](Get-GSGmailLabel)
 * [Get-GSGmailMessage](Get-GSGmailMessage)
 * [Get-GSGmailMessageList](Get-GSGmailMessageList)
+* [Get-GSGmailPopSettings](Get-GSGmailPopSettings)
+* [Get-GSGmailVacationSettings](Get-GSGmailVacationSettings)
 * [Remove-GSGmailFilter](Remove-GSGmailFilter)
 * [Remove-GSGmailMessage](Remove-GSGmailMessage)
 * [Restore-GSGmailMessage](Restore-GSGmailMessage)
 * [Send-GmailMessage](Send-GmailMessage)
+* [Update-GSGmailAutoForwardingSettings](Update-GSGmailAutoForwardingSettings)
+* [Update-GSGmailImapSettings](Update-GSGmailImapSettings)
+* [Update-GSGmailPopSettings](Update-GSGmailPopSettings)
+* [Update-GSGmailVacationSettings](Update-GSGmailVacationSettings)
 
 ### Groups
 * [Add-GSGroupMember](Add-GSGroupMember)
@@ -70,6 +80,7 @@
 * [Update-GSGroupSettings](Update-GSGroupSettings)
 
 ### Helpers
+* [Add-GSEventAttendee](Add-GSEventAttendee)
 * [Add-GSUserAddress](Add-GSUserAddress)
 * [Add-GSUserExternalId](Add-GSUserExternalId)
 * [Add-GSUserPhone](Add-GSUserPhone)
@@ -88,6 +99,10 @@
 * [New-GSOrganizationalUnit](New-GSOrganizationalUnit)
 * [Remove-GSOrganizationalUnit](Remove-GSOrganizationalUnit)
 * [Update-GSOrganizationalUnit](Update-GSOrganizationalUnit)
+
+### Reports
+* [Get-GSActivityReport](Get-GSActivityReport)
+* [Get-GSUsageReport](Get-GSUsageReport)
 
 ### Resources
 * [Get-GSResource](Get-GSResource)
@@ -132,3 +147,4 @@
 * [Remove-GSUser](Remove-GSUser)
 * [Restore-GSUser](Restore-GSUser)
 * [Update-GSUser](Update-GSUser)
+

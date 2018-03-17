@@ -6,7 +6,7 @@ Gets the calendar events for a user
 ## SYNTAX
 
 ```
-Get-GSCalendarEventList [[-User] <String[]>] [-CalendarID <String>] [-Filter <String>] [-OrderBy <String>]
+Get-GSCalendarEventList [[-User] <String[]>] [-CalendarId <String>] [-Filter <String>] [-OrderBy <String>]
  [-MaxAttendees <Int32>] [-PageSize <Int32>] [-ShowDeleted] [-ShowHiddenInvitations] [-SingleEvents]
  [-TimeMin <DateTime>] [-TimeMax <DateTime>] [<CommonParameters>]
 ```
@@ -29,7 +29,7 @@ This gets the single events on the primary calendar of the Admin for the week of
 The primary email or UserID of the user.
 You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config.
 
-Defaults to the AdminEmail in the config.
+Defaults to the AdminEmail in the config
 
 ```yaml
 Type: String[]
@@ -43,10 +43,10 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
-### -CalendarID
+### -CalendarId
 The calendar ID of the calendar you would like to list events from.
 
-Defaults to the user's primary calendar.
+Defaults to the user's primary calendar
 
 ```yaml
 Type: String

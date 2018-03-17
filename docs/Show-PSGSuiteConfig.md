@@ -6,7 +6,7 @@ Returns the currently loaded config
 ## SYNTAX
 
 ```
-Show-PSGSuiteConfig
+Show-PSGSuiteConfig [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -20,6 +20,10 @@ Show-PSGSuiteConfig
 ```
 
 ## PARAMETERS
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
