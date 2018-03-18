@@ -1,7 +1,8 @@
 # Getting Started
-* [Home](https://github.com/nferrell/PSGSuite/wiki/home)
-* [Initial Setup](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup)
-* [Using With Multiple Computers or Admins](https://github.com/nferrell/PSGSuite/wiki/Using-With-Multiple-Computers-or-Admins)
+* [Home](Home)
+* [Initial Setup](Initial-Setup)
+* [Using With Multiple Computers or Admins](Using-With-Multiple-Computers-or-Admins)
+* [API to Function Map](API-to-Function-Map) _Work in Progress_
 
 # Examples
 
