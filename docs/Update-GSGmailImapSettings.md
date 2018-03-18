@@ -74,11 +74,11 @@ Accept wildcard characters: False
 The action that will be executed on a message when it is marked as deleted and expunged from the last visible IMAP folder. 
 
 Acceptable values are:
-"archive": Archive messages marked as deleted.
-"deleteForever": Immediately and permanently delete messages marked as deleted.
+* "archive": Archive messages marked as deleted.
+* "deleteForever": Immediately and permanently delete messages marked as deleted.
 The expunged messages cannot be recovered.
-"expungeBehaviorUnspecified": Unspecified behavior.
-"trash": Move messages marked as deleted to the trash.
+* "expungeBehaviorUnspecified": Unspecified behavior.
+* "trash": Move messages marked as deleted to the trash.
 
 ```yaml
 Type: String

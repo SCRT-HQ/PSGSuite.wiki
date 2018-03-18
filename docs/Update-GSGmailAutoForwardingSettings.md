@@ -46,11 +46,11 @@ Accept wildcard characters: False
 The state that a message should be left in after it has been forwarded. 
 
 Acceptable values are:
-"archive": Archive the message.
-"dispositionUnspecified": Unspecified disposition.
-"leaveInInbox": Leave the message in the INBOX.
-"markRead": Leave the message in the INBOX and mark it as read.
-"trash": Move the message to the TRASH.
+* "archive": Archive the message.
+* "dispositionUnspecified": Unspecified disposition.
+* "leaveInInbox": Leave the message in the INBOX.
+* "markRead": Leave the message in the INBOX and mark it as read.
+* "trash": Move the message to the TRASH.
 
 ```yaml
 Type: String
