@@ -2,7 +2,7 @@
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
 * [Using With Multiple Computers or Admins](Using-With-Multiple-Computers-or-Admins)
-* [API to Function Map](API-to-Function-Map) _Work in Progress_
+* [API to Function Map](API-to-Function-Map) _(Work in Progress)_
 
 # Examples
 
