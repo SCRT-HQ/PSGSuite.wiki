@@ -335,10 +335,10 @@
             - [ ] SetDefaultRequest:	Sets the default S/MIME config for the specified send-as alias.
             - [ ] UpdateRequest:	Updates a send-as alias. If a signature is provided, Gmail will sanitize the HTML before saving it with the alias
             - [ ] VerifyRequest:	Sends a verification email to the specified send-as alias address. The verification status must be pending
-    - [ ] UpdateAutoForwardingRequest:	Updates the auto-forwarding setting for the specified account. A verified forwarding address must be specified when auto-forwarding is enabled
-    - [ ] UpdateImapRequest:	Updates IMAP settings.
-    - [ ] UpdatePopRequest:	Updates POP settings.
-    - [ ] UpdateVacationRequest:	Updates vacation responder settings.
+    - [x] UpdateAutoForwardingRequest:	Updates the auto-forwarding setting for the specified account. A verified forwarding address must be specified when auto-forwarding is enabled **Update-GSGmailAutoForwardingSettings**
+    - [x] UpdateImapRequest:	Updates IMAP settings. **Update-GSGmailImapSettings**
+    - [x] UpdatePopRequest:	Updates POP settings. **Update-GSGmailPopSettings**
+    - [x] UpdateVacationRequest:	Updates vacation responder settings. **Update-GSGmailVacationSettings**
 - [ ] StopRequest:	Stop receiving push notifications for the given user mailbox.
 - [ ] ThreadsResource:	The "threads" collection of methods.
     - [ ] DeleteRequest:	Immediately and permanently deletes the specified thread. This operation cannot be undone. Prefer threads.trash instead.
