@@ -317,10 +317,10 @@
         - [ ] DeleteRequest:	Deletes the specified forwarding address and revokes any verification that may have been required
         - [x] GetRequest:	Gets the specified forwarding address. **Get-GSGmailForwardingAddress**
         - [x] ListRequest:	Lists the forwarding addresses for the specified account. **Get-GSGmailForwardingAddress**
-    - [ ] GetAutoForwardingRequest:	Gets the auto-forwarding setting for the specified account.
-    - [ ] GetImapRequest:	Gets IMAP settings.
-    - [ ] GetPopRequest:	Gets POP settings.
-    - [ ] GetVacationRequest:	Gets vacation responder settings.
+    - [x] GetAutoForwardingRequest:	Gets the auto-forwarding setting for the specified account. **Get-GSGmailAutoForwardingSettings**
+    - [x] GetImapRequest:	Gets IMAP settings. **Get-GSGmailImapSettings**
+    - [x] GetPopRequest:	Gets POP settings. **Get-GSGmailPopSettings**
+    - [x] GetVacationRequest:	Gets vacation responder settings. **Get-GSGmailVacationSettings**
     - [ ] SendAsResource:	The "sendAs" collection of methods.
         - [ ] CreateRequest:	Creates a custom "from" send-as alias. If an SMTP MSA is specified, Gmail will attempt to connect to the SMTP service to validate the configuration before creating the alias. If ownership verification is required for the alias, a message will be sent to the email address and the resource's verification status will be set to pending; otherwise, the resource will be created with verification status set to accepted. If a signature is provided, Gmail will sanitize the HTML before saving it with the alias
         - [ ] DeleteRequest:	Deletes the specified send-as alias. Revokes any verification that may have been required for using it
