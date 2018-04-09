@@ -54,10 +54,10 @@
     - [ ] InsertRequest:	Inserts a domain of the customer.
     - [ ] ListRequest:	Lists the domains of the customer.
 - [ ] GroupsResource:	The "groups" collection of methods.
-    - [ ] AliasesResource:	The "aliases" collection of methods.
-        - [ ] DeleteRequest:	Remove a alias for the group
-        - [ ] InsertRequest:	Add a alias for the group
-        - [ ] ListRequest:	List all aliases for a group
+    - [x] AliasesResource:	The "aliases" collection of methods.
+        - [x] DeleteRequest:	Remove a alias for the group **Remove-GSGroupAlias**
+        - [x] InsertRequest:	Add a alias for the group **New-GSGroupAlias**
+        - [x] ListRequest:	List all aliases for a group **Get-GSGroupAlias**
     - [x] DeleteRequest:	Delete Group **Remove-GSGroup**
     - [x] GetRequest:	Retrieve Group **Get-GSGroup**
     - [x] InsertRequest:	Create Group **New-GSGroup**
@@ -143,9 +143,9 @@
     - [x] ListRequest:	Returns the set of tokens specified user has issued to 3rd party applications. **Get-GSUserToken**
 - [ ] UsersResource:	The "users" collection of methods.
     - [ ] AliasesResource:	The "aliases" collection of methods.
-        - [ ] DeleteRequest:	Remove a alias for the user
-        - [ ] InsertRequest:	Add a alias for the user
-        - [ ] ListRequest:	List all aliases for a user
+        - [x] DeleteRequest:	Remove a alias for the user **Remove-GSUserAlias**
+        - [x] InsertRequest:	Add a alias for the user **New-GSUserAlias**
+        - [x] ListRequest:	List all aliases for a user **Get-GSUserAlias**
         - [ ] WatchRequest:	Watch for changes in user aliases list
     - [x] DeleteRequest:	Delete user **Remove-GSUser**
     - [x] GetRequest:	retrieve user **Get-GSUser**
@@ -177,10 +177,10 @@
     - [ ] UpdateRequest	Updates an access control rule.
     - [ ] WatchRequest	Watch for changes to ACL resources.
 - [ ] CalendarListResource	The "calendarList" collection of methods.
-    - [ ] DeleteRequest	Deletes an entry on the user's calendar list.
-    - [ ] GetRequest	Returns an entry on the user's calendar list.
-    - [ ] InsertRequest	Adds an entry to the user's calendar list.
-    - [ ] ListRequest	Returns entries on the user's calendar list.
+    - [x] DeleteRequest	Deletes an entry on the user's calendar list. **Remove-GSCalendarSubscription**
+    - [x] GetRequest	Returns an entry on the user's calendar list. **Get-GSCalendarSubscription**
+    - [x] InsertRequest	Adds an entry to the user's calendar list. **Add-GSCalendarSubscription**
+    - [x] ListRequest	Returns entries on the user's calendar list. **Get-GSCalendarSubscription**
     - [ ] PatchRequest	Updates an entry on the user's calendar list. This method supports patch semantics.
     - [ ] UpdateRequest	Updates an entry on the user's calendar list.
     - [ ] WatchRequest	Watch for changes to CalendarList resources.
