@@ -15,8 +15,11 @@
 # Function Help
 
 ### Calendar
+* [Add-GSCalendarSubscription](Add-GSCalendarSubscription)
 * [Get-GSCalendarEventList](Get-GSCalendarEventList)
+* [Get-GSCalendarSubscription](Get-GSCalendarSubscription)
 * [New-GSCalendarEvent](New-GSCalendarEvent)
+* [Remove-GSCalendarSubscription](Remove-GSCalendarSubscription)
 * [Update-GSCalendarEvent](Update-GSCalendarEvent)
 
 ### Configuration
@@ -71,10 +74,13 @@
 * [Add-GSGroupMember](Add-GSGroupMember)
 * [Add-GSPrincipalGroupMembership](Add-GSPrincipalGroupMembership)
 * [Get-GSGroup](Get-GSGroup)
+* [Get-GSGroupAlias](Get-GSGroupAlias)
 * [Get-GSGroupMember](Get-GSGroupMember)
 * [Get-GSGroupSettings](Get-GSGroupSettings)
 * [New-GSGroup](New-GSGroup)
+* [New-GSGroupAlias](New-GSGroupAlias)
 * [Remove-GSGroup](Remove-GSGroup)
+* [Remove-GSGroupAlias](Remove-GSGroupAlias)
 * [Remove-GSGroupMember](Remove-GSGroupMember)
 * [Remove-GSPrincipalGroupMembership](Remove-GSPrincipalGroupMembership)
 * [Set-GSGroupSettings](Set-GSGroupSettings)
@@ -143,9 +149,12 @@
 
 ### Users
 * [Get-GSUser](Get-GSUser)
+* [Get-GSUserAlias](Get-GSUserAlias)
 * [Get-GSUserPhoto](Get-GSUserPhoto)
 * [New-GSUser](New-GSUser)
+* [New-GSUserAlias](New-GSUserAlias)
 * [Remove-GSUser](Remove-GSUser)
+* [Remove-GSUserAlias](Remove-GSUserAlias)
 * [Restore-GSUser](Restore-GSUser)
 * [Update-GSUser](Update-GSUser)
 
