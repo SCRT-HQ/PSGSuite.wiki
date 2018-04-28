@@ -32,6 +32,11 @@
 * [Get-GSDataTransferApplication](Get-GSDataTransferApplication)
 * [Start-GSDataTransfer](Start-GSDataTransfer)
 
+### Delegation
+* [Add-GSGmailDelegate](Add-GSGmailDelegate)
+* [Get-GSGmailDelegates](Get-GSGmailDelegates)
+* [Remove-GSGmailDelegate](Remove-GSGmailDelegate)
+
 ### Drive
 * [Add-GSDrivePermission](Add-GSDrivePermission)
 * [Copy-GSDriveFile](Copy-GSDriveFile)

@@ -9,7 +9,7 @@ Updates a user
 Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
  [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
  [-Suspended] [-Addresses <UserAddress[]>] [-Phones <UserPhone[]>] [-ExternalIds <UserExternalId[]>]
- [-IncludeInGlobalAddressList] [-IpWhitelisted] [<CommonParameters>]
+ [-IncludeInGlobalAddressList] [-IpWhitelisted] [-CustomSchemas <Hashtable>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -246,6 +246,25 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -CustomSchemas
+Custom user attribute values to add to the user's account.
+This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.
+@{schemaName = @{fieldName = $fieldValue}}
+
+The Custom Schema and it's fields **MUST** exist prior to updating these values for a user otherwise it will return an error.
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
