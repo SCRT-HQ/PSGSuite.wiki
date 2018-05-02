@@ -254,7 +254,11 @@ Accept wildcard characters: False
 Custom user attribute values to add to the user's account.
 This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.: 
 
+<<<<<<< HEAD
     Update-GSUser -User john.smith@domain.com -CustomSchemas @{
+=======
+    @{
+>>>>>>> 3ac1dc932447180c19d18edd208627783d579b46
         schemaName1 = @{
             fieldName1 = $fieldValue1
             fieldName2 = $fieldValue2
@@ -266,7 +270,11 @@ This parameter only accepts a hashtable where the keys are Schema Names and the 
 
 If you need to CLEAR a custom schema value, simply pass $null as the value(s) for the fieldName in the hashtable, i.e.:
 
+<<<<<<< HEAD
     Update-GSUser -User john.smith@domain.com -CustomSchemas @{
+=======
+    @{
+>>>>>>> 3ac1dc932447180c19d18edd208627783d579b46
         schemaName1 = @{
             fieldName1 = $null
             fieldName2 = $null
