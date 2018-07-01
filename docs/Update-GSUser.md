@@ -9,7 +9,8 @@ Updates a user
 Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
  [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
  [-Suspended] [-Addresses <UserAddress[]>] [-Phones <UserPhone[]>] [-ExternalIds <UserExternalId[]>]
- [-IncludeInGlobalAddressList] [-IpWhitelisted] [-CustomSchemas <Hashtable>] [<CommonParameters>]
+ [-IncludeInGlobalAddressList] [-IpWhitelisted] [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -250,6 +251,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -IsAdmin
+If true, the user will be made a SuperAdmin.
+If $false, the user will have SuperAdmin privileges revoked.
+
+Requires confirmation.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -CustomSchemas
 Custom user attribute values to add to the user's account.
 This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.: 
@@ -282,6 +301,37 @@ The Custom Schema and it's fields **MUST** exist prior to updating these values 
 Type: Hashtable
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
 
 Required: False
 Position: Named

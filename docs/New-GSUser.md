@@ -9,7 +9,7 @@ Creates a new G Suite user
 New-GSUser [-PrimaryEmail] <String> -GivenName <String> -FamilyName <String> [-FullName <String>]
  -Password <SecureString> [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>] [-Suspended]
  [-Addresses <UserAddress[]>] [-Phones <UserPhone[]>] [-ExternalIds <UserExternalId[]>]
- [-IncludeInGlobalAddressList] [-IpWhitelisted] [<CommonParameters>]
+ [-IncludeInGlobalAddressList] [-IpWhitelisted] [-CustomSchemas <Hashtable>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -235,6 +235,47 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -CustomSchemas
+Custom user attribute values to add to the user's account. 
+
+The Custom Schema and it's fields **MUST** exist prior to updating these values for a user otherwise it will return an error.
+
+This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.: 
+
+    Update-GSUser -User john.smith@domain.com -CustomSchemas @{
+        schemaName1 = @{
+            fieldName1 = $fieldValue1
+            fieldName2 = $fieldValue2
+        }
+        schemaName2 = @{
+            fieldName3 = $fieldValue3
+        }
+    }
+
+If you need to CLEAR a custom schema value, simply pass $null as the value(s) for the fieldName in the hashtable, i.e.:
+
+    Update-GSUser -User john.smith@domain.com -CustomSchemas @{
+        schemaName1 = @{
+            fieldName1 = $null
+            fieldName2 = $null
+        }
+        schemaName2 = @{
+            fieldName3 = $null
+        }
+    }
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

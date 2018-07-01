@@ -7,13 +7,13 @@ Gets Calendar Resources (Calendars, Buildings & Features supported)
 
 ### List (Default)
 ```
-Get-GSResource [-Resource <String>] [-Filter <String[]>] [-OrderBy <String[]>] [-PageSize <Int32>]
+Get-GSResource [[-Resource] <String>] [-Filter <String[]>] [-OrderBy <String[]>] [-PageSize <Int32>]
  [<CommonParameters>]
 ```
 
 ### Get
 ```
-Get-GSResource [-Id] <String[]> [-Resource <String>] [<CommonParameters>]
+Get-GSResource [-Id] <String[]> [[-Resource] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -41,7 +41,7 @@ Aliases:
 Required: True
 Position: 1
 Default value: None
-Accept pipeline input: True (ByPropertyName)
+Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
@@ -62,7 +62,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 2
 Default value: Calendars
 Accept pipeline input: False
 Accept wildcard characters: False

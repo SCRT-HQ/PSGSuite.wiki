@@ -7,12 +7,12 @@ Gets the group member list of a target group
 
 ### List (Default)
 ```
-Get-GSGroupMember [-Identity] <String> [-Roles <String[]>] [-PageSize <Int32>] [<CommonParameters>]
+Get-GSGroupMember [-Identity] <String[]> [-Roles <String[]>] [-PageSize <Int32>] [<CommonParameters>]
 ```
 
 ### Get
 ```
-Get-GSGroupMember [-Identity] <String> [[-Member] <String[]>] [<CommonParameters>]
+Get-GSGroupMember [-Identity] <String[]> [[-Member] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,7 +34,7 @@ Returns the list of owners and managers of the group "admins@domain.com"
 The email or GroupID of the target group
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
 Aliases: GroupEmail, Group, Email
 

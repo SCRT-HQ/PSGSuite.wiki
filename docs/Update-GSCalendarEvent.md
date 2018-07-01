@@ -192,7 +192,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: (Get-Date)
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -210,7 +210,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: (Get-Date).AddMinutes(30)
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

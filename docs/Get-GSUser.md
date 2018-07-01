@@ -13,8 +13,8 @@ Get-GSUser [[-User] <String[]>] [-Projection <String>] [-CustomFieldMask <String
 
 ### List
 ```
-Get-GSUser [-Filter <String[]>] [-SearchBase <String>] [-SearchScope <String>] [-ShowDeleted]
- [-Projection <String>] [-CustomFieldMask <String>] [-ViewType <String>] [-Fields <String[]>]
+Get-GSUser [-Filter <String[]>] [-Domain <String>] [-SearchBase <String>] [-SearchScope <String>]
+ [-ShowDeleted] [-Projection <String>] [-CustomFieldMask <String>] [-ViewType <String>] [-Fields <String[]>]
  [-PageSize <Int32>] [-OrderBy <String>] [-SortOrder <String>] [<CommonParameters>]
 ```
 
@@ -68,7 +68,7 @@ Aliases: PrimaryEmail, UserKey, Mail, Email
 Required: False
 Position: 1
 Default value: $Script:PSGSuite.AdminEmail
-Accept pipeline input: True (ByPropertyName)
+Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
@@ -84,6 +84,22 @@ Please use Google's filter operators and syntax to ensure best results
 Type: String[]
 Parameter Sets: List
 Aliases: Query
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Domain
+The specific domain you would like to list users for.
+Useful for customers with multiple domains.
+
+```yaml
+Type: String
+Parameter Sets: List
+Aliases:
 
 Required: False
 Position: Named
@@ -108,7 +124,7 @@ Accept wildcard characters: False
 ```
 
 ### -SearchScope
-The depth at which to return the list of Users
+The depth at which to return the list of users
 
 Available values are:
 * "Base": only return the users specified in the SearchBase

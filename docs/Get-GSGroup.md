@@ -8,12 +8,12 @@ Returns the full group list if -Group is excluded
 
 ### List (Default)
 ```
-Get-GSGroup [-Fields <String[]>] [-Where_IsAMember <String>] [-PageSize <Int32>] [<CommonParameters>]
+Get-GSGroup [-Where_IsAMember <String>] [-PageSize <Int32>] [<CommonParameters>]
 ```
 
 ### Get
 ```
-Get-GSGroup [[-Group] <String[]>] [-Fields <String[]>] [<CommonParameters>]
+Get-GSGroup [-Group] <String[]> [-Fields <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -41,7 +41,7 @@ Type: String[]
 Parameter Sets: Get
 Aliases: Email
 
-Required: False
+Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
@@ -53,7 +53,7 @@ The fields to return in the response
 
 ```yaml
 Type: String[]
-Parameter Sets: (All)
+Parameter Sets: Get
 Aliases:
 
 Required: False

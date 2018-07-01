@@ -8,13 +8,13 @@ Exports a Drive file as if you chose "Export" from the File menu when viewing th
 ### Depth (Default)
 ```
 Export-GSDriveFile [-FileID] <String> [-User <String>] -Type <String> [-OutFilePath <String>]
- [-Projection <String>] [<CommonParameters>]
+ [-Projection <String>] [-Force] [<CommonParameters>]
 ```
 
 ### Fields
 ```
 Export-GSDriveFile [-FileID] <String> [-User <String>] -Type <String> [-OutFilePath <String>]
- [-Fields <String[]>] [<CommonParameters>]
+ [-Fields <String[]>] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -106,7 +106,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: (Get-Location).Path
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -143,6 +143,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Force
+{{Fill Force Description}}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
