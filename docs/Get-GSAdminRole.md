@@ -12,7 +12,7 @@ Get-GSAdminRole [-PageSize <Int32>] [<CommonParameters>]
 
 ### Get
 ```
-Get-GSAdminRole [-RoleId] <String[]> [<CommonParameters>]
+Get-GSAdminRole [-RoleId] <Int64[]> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,7 +29,7 @@ Gets the list of Admin Roles
 
 ### EXAMPLE 2
 ```
-Get-GSAdminRole -RoleId '9191482342768644','9191482342768642'
+Get-GSAdminRole -RoleId 9191482342768644,9191482342768642
 ```
 
 Gets the admin roles matching the provided Ids
@@ -42,7 +42,7 @@ The RoleId(s) you would like to retrieve info for.
 If left blank, returns the full list of Roles
 
 ```yaml
-Type: String[]
+Type: Int64[]
 Parameter Sets: Get
 Aliases:
 
@@ -63,7 +63,7 @@ Aliases: MaxResults
 
 Required: False
 Position: Named
-Default value: 500
+Default value: 0
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

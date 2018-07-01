@@ -1,3 +1,4 @@
+git pull -f
 $strings = @('# Getting Started
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
@@ -29,7 +30,6 @@ Get-ChildItem (Resolve-Path "..\PSGSuite\PSGSuite\Public").Path -Directory | Sor
 }
 Set-Content -Path (Resolve-Path ".\_Sidebar.md").Path -Value $strings -Force
 
-git pull -f
 git add .
 git commit -m "updated docs and sidebar @ $(Get-Date -Format "o")"
 git push

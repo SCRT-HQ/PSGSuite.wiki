@@ -128,8 +128,16 @@
 * [Remove-GSResource](Remove-GSResource)
 * [Update-GSResource](Update-GSResource)
 
+### RoleAssignments
+* [Get-GSAdminRoleAssignment](Get-GSAdminRoleAssignment)
+* [New-GSAdminRoleAssignment](New-GSAdminRoleAssignment)
+* [Remove-GSAdminRoleAssignment](Remove-GSAdminRoleAssignment)
+
 ### Roles
 * [Get-GSAdminRole](Get-GSAdminRole)
+* [New-GSAdminRole](New-GSAdminRole)
+* [Remove-GSAdminRole](Remove-GSAdminRole)
+* [Update-GSAdminRole](Update-GSAdminRole)
 
 ### Schemas
 * [Get-GSUserSchema](Get-GSUserSchema)
