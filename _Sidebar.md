@@ -16,8 +16,10 @@
 
 ### Calendar
 * [Add-GSCalendarSubscription](Add-GSCalendarSubscription)
+* [Get-GSCalendarACL](Get-GSCalendarACL)
 * [Get-GSCalendarEventList](Get-GSCalendarEventList)
 * [Get-GSCalendarSubscription](Get-GSCalendarSubscription)
+* [New-GSCalendarACL](New-GSCalendarACL)
 * [New-GSCalendarEvent](New-GSCalendarEvent)
 * [Remove-GSCalendarSubscription](Remove-GSCalendarSubscription)
 * [Update-GSCalendarEvent](Update-GSCalendarEvent)
@@ -45,9 +47,11 @@
 * [Get-GSDriveFileList](Get-GSDriveFileList)
 * [Get-GSDriveFileUploadStatus](Get-GSDriveFileUploadStatus)
 * [Get-GSDrivePermission](Get-GSDrivePermission)
+* [Get-GSDriveProfile](Get-GSDriveProfile)
 * [Get-GSTeamDrive](Get-GSTeamDrive)
 * [New-GSDriveFile](New-GSDriveFile)
 * [New-GSTeamDrive](New-GSTeamDrive)
+* [Remove-GSDrivePermission](Remove-GSDrivePermission)
 * [Remove-GSTeamDrive](Remove-GSTeamDrive)
 * [Start-GSDriveFileUpload](Start-GSDriveFileUpload)
 * [Update-GSDriveFile](Update-GSDriveFile)
@@ -65,6 +69,7 @@
 * [Get-GSGmailMessage](Get-GSGmailMessage)
 * [Get-GSGmailMessageList](Get-GSGmailMessageList)
 * [Get-GSGmailPopSettings](Get-GSGmailPopSettings)
+* [Get-GSGmailProfile](Get-GSGmailProfile)
 * [Get-GSGmailVacationSettings](Get-GSGmailVacationSettings)
 * [Remove-GSGmailFilter](Remove-GSGmailFilter)
 * [Remove-GSGmailMessage](Remove-GSGmailMessage)
@@ -98,6 +103,7 @@
 * [Add-GSUserPhone](Add-GSUserPhone)
 * [Add-GSUserSchemaField](Add-GSUserSchemaField)
 * [Block-CoreCLREncryptionWarning](Block-CoreCLREncryptionWarning)
+* [Compare-ModuleVersion](Compare-ModuleVersion)
 * [Unblock-CoreCLREncryptionWarning](Unblock-CoreCLREncryptionWarning)
 
 ### Licensing
@@ -121,6 +127,9 @@
 * [New-GSResource](New-GSResource)
 * [Remove-GSResource](Remove-GSResource)
 * [Update-GSResource](Update-GSResource)
+
+### Roles
+* [Get-GSAdminRole](Get-GSAdminRole)
 
 ### Schemas
 * [Get-GSUserSchema](Get-GSUserSchema)
