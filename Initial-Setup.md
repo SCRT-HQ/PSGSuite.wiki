@@ -115,6 +115,7 @@ _**Bleeding edge fans, contributors, etc**_
 3. Expand 'Advanced Settings'
 4. Click 'Manage API client access'
 5. Take the ServiceAccountClientID you copied to Notepad earlier (e.g. _10264827741861193783987_) and paste it in the left field for 'Client Name'
+    * If you have already set up a PSGSuiteConfig, you can retrieve your ServiceAccountClientId by running `(Show-PSGSuiteConfig).ServiceAccountClientId`
 6. Copy / paste the following scopes together on the right field for 'One or more API scopes':
 
 ```

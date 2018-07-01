@@ -22,36 +22,24 @@ Gets a specific Admin Role or the list of Admin Roles
 
 ### EXAMPLE 1
 ```
-Get-GSUser
+Get-GSAdminRole
 ```
 
-Gets the user info for the AdminEmail on the config
+Gets the list of Admin Roles
 
 ### EXAMPLE 2
 ```
-Get-GSUser -Filter *
+Get-GSAdminRole -RoleId '9191482342768644','9191482342768642'
 ```
 
-Gets the list of users
-
-### EXAMPLE 3
-```
-Get-GSUser -Filter "IsAdmin -eq '$true'"
-```
-
-Gets the list of SuperAdmin users
-
-### EXAMPLE 4
-```
-Get-GSUser -Filter "IsEnrolledIn2Sv -eq '$false'" -SearchBase /Contractors -SearchScope Subtree
-```
-
-Gets the list of users not currently enrolled in 2-Step Verification from the Contractors OrgUnit or any OrgUnits underneath it
+Gets the admin roles matching the provided Ids
 
 ## PARAMETERS
 
 ### -RoleId
-{{Fill RoleId Description}}
+The RoleId(s) you would like to retrieve info for.
+
+If left blank, returns the full list of Roles
 
 ```yaml
 Type: String[]
