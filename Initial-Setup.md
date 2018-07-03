@@ -148,6 +148,8 @@ https://www.googleapis.com/auth/gmail.settings.basic,
 https://www.googleapis.com/auth/gmail.settings.sharing,
 https://www.googleapis.com/auth/plus.login,
 https://www.googleapis.com/auth/plus.me,
+https://www.googleapis.com/auth/tasks,
+https://www.googleapis.com/auth/tasks.readonly,
 https://www.googleapis.com/auth/urlshortener,
 https://www.googleapis.com/auth/userinfo.email,
 https://www.googleapis.com/auth/userinfo.profile
