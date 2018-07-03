@@ -105,6 +105,7 @@ _**Bleeding edge fans, contributors, etc**_
   * Google Sheets API
   * Google+ API
   * Groups Settings API
+  * Tasks API
   * URL Shortener API
 
 ***
