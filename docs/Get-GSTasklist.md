@@ -7,12 +7,12 @@ Gets a specific Tasklist or the list of Tasklists
 
 ### List (Default)
 ```
-Get-GSTasklist [[-User] <String[]>] [-PageSize <Int32>] [<CommonParameters>]
+Get-GSTasklist [[-User] <String>] [-PageSize <Int32>] [<CommonParameters>]
 ```
 
 ### Get
 ```
-Get-GSTasklist [[-User] <String[]>] [[-Tasklist] <String[]>] [<CommonParameters>]
+Get-GSTasklist [[-Tasklist] <String[]>] [[-User] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -36,23 +36,6 @@ Gets the Tasklist matching the provided Id owned by John
 
 ## PARAMETERS
 
-### -User
-The User who owns the Tasklist.
-
-Defaults to the AdminUser's email.
-
-```yaml
-Type: String[]
-Parameter Sets: (All)
-Aliases: PrimaryEmail, UserKey, Mail, Email
-
-Required: False
-Position: 1
-Default value: $Script:PSGSuite.AdminEmail
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Tasklist
 The unique Id of the Tasklist.
 
@@ -61,11 +44,28 @@ If left blank, gets the full list of Tasklists
 ```yaml
 Type: String[]
 Parameter Sets: Get
-Aliases: Id, TasklistId
+Aliases: Id
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -User
+The User who owns the Tasklist.
+
+Defaults to the AdminUser's email.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: PrimaryEmail, UserKey, Mail, Email
 
 Required: False
 Position: 2
-Default value: None
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

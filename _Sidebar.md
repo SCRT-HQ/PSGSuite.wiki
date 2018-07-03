@@ -166,7 +166,16 @@
 * [New-GSSheet](New-GSSheet)
 
 ### Tasks
+* [Clear-GSTasklist](Clear-GSTasklist)
+* [Get-GSTask](Get-GSTask)
 * [Get-GSTasklist](Get-GSTasklist)
+* [Move-GSTask](Move-GSTask)
+* [New-GSTask](New-GSTask)
+* [New-GSTasklist](New-GSTasklist)
+* [Remove-GSTask](Remove-GSTask)
+* [Remove-GSTasklist](Remove-GSTasklist)
+* [Update-GSTask](Update-GSTask)
+* [Update-GSTasklist](Update-GSTasklist)
 
 ### URL Shortener
 * [Get-GSShortUrl](Get-GSShortUrl)
