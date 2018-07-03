@@ -63,7 +63,7 @@ _**Bleeding edge fans, contributors, etc**_
 ***
 
 ## Creating the Project, Service Account and P12 Keyfile in Google's Developer Console
-1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com):
+1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com,tasks):
   * Admin SDK
   * Apps Activity API
   * Contacts API
@@ -74,6 +74,7 @@ _**Bleeding edge fans, contributors, etc**_
   * Google Sheets API
   * Google+ API (Coming soon)
   * Groups Settings API
+  * Tasks API
   * URL Shortener API
 2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button
 3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
