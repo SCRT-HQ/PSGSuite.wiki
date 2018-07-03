@@ -75,6 +75,7 @@ _**Bleeding edge fans, contributors, etc**_
   * Google+ API (Coming soon)
   * Groups Settings API
   * Tasks API
+  * 
   * URL Shortener API
 2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button
 3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
