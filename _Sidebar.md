@@ -40,9 +40,11 @@
 * [Remove-GSGmailDelegate](Remove-GSGmailDelegate)
 
 ### Drive
+* [Add-GSDocContent](Add-GSDocContent)
 * [Add-GSDrivePermission](Add-GSDrivePermission)
 * [Copy-GSDriveFile](Copy-GSDriveFile)
 * [Export-GSDriveFile](Export-GSDriveFile)
+* [Get-GSDocContent](Get-GSDocContent)
 * [Get-GSDriveFile](Get-GSDriveFile)
 * [Get-GSDriveFileList](Get-GSDriveFileList)
 * [Get-GSDriveFileUploadStatus](Get-GSDriveFileUploadStatus)
@@ -53,6 +55,7 @@
 * [New-GSTeamDrive](New-GSTeamDrive)
 * [Remove-GSDrivePermission](Remove-GSDrivePermission)
 * [Remove-GSTeamDrive](Remove-GSTeamDrive)
+* [Set-GSDocContent](Set-GSDocContent)
 * [Start-GSDriveFileUpload](Start-GSDriveFileUpload)
 * [Update-GSDriveFile](Update-GSDriveFile)
 * [Update-GSTeamDrive](Update-GSTeamDrive)

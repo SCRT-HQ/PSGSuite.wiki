@@ -24,7 +24,7 @@ Exports a Drive file as if you chose "Export" from the File menu when viewing th
 
 ### EXAMPLE 1
 ```
-Export-GSDriveFile -FileId '1rhsAYTOB_vrpvfwImPmWy0TcVa2sgmQa_9u976' -Type CSV
+Export-GSDriveFile -FileId '1rhsAYTOB_vrpvfwImPmWy0TcVa2sgmQa_9u976' -Type CSV -OutFilePath .\SheetExport.csv
 ```
 
 Exports the Drive file as a CSV to the current working directory

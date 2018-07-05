@@ -7,14 +7,16 @@ Updates the metadata for a Drive file
 
 ### Depth (Default)
 ```
-Update-GSDriveFile [-FileId] <String> [-User <String>] [-Name <String>] [-Description <String>]
- [-AddParents <String[]>] [-RemoveParents <String[]>] [-Projection <String>] [<CommonParameters>]
+Update-GSDriveFile [-FileId] <String> [[-Path] <String>] [-Name <String>] [-Description <String>]
+ [-AddParents <String[]>] [-RemoveParents <String[]>] [-Projection <String>] [-User <String>]
+ [<CommonParameters>]
 ```
 
 ### Fields
 ```
-Update-GSDriveFile [-FileId] <String> [-User <String>] [-Name <String>] [-Description <String>]
- [-AddParents <String[]>] [-RemoveParents <String[]>] [-Fields <String[]>] [<CommonParameters>]
+Update-GSDriveFile [-FileId] <String> [[-Path] <String>] [-Name <String>] [-Description <String>]
+ [-AddParents <String[]>] [-RemoveParents <String[]>] [-Fields <String[]>] [-User <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -28,6 +30,15 @@ Update-GSDriveFile -FileId '1rhsAYTOB_vrpvfwImPmWy0TcVa2sgmQa_9u976' -Name "To-D
 ```
 
 Updates the Drive file with a new name, "To-Do Progress"
+
+### EXAMPLE 2
+```
+Update-GSDriveFile -FileId '1rhsAYTOB_vrpvfwImPmWy0TcVa2sgmQa_9u976' -Path "C:\Pics\NewPic.png"
+```
+
+Updates the Drive file with the content of the file at that path.
+In this example, the Drive file is a PNG named "Test.png".
+This will change the content of the file in Drive to match NewPic.png as well as rename it to "NewPic.png"
 
 ## PARAMETERS
 
@@ -46,18 +57,18 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -User
-The email or unique Id of the Drive file owner
+### -Path
+The path to the local file whose content you would like to upload to Drive.
 
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: Owner, PrimaryEmail, UserKey, Mail
+Aliases:
 
 Required: False
-Position: Named
-Default value: $Script:PSGSuite.AdminEmail
-Accept pipeline input: True (ByPropertyName)
+Position: 2
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -154,6 +165,21 @@ Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The email or unique Id of the Drive file owner
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: Owner, PrimaryEmail, UserKey, Mail
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
