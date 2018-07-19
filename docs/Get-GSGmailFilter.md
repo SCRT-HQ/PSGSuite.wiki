@@ -10,7 +10,7 @@ Get-GSGmailFilter [-FilterId <String[]>] [[-User] <String>] [-Raw] [<CommonParam
 ```
 
 ## DESCRIPTION
-Long description
+Gets Gmail filter details
 
 ## EXAMPLES
 

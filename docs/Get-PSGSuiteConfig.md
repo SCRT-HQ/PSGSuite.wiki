@@ -7,12 +7,12 @@ Loads the specified PSGSuite config
 
 ### ConfigurationModule (Default)
 ```
-Get-PSGSuiteConfig [[-ConfigName] <String>] [[-Scope] <String>] [-PassThru] [<CommonParameters>]
+Get-PSGSuiteConfig [[-ConfigName] <String>] [[-Scope] <String>] [-PassThru] [-NoImport] [<CommonParameters>]
 ```
 
 ### Path
 ```
-Get-PSGSuiteConfig [-Path <String>] [[-Scope] <String>] [-PassThru] [<CommonParameters>]
+Get-PSGSuiteConfig [-Path <String>] [[-Scope] <String>] [-PassThru] [-NoImport] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -78,6 +78,21 @@ Accept wildcard characters: False
 
 ### -PassThru
 If specified, returns the config after loading it
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NoImport
+{{Fill NoImport Description}}
 
 ```yaml
 Type: SwitchParameter

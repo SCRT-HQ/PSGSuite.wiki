@@ -24,7 +24,15 @@
 * [Remove-GSCalendarSubscription](Remove-GSCalendarSubscription)
 * [Update-GSCalendarEvent](Update-GSCalendarEvent)
 
+### Chat
+* [Get-GSChatMember](Get-GSChatMember)
+* [Get-GSChatMessage](Get-GSChatMessage)
+* [Get-GSChatSpace](Get-GSChatSpace)
+* [Remove-GSChatMessage](Remove-GSChatMessage)
+* [Send-GSChatMessage](Send-GSChatMessage)
+
 ### Configuration
+* [Get-GSChatConfig](Get-GSChatConfig)
 * [Get-PSGSuiteConfig](Get-PSGSuiteConfig)
 * [Set-PSGSuiteConfig](Set-PSGSuiteConfig)
 * [Show-PSGSuiteConfig](Show-PSGSuiteConfig)
@@ -73,9 +81,12 @@
 * [Get-GSGmailMessageList](Get-GSGmailMessageList)
 * [Get-GSGmailPopSettings](Get-GSGmailPopSettings)
 * [Get-GSGmailProfile](Get-GSGmailProfile)
+* [Get-GSGmailSMIMEInfo](Get-GSGmailSMIMEInfo)
 * [Get-GSGmailVacationSettings](Get-GSGmailVacationSettings)
+* [New-GSGmailSMIMEInfo](New-GSGmailSMIMEInfo)
 * [Remove-GSGmailFilter](Remove-GSGmailFilter)
 * [Remove-GSGmailMessage](Remove-GSGmailMessage)
+* [Remove-GSGmailSMIMEInfo](Remove-GSGmailSMIMEInfo)
 * [Restore-GSGmailMessage](Restore-GSGmailMessage)
 * [Send-GmailMessage](Send-GmailMessage)
 * [Update-GSGmailAutoForwardingSettings](Update-GSGmailAutoForwardingSettings)
@@ -100,6 +111,14 @@
 * [Update-GSGroupSettings](Update-GSGroupSettings)
 
 ### Helpers
+* [Add-GSChatButton](Add-GSChatButton)
+* [Add-GSChatCard](Add-GSChatCard)
+* [Add-GSChatCardAction](Add-GSChatCardAction)
+* [Add-GSChatCardSection](Add-GSChatCardSection)
+* [Add-GSChatImage](Add-GSChatImage)
+* [Add-GSChatKeyValue](Add-GSChatKeyValue)
+* [Add-GSChatOnClick](Add-GSChatOnClick)
+* [Add-GSChatTextParagraph](Add-GSChatTextParagraph)
 * [Add-GSEventAttendee](Add-GSEventAttendee)
 * [Add-GSUserAddress](Add-GSUserAddress)
 * [Add-GSUserExternalId](Add-GSUserExternalId)

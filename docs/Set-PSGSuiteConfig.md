@@ -8,8 +8,8 @@ Creates or updates a config
 ```
 Set-PSGSuiteConfig [[-ConfigName] <String>] [[-P12KeyPath] <String>] [[-ClientSecretsPath] <String>]
  [[-AppEmail] <String>] [[-AdminEmail] <String>] [[-CustomerID] <String>] [[-Domain] <String>]
- [[-Preference] <String>] [[-ServiceAccountClientID] <String>] [[-Scope] <String>] [-SetAsDefaultConfig]
- [-NoImport] [<CommonParameters>]
+ [[-Preference] <String>] [[-ServiceAccountClientID] <String>] [[-Webhook] <Hashtable[]>]
+ [[-Space] <Hashtable[]>] [[-Scope] <String>] [-SetAsDefaultConfig] [-NoImport] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -175,6 +175,36 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
+### -Webhook
+Web
+
+```yaml
+Type: Hashtable[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 10
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Space
+{{Fill Space Description}}
+
+```yaml
+Type: Hashtable[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 11
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
 ### -Scope
 The scope at which you would like to set this config.
 
@@ -189,7 +219,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 10
+Position: 12
 Default value: $script:ConfigScope
 Accept pipeline input: False
 Accept wildcard characters: False
