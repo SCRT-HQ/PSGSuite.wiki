@@ -1,0 +1,129 @@
+# Get-GSClassroomCourse
+
+## SYNOPSIS
+Gets a classroom course or list of courses
+
+## SYNTAX
+
+### List (Default)
+```
+Get-GSClassroomCourse [-User <String>] [-TeacherId <String>] [-StudentId <String>] [-CourseStates <String>]
+ [<CommonParameters>]
+```
+
+### Get
+```
+Get-GSClassroomCourse [[-Id] <String[]>] [-User <String>] [<CommonParameters>]
+```
+
+## DESCRIPTION
+Gets a classroom course or list of courses
+
+## EXAMPLES
+
+### EXAMPLE 1
+```
+Get-GSClassroomCourse -TeacherId aristotle@athens.edu
+```
+
+## PARAMETERS
+
+### -Id
+Identifier of the course to return.
+This identifier can be either the Classroom-assigned identifier or an alias.
+
+If excluded, returns the list of courses.
+
+```yaml
+Type: String[]
+Parameter Sets: Get
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to request course information as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TeacherId
+Restricts returned courses to those having a teacher with the specified identifier.
+The identifier can be one of the following:
+
+* the numeric identifier for the user
+* the email address of the user
+* the string literal "me", indicating the requesting user
+
+```yaml
+Type: String
+Parameter Sets: List
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -StudentId
+Restricts returned courses to those having a student with the specified identifier.
+The identifier can be one of the following:
+
+* the numeric identifier for the user
+* the email address of the user
+* the string literal "me", indicating the requesting user
+
+```yaml
+Type: String
+Parameter Sets: List
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -CourseStates
+Restricts returned courses to those in one of the specified states The default value is ACTIVE, ARCHIVED, PROVISIONED, DECLINED.
+
+```yaml
+Type: String
+Parameter Sets: List
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+## RELATED LINKS

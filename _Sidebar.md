@@ -33,6 +33,7 @@
 * [Update-GSChatMessage](Update-GSChatMessage)
 
 ### Classroom
+* [Get-GSClassroomCourse](Get-GSClassroomCourse)
 * [New-GSClassroomCourse](New-GSClassroomCourse)
 * [Remove-GSClassroomCourse](Remove-GSClassroomCourse)
 * [Update-GSClassroomCourse](Update-GSClassroomCourse)
