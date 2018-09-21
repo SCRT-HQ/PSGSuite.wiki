@@ -30,6 +30,12 @@
 * [Get-GSChatSpace](Get-GSChatSpace)
 * [Remove-GSChatMessage](Remove-GSChatMessage)
 * [Send-GSChatMessage](Send-GSChatMessage)
+* [Update-GSChatMessage](Update-GSChatMessage)
+
+### Classroom
+* [New-GSClassroomCourse](New-GSClassroomCourse)
+* [Remove-GSClassroomCourse](Remove-GSClassroomCourse)
+* [Update-GSClassroomCourse](Update-GSClassroomCourse)
 
 ### Configuration
 * [Get-GSChatConfig](Get-GSChatConfig)
@@ -119,9 +125,15 @@
 * [Add-GSChatKeyValue](Add-GSChatKeyValue)
 * [Add-GSChatOnClick](Add-GSChatOnClick)
 * [Add-GSChatTextParagraph](Add-GSChatTextParagraph)
+* [Add-GSCourseMaterialDriveFile](Add-GSCourseMaterialDriveFile)
+* [Add-GSCourseMaterialForm](Add-GSCourseMaterialForm)
+* [Add-GSCourseMaterialLink](Add-GSCourseMaterialLink)
+* [Add-GSCourseMaterialSet](Add-GSCourseMaterialSet)
+* [Add-GSCourseMaterialYouTubeVideo](Add-GSCourseMaterialYouTubeVideo)
 * [Add-GSEventAttendee](Add-GSEventAttendee)
 * [Add-GSUserAddress](Add-GSUserAddress)
 * [Add-GSUserExternalId](Add-GSUserExternalId)
+* [Add-GSUserOrganization](Add-GSUserOrganization)
 * [Add-GSUserPhone](Add-GSUserPhone)
 * [Add-GSUserSchemaField](Add-GSUserSchemaField)
 * [Block-CoreCLREncryptionWarning](Block-CoreCLREncryptionWarning)

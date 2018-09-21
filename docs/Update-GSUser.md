@@ -8,9 +8,9 @@ Updates a user
 ```
 Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
  [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
- [-Suspended] [-Addresses <UserAddress[]>] [-Phones <UserPhone[]>] [-ExternalIds <UserExternalId[]>]
- [-IncludeInGlobalAddressList] [-IpWhitelisted] [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm]
- [<CommonParameters>]
+ [-Suspended] [-Addresses <UserAddress[]>] [-ExternalIds <UserExternalId[]>]
+ [-Organizations <UserOrganization[]>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted]
+ [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -184,14 +184,14 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Phones
-The phone objects of the user
+### -ExternalIds
+The externalId objects of the user
 
-This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserPhone\[\]' object type.
-You can create objects of this type easily by using the function 'Add-GSUserPhone'
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserExternalId\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserExternalId'
 
 ```yaml
-Type: UserPhone[]
+Type: UserExternalId[]
 Parameter Sets: (All)
 Aliases:
 
@@ -202,14 +202,32 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ExternalIds
-The externalId objects of the user
+### -Organizations
+The organization objects of the user
 
-This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserExternalId\[\]' object type.
-You can create objects of this type easily by using the function 'Add-GSUserExternalId'
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserOrganization\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserOrganization'
 
 ```yaml
-Type: UserExternalId[]
+Type: UserOrganization[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Phones
+The phone objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserPhone\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserPhone'
+
+```yaml
+Type: UserPhone[]
 Parameter Sets: (All)
 Aliases:
 

@@ -1,13 +1,13 @@
 <!-- TOC -->
 
-- [Prerequisites](#prerequisites)
-- [Installing the Module](#installing-the-module)
-    - [From the PowerShell Gallery](#from-the-powershell-gallery)
-    - [From the GitHub release page](#from-the-github-release-page)
-    - [Build from the GitHub repo](#build-from-the-github-repo)
-- [Creating the Project, Service Account and P12 Keyfile in Google's Developer Console](#creating-the-project-service-account-and-p12-keyfile-in-googles-developer-console)
-- [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
-- [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
+* [Prerequisites](#prerequisites)
+* [Installing the Module](#installing-the-module)
+    * [From the PowerShell Gallery](#from-the-powershell-gallery)
+    * [From the GitHub release page](#from-the-github-release-page)
+    * [Build from the GitHub repo](#build-from-the-github-repo)
+* [Creating the Project, Service Account and P12 Keyfile in Google's Developer Console](#creating-the-project-service-account-and-p12-keyfile-in-googles-developer-console)
+* [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
+* [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
 
 <!-- /TOC -->
 
@@ -22,38 +22,38 @@ In order to use this module, you will need the following:
 
 ## Installing the Module
 ### From the PowerShell Gallery
-_**This will be slightly behind the GitHub repo. Please see below for installation instructions from the GitHub repo.** Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_  
+_**This will be slightly behind the GitHub repo. Please see below for installation instructions from the GitHub repo.** Installing items from the Gallery requires the latest version of the PowerShellGet module, which is available in Windows 10, in Windows Management Framework (WMF) 5.0, or in the MSI-based installer (for PowerShell 3 and 4)_
 
-1. Open Powershell and run the following command:  
+1. Open Powershell and run the following command:
     `Install-Module -Name PSGSuite -Scope CurrentUser`
 
-For more information, please visit the [PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)  
+For more information, please visit the [PSGSuite page on the Powershell Gallery](https://www.powershellgallery.com/packages/PSGSuite)
 
 
-### From the GitHub release page  
+### From the GitHub release page
 _**This will be equal to the Powershell Gallery, usually**_
 
 **IMPORTANT: You MUST have the module 'Configuration' installed as a prerequiste! Installing the module from the repo source or the release page does not automatically install dependencies!!**
 
-1. [Click here](https://github.com/nferrell/PSGSuite/releases) to go to the latest releases, then download the *PSGSuite.zip* file attached to the release  
-2. Right-click the downloaded zip, select Properties, then unblock the file.  
-    _This is to prevent having to unblock each file individually after unzipping._ 
+1. [Click here](https://github.com/nferrell/PSGSuite/releases) to go to the latest releases, then download the *PSGSuite.zip* file attached to the release
+2. Right-click the downloaded zip, select Properties, then unblock the file.
+    _This is to prevent having to unblock each file individually after unzipping._
 3. Unzip the archive.
-4. (Optional) Place the module somewhere in your PSModulePath.  
-    * You can view the paths listed by running the environment variable `$env:PSModulePath`  
+4. (Optional) Place the module somewhere in your PSModulePath.
+    * You can view the paths listed by running the environment variable `$env:PSModulePath`
 
 
-### Build from the GitHub repo  
+### Build from the GitHub repo
 _**Bleeding edge fans, contributors, etc**_
 
 **IMPORTANT: You MUST have the module 'Configuration' installed as a prerequiste! Installing the module from the repo source or the release page does not automatically install dependencies!!**
 
 1. Download the repo to your PC
-2. Right-click the downloaded zip, select Properties, then unblock the file.  
-    _This is to prevent having to unblock each file individually after unzipping._ 
+2. Right-click the downloaded zip, select Properties, then unblock the file.
+    _This is to prevent having to unblock each file individually after unzipping._
 3. Unzip the archive.
-4. (Optional) Place the module somewhere in your PSModulePath.  
-    * You can view the paths listed by running the environment variable `$env:PSModulePath`  
+4. (Optional) Place the module somewhere in your PSModulePath.
+    * You can view the paths listed by running the environment variable `$env:PSModulePath`
 
 **OR**
 
@@ -89,7 +89,7 @@ _**Bleeding edge fans, contributors, etc**_
     * CHECK the box to **Enable G Suite Domain-wide Delegation**
     * Enter a name in bottom field for 'Product name for the consent screen'
 6. Click the blue 'CREATE' button
-7. You should have downloaded a P12 key file in your browser and be back on the Service Accounts screen. You should now see your new service account listed, with DwD showing under the Options column on the far right. 
+7. You should have downloaded a P12 key file in your browser and be back on the Service Accounts screen. You should now see your new service account listed, with DwD showing under the Options column on the far right.
     > **If you do not see "DwD" under the options, enable it before continuing by...**
     >    1. Click on Manage Service accounts on the far right side of the screen
     >    2. Click the 3 dots button at the right side of the service account you just created and click edit
@@ -146,6 +146,7 @@ https://www.googleapis.com/auth/apps.groups.settings,
 https://www.googleapis.com/auth/apps.licensing,
 https://www.googleapis.com/auth/calendar,
 https://www.googleapis.com/auth/chat.bot,
+https://www.googleapis.com/auth/classroom.courses,
 https://www.googleapis.com/auth/drive,
 https://www.googleapis.com/auth/gmail.settings.basic,
 https://www.googleapis.com/auth/gmail.settings.sharing,
@@ -167,14 +168,14 @@ https://www.googleapis.com/auth/userinfo.profile
     * Module located in PSModulePath: ```Import-Module PSGSuite```
     * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
 2. Have the following information available to paste during Step 3:
-    * **P12 Key Path**: This is the full path to the P12 file that you created during Step 9 of [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)  
+    * **P12 Key Path**: This is the full path to the P12 file that you created during Step 9 of [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)
     * **App Email**: This is email address for the service account created earlier. It will look something like this:
         * _{service account name}_@_{project name}_.iam.gserviceaccount.com
     * **Admin Email**: This is email address for the SuperAdmin account that created the project (usually your email)
     * **Customer ID**: This is the Customer ID of the G Suite account. If you do not know it currently, you can set it later. After importing the module, you can run ```Get-GSUser``` and view the Customer ID in the response.
-    * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_  
-    * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.  
-    * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)  
+    * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_
+    * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.
+    * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)
 3. Run the following command to create the config file using the values from Step 2 of this section to replace the variables below:
 
 ```powershell

@@ -19,6 +19,20 @@ Send-GSChatMessage [[-Text] <String[]>] [-Thread <String>] [-FallbackText <Strin
  [-MessageSegment <Object[]>] [<CommonParameters>]
 ```
 
+### Rest
+```
+Send-GSChatMessage [[-Text] <String[]>] [-Thread <String>] [-FallbackText <String[]>] [-PreviewText <String>]
+ [-ActionResponseType <String>] [-ActionResponseUrl <String>] [-ThreadKey <String>] -RestParent <String[]>
+ [-MessageSegment <Object[]>] [<CommonParameters>]
+```
+
+### BodyPassThru
+```
+Send-GSChatMessage [[-Text] <String[]>] [-Thread <String>] [-FallbackText <String[]>] [-PreviewText <String>]
+ [-ActionResponseType <String>] [-ActionResponseUrl <String>] [-MessageSegment <Object[]>] [-BodyPassThru]
+ [<CommonParameters>]
+```
+
 ## DESCRIPTION
 Sends a Chat message
 
@@ -222,10 +236,25 @@ This relieves bots and webhooks from having to store the Hangouts Chat thread ID
 
 ```yaml
 Type: String
-Parameter Sets: SDK
+Parameter Sets: SDK, Rest
 Aliases:
 
 Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RestParent
+{{Fill RestParent Description}}
+
+```yaml
+Type: String[]
+Parameter Sets: Rest
+Aliases:
+
+Required: True
 Position: Named
 Default value: None
 Accept pipeline input: False
@@ -267,6 +296,21 @@ Required: False
 Position: Named
 Default value: None
 Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
+```
+
+### -BodyPassThru
+{{Fill BodyPassThru Description}}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: BodyPassThru
+Aliases:
+
+Required: True
+Position: Named
+Default value: False
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

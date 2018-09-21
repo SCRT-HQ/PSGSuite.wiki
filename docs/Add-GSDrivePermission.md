@@ -9,14 +9,14 @@ Adds a new permission to a Drive file
 ```
 Add-GSDrivePermission [[-User] <String>] -FileId <String> -Role <String> -Type <String>
  [-EmailAddress <String>] [-ExpirationTime <DateTime>] [-EmailMessage <String>] [-SendNotificationEmail]
- [-AllowFileDiscovery] [-TransferOfOwnership] [-UseDomainAdminAccess] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-AllowFileDiscovery] [-TransferOwnership] [-UseDomainAdminAccess] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Domain
 ```
 Add-GSDrivePermission [[-User] <String>] -FileId <String> -Role <String> -Type <String> [-Domain <String>]
  [-ExpirationTime <DateTime>] [-EmailMessage <String>] [-SendNotificationEmail] [-AllowFileDiscovery]
- [-TransferOfOwnership] [-UseDomainAdminAccess] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-TransferOwnership] [-UseDomainAdminAccess] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -206,14 +206,14 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -TransferOfOwnership
+### -TransferOwnership
 Confirms transfer of ownership if the Role is set to 'Owner'.
 You can also force the same behavior by passing -Confirm:$false instead
 
 ```yaml
 Type: SwitchParameter
 Parameter Sets: (All)
-Aliases: ConfirmTransferOfOwnership
+Aliases: ConfirmTransferOfOwnership, TransferOfOwnership
 
 Required: False
 Position: Named
