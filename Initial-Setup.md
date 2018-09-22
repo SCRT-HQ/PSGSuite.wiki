@@ -146,7 +146,6 @@ https://www.googleapis.com/auth/apps.groups.settings,
 https://www.googleapis.com/auth/apps.licensing,
 https://www.googleapis.com/auth/calendar,
 https://www.googleapis.com/auth/chat.bot,
-https://www.googleapis.com/auth/classroom.courses,
 https://www.googleapis.com/auth/drive,
 https://www.googleapis.com/auth/gmail.settings.basic,
 https://www.googleapis.com/auth/gmail.settings.sharing,
@@ -157,6 +156,18 @@ https://www.googleapis.com/auth/tasks.readonly,
 https://www.googleapis.com/auth/urlshortener,
 https://www.googleapis.com/auth/userinfo.email,
 https://www.googleapis.com/auth/userinfo.profile
+```
+
+**If you are using PSGSuite with Google Classrom, please also include the following scopes:**
+
+```
+,https://www.googleapis.com/auth/classroom.courses,
+https://www.googleapis.com/auth/classroom.rosters,
+https://www.googleapis.com/auth/classroom.coursework.me,
+https://www.googleapis.com/auth/classroom.coursework.students,
+https://www.googleapis.com/auth/classroom.announcements,
+https://www.googleapis.com/auth/classroom.guardianlinks.students,
+https://www.googleapis.com/auth/classroom.push-notifications,
 ```
 
 * _Although the module does not use all of these scopes currently, additional functions are being built to leverage this entire list._
