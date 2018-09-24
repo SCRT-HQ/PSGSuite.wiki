@@ -76,6 +76,7 @@ _**Bleeding edge fans, contributors, etc**_
   * Groups Settings API
   * Tasks API
   * URL Shortener API
+  * Google Classroom API (if you are using Google Classroom, e.g. for G Suite Education accounts)
 2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button
 3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
 4. On the Service Accounts page, click the blue button on the top of the screen to 'CREATE SERVICE ACCOUNT'
@@ -167,7 +168,7 @@ https://www.googleapis.com/auth/classroom.coursework.me,
 https://www.googleapis.com/auth/classroom.coursework.students,
 https://www.googleapis.com/auth/classroom.announcements,
 https://www.googleapis.com/auth/classroom.guardianlinks.students,
-https://www.googleapis.com/auth/classroom.push-notifications,
+https://www.googleapis.com/auth/classroom.push-notifications
 ```
 
 * _Although the module does not use all of these scopes currently, additional functions are being built to leverage this entire list._
