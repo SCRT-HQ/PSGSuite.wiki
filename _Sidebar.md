@@ -33,10 +33,17 @@
 * [Update-GSChatMessage](Update-GSChatMessage)
 
 ### Classroom
-* [Get-GSClassroomCourse](Get-GSClassroomCourse)
-* [New-GSClassroomCourse](New-GSClassroomCourse)
-* [Remove-GSClassroomCourse](Remove-GSClassroomCourse)
-* [Update-GSClassroomCourse](Update-GSClassroomCourse)
+* [Add-GSCourseParticipant](Add-GSCourseParticipant)
+* [Get-GSClassroomUserProfile](Get-GSClassroomUserProfile)
+* [Get-GSCourse](Get-GSCourse)
+* [Get-GSCourseAlias](Get-GSCourseAlias)
+* [Get-GSCourseParticipant](Get-GSCourseParticipant)
+* [New-GSCourse](New-GSCourse)
+* [New-GSCourseAlias](New-GSCourseAlias)
+* [Remove-GSCourse](Remove-GSCourse)
+* [Remove-GSCourseAlias](Remove-GSCourseAlias)
+* [Remove-GSCourseParticipant](Remove-GSCourseParticipant)
+* [Update-GSCourse](Update-GSCourse)
 
 ### Configuration
 * [Get-GSChatConfig](Get-GSChatConfig)
