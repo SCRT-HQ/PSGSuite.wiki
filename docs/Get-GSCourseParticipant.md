@@ -7,7 +7,7 @@ Gets a course participant or list of participants (teachers/students)
 
 ### List (Default)
 ```
-Get-GSCourseParticipant [-CourseId] <String> [-Scope <String[]>] [<CommonParameters>]
+Get-GSCourseParticipant [-CourseId] <String> [-Role <String[]>] [<CommonParameters>]
 ```
 
 ### Get
@@ -43,15 +43,15 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Scope
-The Scope at which you would like to list participants for.
+### -Role
+The Role for which you would like to list participants for.
 
 Available values are:
 
 * Student
 * Teacher
 
-Default value for this parameter is @('Teacher','Student')
+The default value for this parameter is @('Teacher','Student')
 
 ```yaml
 Type: String[]
