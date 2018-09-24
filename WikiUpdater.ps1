@@ -16,6 +16,8 @@ $strings = @('# Getting Started
 # Function Help
 ')
 
+Get-ChildItem .\docs | Remove-Item
+
 Import-Module platyPS -Force
 Import-Module (Resolve-Path "..\PSGSuite\PSGSuite\PSGSuite.psd1").Path -Force
 
