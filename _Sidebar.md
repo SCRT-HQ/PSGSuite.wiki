@@ -34,14 +34,19 @@
 
 ### Classroom
 * [Add-GSCourseParticipant](Add-GSCourseParticipant)
+* [Confirm-GSCourseInvitation](Confirm-GSCourseInvitation)
 * [Get-GSClassroomUserProfile](Get-GSClassroomUserProfile)
 * [Get-GSCourse](Get-GSCourse)
 * [Get-GSCourseAlias](Get-GSCourseAlias)
+* [Get-GSCourseInvitation](Get-GSCourseInvitation)
 * [Get-GSCourseParticipant](Get-GSCourseParticipant)
 * [New-GSCourse](New-GSCourse)
 * [New-GSCourseAlias](New-GSCourseAlias)
+* [New-GSCourseInvitation](New-GSCourseInvitation)
+* [New-GSStudentGuardianInvitation](New-GSStudentGuardianInvitation)
 * [Remove-GSCourse](Remove-GSCourse)
 * [Remove-GSCourseAlias](Remove-GSCourseAlias)
+* [Remove-GSCourseInvitation](Remove-GSCourseInvitation)
 * [Remove-GSCourseParticipant](Remove-GSCourseParticipant)
 * [Update-GSCourse](Update-GSCourse)
 
