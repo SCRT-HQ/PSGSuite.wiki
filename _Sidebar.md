@@ -32,6 +32,27 @@
 * [Send-GSChatMessage](Send-GSChatMessage)
 * [Update-GSChatMessage](Update-GSChatMessage)
 
+### Classroom
+* [Add-GSCourseParticipant](Add-GSCourseParticipant)
+* [Confirm-GSCourseInvitation](Confirm-GSCourseInvitation)
+* [Get-GSClassroomUserProfile](Get-GSClassroomUserProfile)
+* [Get-GSCourse](Get-GSCourse)
+* [Get-GSCourseAlias](Get-GSCourseAlias)
+* [Get-GSCourseInvitation](Get-GSCourseInvitation)
+* [Get-GSCourseParticipant](Get-GSCourseParticipant)
+* [Get-GSStudentGuardian](Get-GSStudentGuardian)
+* [Get-GSStudentGuardianInvitation](Get-GSStudentGuardianInvitation)
+* [New-GSCourse](New-GSCourse)
+* [New-GSCourseAlias](New-GSCourseAlias)
+* [New-GSCourseInvitation](New-GSCourseInvitation)
+* [New-GSStudentGuardianInvitation](New-GSStudentGuardianInvitation)
+* [Remove-GSCourse](Remove-GSCourse)
+* [Remove-GSCourseAlias](Remove-GSCourseAlias)
+* [Remove-GSCourseInvitation](Remove-GSCourseInvitation)
+* [Remove-GSCourseParticipant](Remove-GSCourseParticipant)
+* [Remove-GSStudentGuardian](Remove-GSStudentGuardian)
+* [Update-GSCourse](Update-GSCourse)
+
 ### Configuration
 * [Get-GSChatConfig](Get-GSChatConfig)
 * [Get-PSGSuiteConfig](Get-PSGSuiteConfig)
