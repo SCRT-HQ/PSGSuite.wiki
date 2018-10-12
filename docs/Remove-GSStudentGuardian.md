@@ -6,7 +6,8 @@ Removes a guardian.
 ## SYNTAX
 
 ```
-Remove-GSStudentGuardian [-StudentId] <String> [-GuardianId] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-GSStudentGuardian [-StudentId] <String> [-GuardianId] <String> [[-User] <String>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,6 +56,21 @@ Required: True
 Position: 2
 Default value: None
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: $Script:PSGSuite.AdminEmail
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

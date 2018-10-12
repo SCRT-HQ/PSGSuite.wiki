@@ -66,7 +66,7 @@
 
 ### Delegation
 * [Add-GSGmailDelegate](Add-GSGmailDelegate)
-* [Get-GSGmailDelegates](Get-GSGmailDelegates)
+* [Get-GSGmailDelegate](Get-GSGmailDelegate)
 * [Remove-GSGmailDelegate](Remove-GSGmailDelegate)
 
 ### Drive
@@ -113,6 +113,8 @@
 * [Send-GmailMessage](Send-GmailMessage)
 * [Update-GSGmailAutoForwardingSettings](Update-GSGmailAutoForwardingSettings)
 * [Update-GSGmailImapSettings](Update-GSGmailImapSettings)
+* [Update-GSGmailLabel](Update-GSGmailLabel)
+* [Update-GSGmailMessageLabels](Update-GSGmailMessageLabels)
 * [Update-GSGmailPopSettings](Update-GSGmailPopSettings)
 * [Update-GSGmailVacationSettings](Update-GSGmailVacationSettings)
 
@@ -234,6 +236,8 @@
 * [New-GSUserAlias](New-GSUserAlias)
 * [Remove-GSUser](Remove-GSUser)
 * [Remove-GSUserAlias](Remove-GSUserAlias)
+* [Remove-GSUserPhoto](Remove-GSUserPhoto)
 * [Restore-GSUser](Restore-GSUser)
 * [Update-GSUser](Update-GSUser)
+* [Update-GSUserPhoto](Update-GSUserPhoto)
 

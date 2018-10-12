@@ -1,68 +1,70 @@
-# Get-GSGmailDelegates
+# Remove-GSUserPhoto
 
 ## SYNOPSIS
-{{Fill in the Synopsis}}
+Removes the photo for the specified user
 
 ## SYNTAX
 
 ```
-Get-GSGmailDelegates [[-User] <String>] [-Raw] [-NoGroupCheck] [<CommonParameters>]
+Remove-GSUserPhoto [-User] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{Fill in the Description}}
+Removes the photo for the specified user
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Remove-GSUserPhoto -User me
 ```
 
-{{ Add example description here }}
+Removes the Google user photo of the AdminEmail user
 
 ## PARAMETERS
 
-### -NoGroupCheck
-{{Fill NoGroupCheck Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Raw
-{{Fill Raw Description}}
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -User
-{{Fill User Description}}
+The primary email or UserID of the user who you are trying to remove the photo for.
+You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config.
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
-Aliases: Delegator
+Aliases: PrimaryEmail, UserKey, Mail
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
 
 Required: False
-Position: 0
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -74,12 +76,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## INPUTS
 
-### None
-
-
 ## OUTPUTS
-
-### System.Object
 
 ## NOTES
 

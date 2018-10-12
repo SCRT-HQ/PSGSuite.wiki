@@ -7,12 +7,12 @@ Gets a course invitation or list of invitations
 
 ### List (Default)
 ```
-Get-GSCourseInvitation [-CourseId <String>] [-UserId <String>] [<CommonParameters>]
+Get-GSCourseInvitation [-CourseId <String>] [-UserId <String>] [-User <String>] [<CommonParameters>]
 ```
 
 ### Get
 ```
-Get-GSCourseInvitation -Id <String[]> [<CommonParameters>]
+Get-GSCourseInvitation -Id <String[]> [-User <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -74,6 +74,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

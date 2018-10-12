@@ -6,7 +6,8 @@ Creates a course alias.
 ## SYNTAX
 
 ```
-New-GSCourseAlias [-Alias] <String> [-CourseId] <String> [-Scope <String>] [<CommonParameters>]
+New-GSCourseAlias [-Alias] <String> [-CourseId] <String> [-Scope <String>] [-User <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -75,6 +76,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: $(if($Alias -match "^p\:"){'Project'}else{'Domain'})
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

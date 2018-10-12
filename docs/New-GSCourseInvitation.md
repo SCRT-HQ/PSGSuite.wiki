@@ -6,7 +6,8 @@ Creates a course invitation.
 ## SYNTAX
 
 ```
-New-GSCourseInvitation [-CourseId] <String> [[-UserId] <String[]>] [[-Role] <String>] [<CommonParameters>]
+New-GSCourseInvitation [-CourseId] <String> [[-UserId] <String[]>] [[-Role] <String>] [[-User] <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -72,6 +73,21 @@ Aliases:
 Required: False
 Position: 3
 Default value: STUDENT
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

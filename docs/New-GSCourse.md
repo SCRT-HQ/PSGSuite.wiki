@@ -8,7 +8,7 @@ Creates a course.
 ```
 New-GSCourse [-Name] <String> [-OwnerId <String>] [-Id <String>] [-Section <String>]
  [-DescriptionHeading <String>] [-Description <String>] [-Room <String>] [-CourseState <String>]
- [<CommonParameters>]
+ [-User <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -172,6 +172,21 @@ Aliases: Status
 Required: False
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

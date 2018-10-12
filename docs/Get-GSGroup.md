@@ -8,7 +8,8 @@ Returns the full group list if -Group is excluded
 
 ### List (Default)
 ```
-Get-GSGroup [-Where_IsAMember <String>] [-PageSize <Int32>] [<CommonParameters>]
+Get-GSGroup [-Filter <String>] [-Where_IsAMember <String>] [-Domain <String>] [-PageSize <Int32>]
+ [<CommonParameters>]
 ```
 
 ### Get
@@ -30,6 +31,28 @@ Get-GSGroup -Where_IsAMember "joe@domain.com"
 
 Gets the list of groups that joe@domain.com is a member of
 
+### EXAMPLE 2
+```
+Get-GSGroup -Domain mysubdomain.org
+```
+
+Gets the list of groups only for the 'mysubdomain.org' domain.
+
+### EXAMPLE 3
+```
+Get-GSGroup -Filter "email:support*"
+```
+
+Gets all the groups with emails beginning with 'support'
+
+### EXAMPLE 4
+```
+Get-GSGroup -Filter "name -eq 'IT HelpDesk'"
+```
+
+Gets the IT HelpDesk group by name using PowerShell syntax.
+PowerShell syntax is supported as a best effort, please refer to the Group Search documentation from Google for exact syntax.
+
 ## PARAMETERS
 
 ### -Group
@@ -48,13 +71,14 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 ```
 
-### -Fields
-The fields to return in the response
+### -Filter
+Query string search.
+Complete documentation is at https://developers.google.com/admin-sdk/directory/v1/guides/search-groups
 
 ```yaml
-Type: String[]
-Parameter Sets: Get
-Aliases:
+Type: String
+Parameter Sets: List
+Aliases: Query
 
 Required: False
 Position: Named
@@ -69,6 +93,38 @@ Include a user email here to get the list of groups that user is a member of
 ```yaml
 Type: String
 Parameter Sets: List
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Domain
+The domain name.
+Use this field to get fields from only one domain.
+To return groups for all domains you own, exclude this parameter
+
+```yaml
+Type: String
+Parameter Sets: List
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Fields
+The fields to return in the response
+
+```yaml
+Type: String[]
+Parameter Sets: Get
 Aliases:
 
 Required: False

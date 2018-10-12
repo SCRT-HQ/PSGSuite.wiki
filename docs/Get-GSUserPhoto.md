@@ -62,7 +62,8 @@ The format that you would like to save the photo as.
 
 Available values are:
 * "PNG": saves the photo in .png format
-* "Base64": saves the photo as a .txt file containing standard (non-WebSafe) Base64 content. 
+* "JPG": saves the photo in .jpg format
+* "Base64": saves the photo as a .txt file containing standard (non-WebSafe) Base64 content.
 
 Defaults to PNG
 

@@ -1,7 +1,7 @@
 # Remove-GSGmailDelegate
 
 ## SYNOPSIS
-{{Fill in the Synopsis}}
+Removes the specified delegate (which can be of any verification status), and revokes any verification that may have been required for using it.
 
 ## SYNTAX
 
@@ -10,41 +10,28 @@ Remove-GSGmailDelegate [-User] <String> [-Delegate] <String> [-WhatIf] [-Confirm
 ```
 
 ## DESCRIPTION
-{{Fill in the Description}}
+Removes the specified delegate (which can be of any verification status), and revokes any verification that may have been required for using it.
+
+Note that a delegate user must be referred to by their primary email address, and not an email alias.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Remove-GSGmailDelegate -User tony@domain.com -Delegate peter@domain.com
 ```
 
-{{ Add example description here }}
+Removes Peter's access to Tony's inbox.
 
 ## PARAMETERS
 
-### -Confirm
-Prompts you for confirmation before running the cmdlet.
-
-```yaml
-Type: SwitchParameter
-Parameter Sets: (All)
-Aliases: cf
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Delegate
-{{Fill Delegate Description}}
+### -User
+User's email address to remove delegate access to
 
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: To
+Aliases: From, Delegator
 
 Required: True
 Position: 1
@@ -53,16 +40,16 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -User
-{{Fill User Description}}
+### -Delegate
+Delegate's email address to remove
 
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: From, Delegator
+Aliases: To
 
 Required: True
-Position: 0
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -84,18 +71,28 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
 For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
-### None
-
-
 ## OUTPUTS
-
-### System.Object
 
 ## NOTES
 

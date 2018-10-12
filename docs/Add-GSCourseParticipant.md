@@ -6,7 +6,8 @@ Adds students and/or teachers to a course
 ## SYNTAX
 
 ```
-Add-GSCourseParticipant [-CourseId] <String> [-Student <String[]>] [-Teacher <String[]>] [<CommonParameters>]
+Add-GSCourseParticipant [-CourseId] <String> [-Student <String[]>] [-Teacher <String[]>] [-User <String>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -76,6 +77,21 @@ Required: False
 Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

@@ -7,7 +7,7 @@ Gets a classroom course or list of courses
 
 ### List (Default)
 ```
-Get-GSCourse [-User <String>] [-Teacher <String>] [-Student <String>] [-CourseStates <String[]>]
+Get-GSCourse [-Teacher <String>] [-Student <String>] [-CourseStates <CourseStatesEnum[]>] [-User <String>]
  [<CommonParameters>]
 ```
 
@@ -42,21 +42,6 @@ Aliases:
 Required: False
 Position: 1
 Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -User
-The user to request course information as
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -102,16 +87,32 @@ Accept wildcard characters: False
 ```
 
 ### -CourseStates
-Restricts returned courses to those in one of the specified states The default value is ACTIVE, ARCHIVED, PROVISIONED, DECLINED, SUSPENDED.
+Restricts returned courses to those in one of the specified states.
 
 ```yaml
-Type: String[]
+Type: CourseStatesEnum[]
 Parameter Sets: List
+Aliases:
+Accepted values: COURSESTATEUNSPECIFIED, ACTIVE, ARCHIVED, PROVISIONED, DECLINED, SUSPENDED
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
 Aliases:
 
 Required: False
 Position: Named
-Default value: @('ACTIVE','ARCHIVED','PROVISIONED','DECLINED','SUSPENDED')
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

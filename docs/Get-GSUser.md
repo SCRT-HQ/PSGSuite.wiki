@@ -63,7 +63,7 @@ Defaults to the AdminEmail in the config
 ```yaml
 Type: String[]
 Parameter Sets: Get
-Aliases: PrimaryEmail, UserKey, Mail, Email
+Aliases: PrimaryEmail, UserKey, Mail, Email, Id
 
 Required: False
 Position: 1
@@ -138,7 +138,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: Subtree
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

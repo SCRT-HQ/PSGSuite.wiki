@@ -6,7 +6,7 @@ Deletes an invitation.
 ## SYNTAX
 
 ```
-Remove-GSCourseInvitation [-Id] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-GSCourseInvitation [-Id] <String[]> [[-User] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,6 +33,21 @@ Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: $Script:PSGSuite.AdminEmail
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

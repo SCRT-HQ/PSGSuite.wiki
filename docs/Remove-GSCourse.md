@@ -6,7 +6,7 @@ Removes an existing course.
 ## SYNTAX
 
 ```
-Remove-GSCourse [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-GSCourse [-Id] <String> [-User <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -32,6 +32,21 @@ Aliases: Alias
 Required: True
 Position: 1
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

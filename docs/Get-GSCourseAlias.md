@@ -6,7 +6,7 @@ Gets the list of aliases for a course.
 ## SYNTAX
 
 ```
-Get-GSCourseAlias [-CourseId] <String> [<CommonParameters>]
+Get-GSCourseAlias [-CourseId] <String> [-User <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,6 +33,21 @@ Aliases:
 Required: True
 Position: 1
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

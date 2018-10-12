@@ -6,7 +6,8 @@ Removes a course alias.
 ## SYNTAX
 
 ```
-Remove-GSCourseAlias [-Alias] <String> [-CourseId] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-GSCourseAlias [-Alias] <String> [-CourseId] <String> [-User <String>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -48,6 +49,21 @@ Aliases:
 Required: True
 Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -User
+The user to authenticate the request as
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
