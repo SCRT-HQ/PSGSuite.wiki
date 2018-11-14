@@ -19,7 +19,16 @@ $strings = @('# Getting Started
 Get-ChildItem .\docs | Remove-Item -Force
 
 Import-Module platyPS -Force
-Import-Module (Resolve-Path "..\PSGSuite\PSGSuite\PSGSuite.psd1").Path -Force
+Get-Module PSGSuite | Remove-Module -Force -ErrorAction SilentlyContinue
+
+Push-Location "$($PSScriptRoot)\..\PSGSuite"
+
+. .\Build.ps1 -Task Compile
+$modVerOut = (Get-ChildItem .\BuildOutput\PSGSuite -Directory).Name | Sort-Object | Select-Object -Last 1
+$manifestPath = (Resolve-Path ".\BuildOutput\PSGSuite\$modVerOut\PSGSuite.psd1").Path
+Import-Module $manifestPath -Force
+
+Pop-Location
 
 New-MarkdownHelp -Module PSGSuite -OutputFolder .\docs -NoMetadata -Force -Verbose
 

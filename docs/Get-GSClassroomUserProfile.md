@@ -6,7 +6,7 @@ Gets a classroom user profile
 ## SYNTAX
 
 ```
-Get-GSClassroomUserProfile [-UserId] <String[]> [<CommonParameters>]
+Get-GSClassroomUserProfile [-UserId] <String[]> [-Fields <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -38,6 +38,21 @@ Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Fields
+The specific fields to fetch
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: *
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

@@ -1,30 +1,31 @@
 # Get-GSToken
 
 ## SYNOPSIS
-Gets a Service Account Access Token from Google Apps
+Requests an Access Token for REST API authentication.
+Defaults to 3600 seconds token expiration time.
 
 ## SYNTAX
 
 ```
-Get-GSToken [-Scopes] <String[]> [[-P12KeyPath] <String>] [[-AppEmail] <String>] [[-AdminEmail] <String>]
+Get-GSToken [-Scopes] <String[]> [[-AdminEmail] <String>] [[-AppEmail] <String>] [[-P12KeyPath] <String>]
  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Requests Access Token using Service Account and P12 key file, returns the token directly.
+Requests an Access Token for REST API authentication.
 Defaults to 3600 seconds token expiration time.
 
 ## EXAMPLES
 
 ### EXAMPLE 1
 ```
-$token = Get-GSToken -P12KeyPath "C:\PSGoogle.p12" -Scopes "https://www.googleapis.com/auth/admin.directory.user" -AppEmail "psg@nf.iam.gserviceaccount.com" -AdminEmail "google.admin.account@domain.com"
+$Token = Get-GSToken -Scopes 'https://www.google.com/m8/feeds' -AdminEmail $User
 ```
 
-### EXAMPLE 2
-```
-$token = Get-GSToken
-```
+$headers = @{
+    Authorization = "Bearer $($Token)"
+    'GData-Version' = '3.0'
+}
 
 ## PARAMETERS
 
@@ -34,7 +35,7 @@ $token = Get-GSToken
 ```yaml
 Type: String[]
 Parameter Sets: (All)
-Aliases:
+Aliases: Scope
 
 Required: True
 Position: 1
@@ -43,17 +44,17 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -P12KeyPath
-What is the full path to your Google Service Account's P12 key file?
+### -AdminEmail
+{{Fill AdminEmail Description}}
 
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases:
+Aliases: User
 
 Required: False
 Position: 2
-Default value: $Script:PSGSuite.P12KeyPath
+Default value: $Script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -73,8 +74,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -AdminEmail
-{{Fill AdminEmail Description}}
+### -P12KeyPath
+{{Fill P12KeyPath Description}}
 
 ```yaml
 Type: String
@@ -83,7 +84,7 @@ Aliases:
 
 Required: False
 Position: 4
-Default value: $Script:PSGSuite.AdminEmail
+Default value: $Script:PSGSuite.P12KeyPath
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

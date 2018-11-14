@@ -29,9 +29,11 @@ $phone = Add-GSUserPhone -Type Work -Value "(800) 873-0923" -Primary
 
 $extId = Add-GSUserExternalId -Type Login_Id -Value jsmith2
 
-New-GSUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password (ConvertTo-SecureString -String 'Password123' -AsPlainText -Force) -ChangePasswordAtNextLogin -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList -Addresses $address -Phones $phone -ExternalIds $extId
+$email = Add-GSUserEmail -Type work -Address jsmith@contoso.com
 
-Creates a user named John Smith and adds their work address, work phone and login_id to the user object
+New-GSUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password (ConvertTo-SecureString -String 'Password123' -AsPlainText -Force) -ChangePasswordAtNextLogin -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList -Addresses $address -Phones $phone -ExternalIds $extId -Emails $email
+
+Creates a user named John Smith and adds their work address, work phone, login_id and alternate non gsuite work email to the user object.
 
 ## PARAMETERS
 
@@ -67,7 +69,7 @@ Accept wildcard characters: False
 ```
 
 ### -Type
-The type of phone number. 
+The type of phone number.
 
 Acceptable values are:
 * "assistant"

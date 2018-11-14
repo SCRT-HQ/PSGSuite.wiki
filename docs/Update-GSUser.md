@@ -8,7 +8,7 @@ Updates a user
 ```
 Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
  [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
- [-Suspended] [-Addresses <UserAddress[]>] [-ExternalIds <UserExternalId[]>]
+ [-Suspended] [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>]
  [-Organizations <UserOrganization[]>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted]
  [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
@@ -184,6 +184,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Emails
+The email objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserEmail\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserEmail'
+
+```yaml
+Type: UserEmail[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -ExternalIds
 The externalId objects of the user
 
@@ -289,7 +307,7 @@ Accept wildcard characters: False
 
 ### -CustomSchemas
 Custom user attribute values to add to the user's account.
-This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.: 
+This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.:
 
     Update-GSUser -User john.smith@domain.com -CustomSchemas @{
         schemaName1 = @{

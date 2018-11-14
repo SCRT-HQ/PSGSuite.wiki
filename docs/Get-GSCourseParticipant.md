@@ -7,13 +7,14 @@ Gets a course participant or list of participants (teachers/students)
 
 ### List (Default)
 ```
-Get-GSCourseParticipant [-CourseId] <String> [-Role <String[]>] [-User <String>] [<CommonParameters>]
+Get-GSCourseParticipant [-CourseId] <String> [-Role <String[]>] [-User <String>] [-Fields <String[]>]
+ [<CommonParameters>]
 ```
 
 ### Get
 ```
 Get-GSCourseParticipant [-CourseId] <String> [-Teacher <String[]>] [-Student <String[]>] [-User <String>]
- [<CommonParameters>]
+ [-Fields <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -117,6 +118,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: $Script:PSGSuite.AdminEmail
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Fields
+The specific fields to fetch
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: *
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

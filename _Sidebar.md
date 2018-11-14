@@ -14,6 +14,10 @@
 
 # Function Help
 
+### Authentication
+* [Get-GSToken](Get-GSToken)
+* [New-GoogleService](New-GoogleService)
+
 ### Calendar
 * [Add-GSCalendarSubscription](Add-GSCalendarSubscription)
 * [Get-GSCalendarACL](Get-GSCalendarACL)
@@ -21,6 +25,7 @@
 * [Get-GSCalendarSubscription](Get-GSCalendarSubscription)
 * [New-GSCalendarACL](New-GSCalendarACL)
 * [New-GSCalendarEvent](New-GSCalendarEvent)
+* [Remove-GSCalendarEvent](Remove-GSCalendarEvent)
 * [Remove-GSCalendarSubscription](Remove-GSCalendarSubscription)
 * [Update-GSCalendarEvent](Update-GSCalendarEvent)
 
@@ -59,6 +64,10 @@
 * [Set-PSGSuiteConfig](Set-PSGSuiteConfig)
 * [Show-PSGSuiteConfig](Show-PSGSuiteConfig)
 * [Switch-PSGSuiteConfig](Switch-PSGSuiteConfig)
+
+### Contacts
+* [Get-GSContactList](Get-GSContactList)
+* [Remove-GSContact](Remove-GSContact)
 
 ### Data Transfer
 * [Get-GSDataTransferApplication](Get-GSDataTransferApplication)
@@ -105,8 +114,10 @@
 * [Get-GSGmailProfile](Get-GSGmailProfile)
 * [Get-GSGmailSMIMEInfo](Get-GSGmailSMIMEInfo)
 * [Get-GSGmailVacationSettings](Get-GSGmailVacationSettings)
+* [New-GSGmailLabel](New-GSGmailLabel)
 * [New-GSGmailSMIMEInfo](New-GSGmailSMIMEInfo)
 * [Remove-GSGmailFilter](Remove-GSGmailFilter)
+* [Remove-GSGmailLabel](Remove-GSGmailLabel)
 * [Remove-GSGmailMessage](Remove-GSGmailMessage)
 * [Remove-GSGmailSMIMEInfo](Remove-GSGmailSMIMEInfo)
 * [Restore-GSGmailMessage](Restore-GSGmailMessage)
@@ -145,6 +156,7 @@
 * [Add-GSChatTextParagraph](Add-GSChatTextParagraph)
 * [Add-GSEventAttendee](Add-GSEventAttendee)
 * [Add-GSUserAddress](Add-GSUserAddress)
+* [Add-GSUserEmail](Add-GSUserEmail)
 * [Add-GSUserExternalId](Add-GSUserExternalId)
 * [Add-GSUserOrganization](Add-GSUserOrganization)
 * [Add-GSUserPhone](Add-GSUserPhone)
@@ -238,6 +250,7 @@
 * [Remove-GSUserAlias](Remove-GSUserAlias)
 * [Remove-GSUserPhoto](Remove-GSUserPhoto)
 * [Restore-GSUser](Restore-GSUser)
+* [Sync-GSUserCache](Sync-GSUserCache)
 * [Update-GSUser](Update-GSUser)
 * [Update-GSUserPhoto](Update-GSUserPhoto)
 

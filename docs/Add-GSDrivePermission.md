@@ -139,9 +139,9 @@ Accept wildcard characters: False
 ```
 
 ### -ExpirationTime
-The time at which this permission will expire. 
+The time at which this permission will expire.
 
-Expiration times have the following restrictions: 
+Expiration times have the following restrictions:
 * They can only be set on user and group permissions
 * The time must be in the future
 * The time cannot be more than a year in the future
@@ -175,8 +175,10 @@ Accept wildcard characters: False
 
 ### -SendNotificationEmail
 Whether to send a notification email when sharing to users or groups.
-This defaults to true for users and groups, and is not allowed for other requests.
-It must not be disabled for ownership transfers
+
+This defaults to **FALSE** for users and groups in PSGSuite, and is not allowed for other requests.
+
+**It must not be disabled for ownership transfers**
 
 ```yaml
 Type: SwitchParameter
@@ -192,6 +194,7 @@ Accept wildcard characters: False
 
 ### -AllowFileDiscovery
 Whether the permission allows the file to be discovered through search.
+
 This is only applicable for permissions of type domain or anyone
 
 ```yaml

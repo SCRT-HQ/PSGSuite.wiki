@@ -8,17 +8,17 @@ Creates a new calendar event
 ### AttendeeEmails (Default)
 ```
 New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-User <String[]>] [-CalendarID <String[]>]
- [-AttendeeEmails <String[]>] [-Location <String>] [-EventColor <String>] [-LocalStartDateTime <DateTime>]
- [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>] [-UTCStartDateTime <String>]
- [-UTCEndDateTime <String>] [<CommonParameters>]
+ [-AttendeeEmails <String[]>] [-Location <String>] [-EventColor <String>] [-DisableReminder]
+ [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>]
+ [-UTCStartDateTime <String>] [-UTCEndDateTime <String>] [<CommonParameters>]
 ```
 
 ### AttendeeObjects
 ```
 New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-User <String[]>] [-CalendarID <String[]>]
- [-Attendees <EventAttendee[]>] [-Location <String>] [-EventColor <String>] [-LocalStartDateTime <DateTime>]
- [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>] [-UTCStartDateTime <String>]
- [-UTCEndDateTime <String>] [<CommonParameters>]
+ [-Attendees <EventAttendee[]>] [-Location <String>] [-EventColor <String>] [-DisableReminder]
+ [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>]
+ [-UTCStartDateTime <String>] [-UTCEndDateTime <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -67,7 +67,7 @@ Accept wildcard characters: False
 
 ### -User
 The primary email or UserID of the user.
-You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config. 
+You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config.
 
 Defaults to the AdminEmail in the config.
 
@@ -101,7 +101,7 @@ Accept wildcard characters: False
 ```
 
 ### -AttendeeEmails
-The email addresses of the attendees to add. 
+The email addresses of the attendees to add.
 
 NOTE: This performs simple adds without additional attendee options.
 If additional options are needed, use the Attendees parameter instead.
@@ -160,6 +160,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -DisableReminder
+When $true, disables inheritance of the default Reminders from the Calendar the event was created on.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

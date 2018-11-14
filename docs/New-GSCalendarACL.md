@@ -26,7 +26,7 @@ Gives Jonnyappleseed@domain.com reader access to jennyappleseed's calendar.
 
 ### -User
 The primary email or UserID of the user.
-You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config. 
+You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config.
 
 Defaults to the AdminEmail in the config.
 
@@ -60,7 +60,7 @@ Accept wildcard characters: False
 ```
 
 ### -Role
-The role assigned to the scope. 
+The role assigned to the scope.
 
 Available values are:
 * "none" - Provides no access.

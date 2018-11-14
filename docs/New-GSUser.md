@@ -8,9 +8,9 @@ Creates a new G Suite user
 ```
 New-GSUser [-PrimaryEmail] <String> -GivenName <String> -FamilyName <String> [-FullName <String>]
  -Password <SecureString> [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>] [-Suspended]
- [-Addresses <UserAddress[]>] [-ExternalIds <UserExternalId[]>] [-Organizations <UserOrganization[]>]
- [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted] [-CustomSchemas <Hashtable>]
- [<CommonParameters>]
+ [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>]
+ [-Organizations <UserOrganization[]>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted]
+ [-CustomSchemas <Hashtable>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -27,9 +27,11 @@ $phone = Add-GSUserPhone -Type Work -Value "(800) 873-0923" -Primary
 
 $extId = Add-GSUserExternalId -Type Login_Id -Value jsmith2
 
-New-GSUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password (ConvertTo-SecureString -String 'Password123' -AsPlainText -Force) -ChangePasswordAtNextLogin -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList -Addresses $address -Phones $phone -ExternalIds $extId
+$email = Add-GSUserEmail -Type work -Address jsmith@contoso.com
 
-Creates a user named John Smith and adds their work address, work phone and login_id to the user object
+New-GSUser -PrimaryEmail john.smith@domain.com -GivenName John -FamilyName Smith -Password (ConvertTo-SecureString -String 'Password123' -AsPlainText -Force) -ChangePasswordAtNextLogin -OrgUnitPath "/Users/New Hires" -IncludeInGlobalAddressList -Addresses $address -Phones $phone -ExternalIds $extId -Emails $email
+
+Creates a user named John Smith and adds their work address, work phone, login_id and alternate non gsuite work email to the user object.
 
 ## PARAMETERS
 
@@ -173,6 +175,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Emails
+The email objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserEmail\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserEmail'
+
+```yaml
+Type: UserEmail[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -ExternalIds
 The externalId objects of the user
 
@@ -259,11 +279,11 @@ Accept wildcard characters: False
 ```
 
 ### -CustomSchemas
-Custom user attribute values to add to the user's account. 
+Custom user attribute values to add to the user's account.
 
 The Custom Schema and it's fields **MUST** exist prior to updating these values for a user otherwise it will return an error.
 
-This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.: 
+This parameter only accepts a hashtable where the keys are Schema Names and the value for each key is another hashtable, i.e.:
 
     Update-GSUser -User john.smith@domain.com -CustomSchemas @{
         schemaName1 = @{

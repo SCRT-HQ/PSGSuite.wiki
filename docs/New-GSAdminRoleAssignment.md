@@ -17,22 +17,15 @@ Creates a new Admin Role Assignment
 
 ### EXAMPLE 1
 ```
-Get-GSAdminRole
+New-GSAdminRoleAssignment -AssignedTo jsmith -RoleId 9191482342768644
 ```
 
-Gets the list of Admin Roles
-
-### EXAMPLE 2
-```
-Get-GSAdminRole -RoleId '9191482342768644','9191482342768642'
-```
-
-Gets the admin roles matching the provided Ids
+Assign a new role to a given user.
 
 ## PARAMETERS
 
 ### -AssignedTo
-{{Fill AssignedTo Description}}
+The unique ID of the user this role is assigned to.
 
 ```yaml
 Type: String[]
@@ -47,7 +40,7 @@ Accept wildcard characters: False
 ```
 
 ### -RoleId
-{{Fill RoleId Description}}
+The ID of the role that is assigned.
 
 ```yaml
 Type: Int64
@@ -62,7 +55,7 @@ Accept wildcard characters: False
 ```
 
 ### -OrgUnitId
-{{Fill OrgUnitId Description}}
+If the role is restricted to an organization unit, this contains the ID for the organization unit the exercise of this role is restricted to.
 
 ```yaml
 Type: String
@@ -77,7 +70,11 @@ Accept wildcard characters: False
 ```
 
 ### -ScopeType
-{{Fill ScopeType Description}}
+The scope in which this role is assigned.
+
+Acceptable values are:
+* "CUSTOMER"
+* "ORG_UNIT"
 
 ```yaml
 Type: String
