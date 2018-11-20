@@ -48,12 +48,13 @@ _**Bleeding edge fans, contributors, etc**_
 
 **IMPORTANT: You MUST have the module 'Configuration' installed as a prerequiste! Installing the module from the repo source or the release page does not automatically install dependencies!!**
 
-1. Download the repo to your PC
-2. Right-click the downloaded zip, select Properties, then unblock the file.
-    _This is to prevent having to unblock each file individually after unzipping._
-3. Unzip the archive.
-4. (Optional) Place the module somewhere in your PSModulePath.
-    * You can view the paths listed by running the environment variable `$env:PSModulePath`
+1. Clone the repo to your computer: `git clone https://github.com/scrthq/PSGSuite.git`
+2. Open the cloned directory: `cd PSGSuite`
+3. Build the module: `.\build.ps1`
+
+Building with the default task list will automatically import the module at the end of the build.
+
+If you'd like to import the compiled module in a new session, you can find it under the BuildOutput folder in the root of the repo.
 
 **OR**
 

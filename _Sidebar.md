@@ -21,7 +21,7 @@
 ### Calendar
 * [Add-GSCalendarSubscription](Add-GSCalendarSubscription)
 * [Get-GSCalendarACL](Get-GSCalendarACL)
-* [Get-GSCalendarEventList](Get-GSCalendarEventList)
+* [Get-GSCalendarEvent](Get-GSCalendarEvent)
 * [Get-GSCalendarSubscription](Get-GSCalendarSubscription)
 * [New-GSCalendarACL](New-GSCalendarACL)
 * [New-GSCalendarEvent](New-GSCalendarEvent)

@@ -1,14 +1,22 @@
-# Get-GSCalendarEventList
+# Get-GSCalendarEvent
 
 ## SYNOPSIS
 Gets the calendar events for a user
 
 ## SYNTAX
 
+### List (Default)
 ```
-Get-GSCalendarEventList [[-User] <String[]>] [-CalendarId <String>] [-Filter <String>] [-OrderBy <String>]
+Get-GSCalendarEvent [-CalendarId <String>] [-User <String[]>] [-Filter <String>] [-OrderBy <String>]
  [-MaxAttendees <Int32>] [-PageSize <Int32>] [-ShowDeleted] [-ShowHiddenInvitations] [-SingleEvents]
- [-TimeMin <DateTime>] [-TimeMax <DateTime>] [<CommonParameters>]
+ [-PrivateExtendedProperty <Hashtable>] [-SharedExtendedProperty <Hashtable>] [-TimeMin <DateTime>]
+ [-TimeMax <DateTime>] [<CommonParameters>]
+```
+
+### Get
+```
+Get-GSCalendarEvent [-EventId] <String[]> [-CalendarId <String>] [-User <String[]>] [-MaxAttendees <Int32>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,21 +33,18 @@ This gets the single events on the primary calendar of the Admin for the week of
 
 ## PARAMETERS
 
-### -User
-The primary email or UserID of the user.
-You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config.
-
-Defaults to the AdminEmail in the config
+### -EventId
+{{Fill EventId Description}}
 
 ```yaml
 Type: String[]
-Parameter Sets: (All)
-Aliases: PrimaryEmail, UserKey, Mail
+Parameter Sets: Get
+Aliases:
 
-Required: False
+Required: True
 Position: 1
-Default value: $Script:PSGSuite.AdminEmail
-Accept pipeline input: True (ByPropertyName, ByValue)
+Default value: None
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -60,12 +65,30 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -User
+The primary email or UserID of the user.
+You can exclude the '@domain.com' to insert the Domain in the config or use the special 'me' to indicate the AdminEmail in the config.
+
+Defaults to the AdminEmail in the config
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases: PrimaryEmail, UserKey, Mail
+
+Required: False
+Position: Named
+Default value: $Script:PSGSuite.AdminEmail
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
 ### -Filter
 Free text search terms to find events that match these terms in any field, except for extended properties.
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases: Q, Query
 
 Required: False
@@ -86,7 +109,7 @@ the parameter singleEvents is True)
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases:
 
 Required: False
@@ -117,7 +140,7 @@ Maximum number of events returned on one result page.
 
 ```yaml
 Type: Int32
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases:
 
 Required: False
@@ -134,7 +157,7 @@ If showDeleted and singleEvents are both True, only single instances of deleted 
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases:
 
 Required: False
@@ -149,7 +172,7 @@ Whether to include hidden invitations in the result.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases:
 
 Required: False
@@ -164,12 +187,42 @@ Whether to expand recurring events into instances and only return single one-off
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases:
 
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PrivateExtendedProperty
+{{Fill PrivateExtendedProperty Description}}
+
+```yaml
+Type: Hashtable
+Parameter Sets: List
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SharedExtendedProperty
+{{Fill SharedExtendedProperty Description}}
+
+```yaml
+Type: Hashtable
+Parameter Sets: List
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -180,7 +233,7 @@ If TimeMax is set, TimeMin must be smaller than timeMax.
 
 ```yaml
 Type: DateTime
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases:
 
 Required: False
@@ -196,7 +249,7 @@ If TimeMin is set, TimeMax must be greater than timeMin.
 
 ```yaml
 Type: DateTime
-Parameter Sets: (All)
+Parameter Sets: List
 Aliases:
 
 Required: False

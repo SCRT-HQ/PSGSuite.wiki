@@ -10,7 +10,9 @@ Updates an event
 Update-GSCalendarEvent [-EventId] <String[]> [-CalendarId <String[]>] [-User <String[]>] [-Summary <String>]
  [-Description <String>] [-AttendeeEmails <String[]>] [-Location <String>] [-EventColor <String>]
  [-DisableReminder] [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>]
- [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>] [<CommonParameters>]
+ [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>]
+ [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
+ [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
 ```
 
 ### AttendeeObjects
@@ -18,7 +20,9 @@ Update-GSCalendarEvent [-EventId] <String[]> [-CalendarId <String[]>] [-User <St
 Update-GSCalendarEvent [-EventId] <String[]> [-CalendarId <String[]>] [-User <String[]>] [-Summary <String>]
  [-Description <String>] [-Attendees <EventAttendee[]>] [-Location <String>] [-EventColor <String>]
  [-DisableReminder] [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>]
- [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>] [<CommonParameters>]
+ [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>]
+ [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
+ [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -284,6 +288,54 @@ Highest precendence of the three EndDate parameters.
 
 ```yaml
 Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PrivateExtendedProperties
+A hashtable of properties that are private to the copy of the event that appears on this calendar.
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SharedExtendedProperties
+A hashtable of properties that are shared between copies of the event on other attendees' calendars.
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ExtendedProperties
+Extended properties of the event.
+This must be of the type 'Google.Apis.Calendar.v3.Data.Event+ExtendedPropertiesData'.
+
+This is useful for copying another events ExtendedProperties over when updating an existing event.
+
+```yaml
+Type: ExtendedPropertiesData
 Parameter Sets: (All)
 Aliases:
 
