@@ -143,6 +143,7 @@
 * [Remove-GSGroupMember](Remove-GSGroupMember)
 * [Remove-GSPrincipalGroupMembership](Remove-GSPrincipalGroupMembership)
 * [Set-GSGroupSettings](Set-GSGroupSettings)
+* [Update-GSGroupMember](Update-GSGroupMember)
 * [Update-GSGroupSettings](Update-GSGroupSettings)
 
 ### Helpers
