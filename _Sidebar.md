@@ -216,6 +216,7 @@
 * [Remove-GSUserASP](Remove-GSUserASP)
 * [Remove-GSUserToken](Remove-GSUserToken)
 * [Revoke-GSUserVerificationCodes](Revoke-GSUserVerificationCodes)
+* [Update-GSMobileDevice](Update-GSMobileDevice)
 
 ### Sheets
 * [Clear-GSSheet](Clear-GSSheet)

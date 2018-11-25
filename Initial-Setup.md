@@ -33,7 +33,7 @@ For more information, please visit the [PSGSuite page on the Powershell Gallery]
 ### From the GitHub release page
 _**This will be equal to the Powershell Gallery, usually**_
 
-**IMPORTANT: You MUST have the module 'Configuration' installed as a prerequiste! Installing the module from the repo source or the release page does not automatically install dependencies!!**
+**IMPORTANT: You MUST have the module 'Configuration' installed as a prerequisite! Installing the module from the repo source or the release page does not automatically install dependencies!!**
 
 1. [Click here](https://github.com/nferrell/PSGSuite/releases) to go to the latest releases, then download the *PSGSuite.zip* file attached to the release
 2. Right-click the downloaded zip, select Properties, then unblock the file.
@@ -46,7 +46,7 @@ _**This will be equal to the Powershell Gallery, usually**_
 ### Build from the GitHub repo
 _**Bleeding edge fans, contributors, etc**_
 
-**IMPORTANT: You MUST have the module 'Configuration' installed as a prerequiste! Installing the module from the repo source or the release page does not automatically install dependencies!!**
+**IMPORTANT: You MUST have the module 'Configuration' installed as a prerequisite! Installing the module from the repo source or the release page does not automatically install dependencies!!**
 
 1. Clone the repo to your computer: `git clone https://github.com/scrthq/PSGSuite.git`
 2. Open the cloned directory: `cd PSGSuite`
