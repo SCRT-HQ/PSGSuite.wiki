@@ -17,10 +17,10 @@ Updates a group member's role and/or delivery preference
 
 ### EXAMPLE 1
 ```
-Add-GSGroupMember "admins@domain.com" -Member "joe-admin@domain.com","sally.admin@domain.com"
+Get-GSGroupMember myGroup | Update-GSGroupMember -DeliverySettings ALL_MAIL
 ```
 
-Adds 2 users to the group "admins@domain.com"
+Updates the delivery preference for all members of group 'myGroup@domain.com' to 'ALL_MAIL'
 
 ## PARAMETERS
 

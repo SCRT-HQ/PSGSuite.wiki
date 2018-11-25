@@ -78,7 +78,8 @@ If you'd like to import the compiled module in a new session, you can find it un
   * Tasks API
   * URL Shortener API
   * Google Classroom API (if you are using Google Classroom, e.g. for G Suite Education accounts)
-2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button
+2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button.
+    * If you encounter an error stating that `You may not have permission to create projects in this organization. Contact your Google Apps account admin to verify you have the Project Creator role.`, you may need to manually create a project instead as noted in [Issue #116](https://github.com/scrthq/PSGSuite/issues/116). If you are still unable to create a project manually, you will need to contact your domain's G Suite administrators to have them place you in the Project Creator role or create the project for you.
 3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
 4. On the Service Accounts page, click the blue button on the top of the screen to 'CREATE SERVICE ACCOUNT'
 5. Set the following information on the Service Account creation window:
@@ -97,7 +98,7 @@ If you'd like to import the compiled module in a new session, you can find it un
     >    2. Click the 3 dots button at the right side of the service account you just created and click edit
     >    3. Check the box to allow "Enable G Suite Domain-wide Delegation" and click save
 8. Click the link under where it says DwD to 'View Client ID'. You will be taken to a page that lists the AppEmail (e.g. _psgsuite@kindred-spirit-20183.iam.gserviceaccount.com_) and the ServiceAccountClientID (e.g. _10264827741861193783987_). Save these two in a Notepad, you will need them when you fill out the configuration.
-9. Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
+9.  Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
   * Admin SDK
   * Apps Activity API
   * Contacts API
@@ -134,7 +135,6 @@ https://www.googleapis.com/auth/admin.directory.customer,
 https://www.googleapis.com/auth/admin.directory.device.mobile,
 https://www.googleapis.com/auth/admin.directory.domain,
 https://www.googleapis.com/auth/admin.directory.group,
-https://www.googleapis.com/auth/admin.directory.group.member,
 https://www.googleapis.com/auth/admin.directory.orgunit,
 https://www.googleapis.com/auth/admin.directory.rolemanagement,
 https://www.googleapis.com/auth/admin.directory.rolemanagement.readonly,
