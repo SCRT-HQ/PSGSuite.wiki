@@ -158,17 +158,7 @@ https://www.googleapis.com/auth/tasks,
 https://www.googleapis.com/auth/tasks.readonly,
 https://www.googleapis.com/auth/urlshortener,
 https://www.googleapis.com/auth/userinfo.email,
-https://www.googleapis.com/auth/userinfo.profile,
-https://www.googleapis.com/auth/classroom.courses,
-https://www.googleapis.com/auth/classroom.rosters,
-https://www.googleapis.com/auth/classroom.rosters.readonly,
-https://www.googleapis.com/auth/classroom.profile.emails,
-https://www.googleapis.com/auth/classroom.profile.photos,
-https://www.googleapis.com/auth/classroom.coursework.me,
-https://www.googleapis.com/auth/classroom.coursework.students,
-https://www.googleapis.com/auth/classroom.announcements,
-https://www.googleapis.com/auth/classroom.guardianlinks.students,
-https://www.googleapis.com/auth/classroom.push-notifications
+https://www.googleapis.com/auth/userinfo.profile
 ```
 
 **If you are using PSGSuite with Google Classrom, please also copy/paste the following scopes:**
