@@ -9,8 +9,9 @@ Updates a user
 Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
  [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
  [-Suspended] [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>]
- [-Organizations <UserOrganization[]>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted]
- [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-Organizations <UserOrganization[]>] [-Relations <UserRelation[]>] [-Phones <UserPhone[]>]
+ [-IncludeInGlobalAddressList] [-IpWhitelisted] [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -208,6 +209,8 @@ The externalId objects of the user
 This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserExternalId\[\]' object type.
 You can create objects of this type easily by using the function 'Add-GSUserExternalId'
 
+To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
+
 ```yaml
 Type: UserExternalId[]
 Parameter Sets: (All)
@@ -226,8 +229,30 @@ The organization objects of the user
 This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserOrganization\[\]' object type.
 You can create objects of this type easily by using the function 'Add-GSUserOrganization'
 
+To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
+
 ```yaml
 Type: UserOrganization[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Relations
+A list of the user's relationships to other users.
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserRelation\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserRelation'
+
+To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
+
+```yaml
+Type: UserRelation[]
 Parameter Sets: (All)
 Aliases:
 
@@ -243,6 +268,8 @@ The phone objects of the user
 
 This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserPhone\[\]' object type.
 You can create objects of this type easily by using the function 'Add-GSUserPhone'
+
+To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
 
 ```yaml
 Type: UserPhone[]

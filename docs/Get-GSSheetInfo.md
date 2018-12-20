@@ -103,10 +103,10 @@ Accept wildcard characters: False
 The fields to return in the response
 
 Available values are:
-* "NamedRanges"
-* "Properties"
-* "Sheets"
-* "SpreadsheetId"
+* "namedRanges"
+* "properties"
+* "sheets"
+* "spreadsheetId"
 
 ```yaml
 Type: String[]

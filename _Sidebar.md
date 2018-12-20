@@ -161,6 +161,7 @@
 * [Add-GSUserExternalId](Add-GSUserExternalId)
 * [Add-GSUserOrganization](Add-GSUserOrganization)
 * [Add-GSUserPhone](Add-GSUserPhone)
+* [Add-GSUserRelation](Add-GSUserRelation)
 * [Add-GSUserSchemaField](Add-GSUserSchemaField)
 * [Block-CoreCLREncryptionWarning](Block-CoreCLREncryptionWarning)
 * [Compare-ModuleVersion](Compare-ModuleVersion)

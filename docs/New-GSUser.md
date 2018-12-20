@@ -9,8 +9,8 @@ Creates a new G Suite user
 New-GSUser [-PrimaryEmail] <String> -GivenName <String> -FamilyName <String> [-FullName <String>]
  -Password <SecureString> [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>] [-Suspended]
  [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>]
- [-Organizations <UserOrganization[]>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted]
- [-CustomSchemas <Hashtable>] [<CommonParameters>]
+ [-Organizations <UserOrganization[]>] [-Relations <UserRelation[]>] [-Phones <UserPhone[]>]
+ [-IncludeInGlobalAddressList] [-IpWhitelisted] [-CustomSchemas <Hashtable>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -219,6 +219,24 @@ You can create objects of this type easily by using the function 'Add-GSUserOrga
 
 ```yaml
 Type: UserOrganization[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Relations
+The relation objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserRelation\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserRelation'
+
+```yaml
+Type: UserRelation[]
 Parameter Sets: (All)
 Aliases:
 
