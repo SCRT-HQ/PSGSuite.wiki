@@ -7,8 +7,7 @@ Defaults to 3600 seconds token expiration time.
 ## SYNTAX
 
 ```
-Get-GSToken [-Scopes] <String[]> [[-AdminEmail] <String>] [[-AppEmail] <String>] [[-P12KeyPath] <String>]
- [<CommonParameters>]
+Get-GSToken [-Scopes] <String[]> [[-AdminEmail] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,36 +54,6 @@ Aliases: User
 Required: False
 Position: 2
 Default value: $Script:PSGSuite.AdminEmail
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -AppEmail
-{{Fill AppEmail Description}}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 3
-Default value: $Script:PSGSuite.AppEmail
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -P12KeyPath
-{{Fill P12KeyPath Description}}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 4
-Default value: $Script:PSGSuite.P12KeyPath
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

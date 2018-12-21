@@ -2,11 +2,14 @@
 
 * [Prerequisites](#prerequisites)
 * [Installing the Module](#installing-the-module)
-    * [From the PowerShell Gallery](#from-the-powershell-gallery)
-    * [From the GitHub release page](#from-the-github-release-page)
-    * [Build from the GitHub repo](#build-from-the-github-repo)
-* [Creating the Project, Service Account and P12 Keyfile in Google's Developer Console](#creating-the-project-service-account-and-p12-keyfile-in-googles-developer-console)
-* [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
+  * [From the PowerShell Gallery](#from-the-powershell-gallery)
+  * [From the GitHub release page](#from-the-github-release-page)
+  * [Build from the GitHub repo](#build-from-the-github-repo)
+* [G Suite Users **with SuperAdmin access**](#g-suite-users-with-superadmin-access)
+  * [Creating the Project, Service Account and P12 Key in Google's Developer Console](#creating-the-project-service-account-and-p12-key-in-googles-developer-console)
+  * [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
+* [Free Google Account Users and G Suite Users **without SuperAdmin access**](#free-google-account-users-and-g-suite-users-without-superadmin-access)
+  * [Creating the Project and Client ID/Secret in Google's Developer Console](#creating-the-project-and-client-idsecret-in-googles-developer-console)
 * [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
 
 <!-- /TOC -->
@@ -63,7 +66,10 @@ If you'd like to import the compiled module in a new session, you can find it un
 
 ***
 
-## Creating the Project, Service Account and P12 Keyfile in Google's Developer Console
+## G Suite Users **with SuperAdmin access**
+
+### Creating the Project, Service Account and P12 Key in Google's Developer Console
+
 1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com,tasks):
   * Admin SDK
   * Apps Activity API
@@ -114,7 +120,7 @@ If you'd like to import the compiled module in a new session, you can find it un
 
 ***
 
-## Adding API Client Access in Admin Console
+### Adding API Client Access in Admin Console
 1. Open a new tab or window to the [Google Admin Console](https://admin.google.com/)
 2. Go to Security
 3. Expand 'Advanced Settings'
@@ -158,13 +164,8 @@ https://www.googleapis.com/auth/tasks,
 https://www.googleapis.com/auth/tasks.readonly,
 https://www.googleapis.com/auth/urlshortener,
 https://www.googleapis.com/auth/userinfo.email,
-https://www.googleapis.com/auth/userinfo.profile
-```
-
-**If you are using PSGSuite with Google Classrom, please also copy/paste the following scopes:**
-
-```
-,https://www.googleapis.com/auth/classroom.courses,
+https://www.googleapis.com/auth/userinfo.profile,
+https://www.googleapis.com/auth/classroom.courses,
 https://www.googleapis.com/auth/classroom.rosters,
 https://www.googleapis.com/auth/classroom.rosters.readonly,
 https://www.googleapis.com/auth/classroom.profile.emails,
@@ -178,6 +179,52 @@ https://www.googleapis.com/auth/classroom.push-notifications
 
 * _Although the module does not use all of these scopes currently, additional functions are being built to leverage this entire list._
 
+## Free Google Account Users and G Suite Users **without SuperAdmin access**
+
+If you are not a G Suite super admin or even a G Suite user at all, you can still use PSGSuite for the following APIs:
+
+* Contacts API
+* Gmail API
+* Google Calendar API
+* Google Drive API
+* Google Sheets API
+* Tasks API
+
+You will also need to take a slightly different route when creating credentials and create an OAuth Client ID instead of a Service Account and P12 Key.
+
+### Creating the Project and Client ID/Secret in Google's Developer Console
+
+1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=calendar,drive,gmail,contacts,sheets.googleapis.com,tasks):
+    * Contacts API
+    * Gmail API
+    * Google Calendar API
+    * Google Drive API
+    * Google Sheets API
+    * Tasks API
+      ![image](https://user-images.githubusercontent.com/12724445/50328194-da546100-04b7-11e9-9ddd-c151fc8e83d3.png)
+2. Leave the dropdown set to `Create a project` and click the blue 'Continue' button.
+    * If you encounter an error stating that `You may not have permission to create projects in this organization. Contact your Google Apps account admin to verify you have the Project Creator role.`, you may need to manually create a project instead as noted in [Issue #116](https://github.com/scrthq/PSGSuite/issues/116).
+    * If you are still unable to create a project manually, you will need to contact your domain's G Suite administrators to have them place you in the Project Creator role or create the project for you.
+3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says `client ID` right above the '**Which API are you using?**' question to go to the OAuth Client ID Creation page:
+   ![image](https://user-images.githubusercontent.com/12724445/50328262-0bcd2c80-04b8-11e9-8ffe-32ee580880c0.png)
+4. On the OAuth Client ID creation page, click the blue button on the top of the screen to `Configure consent screen`:
+    ![image](https://user-images.githubusercontent.com/12724445/50328306-33bc9000-04b8-11e9-85d7-94a6827a312e.png)
+5. On the OAuth consent screen...
+    ![image](https://user-images.githubusercontent.com/12724445/50328331-4f279b00-04b8-11e9-86cb-6c33d5af1a77.png)
+    1. Set the Application Name. This is what you will see when authorizing the Console Project access to you data via API.
+    2. Under `Scopes for Google APIs`, click the `Add scope` button.
+    3. Check the check box on the top-left of the pop-up to check all of the boxes, then click `Add` on the bottom-right of the pop-up.
+        ![image](https://user-images.githubusercontent.com/12724445/50328360-741c0e00-04b8-11e9-82e4-667bebd1210e.png)
+    4. Scroll to the bottom of the OAuth consent screen, the click the blue `Save` button.
+6. Once saved, scroll up to the top of the page then click the main `Credentials` tab.
+7. Click the drop-down button to `Create credentials`, then select `OAuth client ID`.
+8. Choose `Other` as the Application type and enter a friendly name such as PSGSuite, then click the blue `Create` button:
+    ![image](https://user-images.githubusercontent.com/12724445/50328408-9877ea80-04b8-11e9-8004-ee071db4b6a7.png)
+9. Once created, you'll get a pop-up with the client_id / client_secrets info, just click ok to close the pop-up:
+    ![image](https://user-images.githubusercontent.com/12724445/50328462-c9f0b600-04b8-11e9-9d5d-da0edc108e17.png)
+10. Once back on the Credentials screen, click the ⬇️ icon on the far right next to your new OAuth Client ID to download the client_secrets.json file to your preferred location:
+    ![image](https://user-images.githubusercontent.com/12724445/50303600-320cb100-0453-11e9-84da-3f70b322e836.png)
+
 ***
 
 ## Creating the PSGSuite Configuration File
@@ -185,18 +232,31 @@ https://www.googleapis.com/auth/classroom.push-notifications
     * Module located in PSModulePath: ```Import-Module PSGSuite```
     * or somewhere else: ```Import-Module C:\Path\To\PSGSuite\PSGSuite.psd1```
 2. Have the following information available to paste during Step 3:
-    * **P12 Key Path**: This is the full path to the P12 file that you created during Step 9 of [Configuring the Service Account & OAuth Client](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#configuring-the-service-account--oauth-client)
-    * **App Email**: This is email address for the service account created earlier. It will look something like this:
-        * _{service account name}_@_{project name}_.iam.gserviceaccount.com
-    * **Admin Email**: This is email address for the SuperAdmin account that created the project (usually your email)
-    * **Customer ID**: This is the Customer ID of the G Suite account. If you do not know it currently, you can set it later. After importing the module, you can run ```Get-GSUser``` and view the Customer ID in the response.
-    * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_
-    * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.
-    * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)
-3. Run the following command to create the config file using the values from Step 2 of this section to replace the variables below:
+    * _**G Suite SuperAdmins**_
+        * **P12KeyPath**: This is the full path to the P12 file that you created during Step 9 of [Creating the Project, Service Account and P12 Key in Google's Developer Console](#creating-the-project-service-account-and-p12-key-in-googles-developer-console)
+        * **AppEmail**: This is email address for the service account created earlier. It will look something like this:
+        * **AdminEmail**: This is email address for the SuperAdmin account that created the project (usually your email)
+            * _{service account name}_@_{project name}_.iam.gserviceaccount.com
+        * **CustomerI**: This is the Customer ID of the G Suite account. If you do not know it currently, you can set it later. After importing the module, you can run ```(Get-GSUser).CustomerId``` and view the Customer ID in the response.
+        * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_
+        * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.
+        * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)
+    * _**Free account / G Suite standard users**_
+        > Free accounts only need 2 pieces of information in a config for PSGSuite to work with the APIs available to them: ClientSecretsPath and AdminEmail.
+        * **ClientSecretsPath**: This is the full path to the JSON file that you downloaded during Step 10 of [Creating the Project and Client ID/Secret in Google's Developer Console](#creating-the-project-and-client-idsecret-in-googles-developer-console)
+        * **AdminEmail**: This is the email address for your account.
+3. Run the appropriate command from the following to create the config file using the values from Step 2 of this section to replace the variables below:
+
+_**G Suite SuperAdmins**_
 
 ```powershell
 Set-PSGSuiteConfig -ConfigName MyConfig -SetAsDefaultConfig -P12KeyPath $P12KeyPath -AppEmail $AppEmail -AdminEmail $AdminEmail -CustomerID $CustomerID -Domain $Domain -Preference $Preference -ServiceAccountClientID $ServiceAccountClientID
+```
+
+_**Free account / G Suite standard users**_
+
+```powershell
+Set-PSGSuiteConfig -ConfigName MyConfig -SetAsDefaultConfig -ClientSecretsPath $ClientSecretsPath -AdminEmail $AdminEmail
 ```
 
 Here's another way to set multiple configs at the same time:
@@ -205,7 +265,7 @@ Here's another way to set multiple configs at the same time:
 @(
     @{
         SetAsDefaultConfig     = $true
-        ConfigName             = "main"
+        ConfigName             = "GSuite"
         P12KeyPath             = "C:\P12s\PSGSuite.p12"
         AppEmail               = "psgsuite@developer-shore.iam.gserviceaccount.com"
         AdminEmail             = "admin@mydomain.io"
@@ -215,14 +275,9 @@ Here's another way to set multiple configs at the same time:
         ServiceAccountClientID = "98723498723489723498239"
     }
     @{
-        ConfigName             = "client1"
-        P12KeyPath             = "C:\P12s\PSGSuite-theirdomain.p12"
-        AppEmail               = "psgsuite@theirdomain.iam.gserviceaccount.com"
-        AdminEmail             = "admin@theirdomain.io"
-        CustomerID             = "C092xxxxxx"
-        Domain                 = "theirdomain.io"
-        Preference             = "CustomerID"
-        ServiceAccountClientID = "12399898494949494994949"
+        ConfigName             = "Gmail"
+        ClientSecretsPath      = "C:\Keys\client_secret.json"
+        AdminEmail             = "mypersonalinbox@gmail.com"
     }
 ) | ForEach-Object {
     $props = $_
