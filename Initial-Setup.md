@@ -5,10 +5,10 @@
   * [From the PowerShell Gallery](#from-the-powershell-gallery)
   * [From the GitHub release page](#from-the-github-release-page)
   * [Build from the GitHub repo](#build-from-the-github-repo)
-* [G Suite Users **with SuperAdmin access**](#g-suite-users-with-superadmin-access)
+* [G Suite Users _with_ SuperAdmin access](#g-suite-users-with-superadmin-access)
   * [Creating the Project, Service Account and P12 Key in Google's Developer Console](#creating-the-project-service-account-and-p12-key-in-googles-developer-console)
   * [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
-* [Free Google Account Users and G Suite Users **without SuperAdmin access**](#free-google-account-users-and-g-suite-users-without-superadmin-access)
+* [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-without-superadmin-access)
   * [Creating the Project and Client ID/Secret in Google's Developer Console](#creating-the-project-and-client-idsecret-in-googles-developer-console)
 * [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
 
@@ -66,7 +66,7 @@ If you'd like to import the compiled module in a new session, you can find it un
 
 ***
 
-## G Suite Users **with SuperAdmin access**
+## G Suite Users _with_ SuperAdmin access
 
 ### Creating the Project, Service Account and P12 Key in Google's Developer Console
 
@@ -179,7 +179,7 @@ https://www.googleapis.com/auth/classroom.push-notifications
 
 * _Although the module does not use all of these scopes currently, additional functions are being built to leverage this entire list._
 
-## Free Google Account Users and G Suite Users **without SuperAdmin access**
+## Free Google Account Users and G Suite Users _without_ SuperAdmin access
 
 If you are not a G Suite super admin or even a G Suite user at all, you can still use PSGSuite for the following APIs:
 
