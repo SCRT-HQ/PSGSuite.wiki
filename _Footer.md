@@ -9,11 +9,6 @@
     <img src="https://api.codacy.com/project/badge/Grade/0d5203a1cf1945fe94c46b779eecb7f0"
       alt="Codacy" title="Codacy" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <!-- PS Gallery -->
-  <a href="https://www.PowerShellGallery.com/packages/PSGSuite">
-    <img src="https://img.shields.io/powershellgallery/dt/PSGSuite.svg?style=flat"
-      alt="PowerShell Gallery" title="PowerShell Gallery" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
   <!-- Gitter -->
   <a href="https://gitter.im/PSGSuite/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge">
     <img src="https://badges.gitter.im/PSGSuite/Lobby.svg"
@@ -23,5 +18,10 @@
   <a href="https://scrthq-slack-invite.herokuapp.com/">
     <img src="https://img.shields.io/badge/chat-on%20slack-orange.svg?style=flat&logo=slack"
       alt="Slack - Chat" title="Slack - Chat" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- PS Gallery -->
+  <a href="https://www.PowerShellGallery.com/packages/PSGSuite">
+    <img src="https://img.shields.io/powershellgallery/dt/PSGSuite.svg?style=flat"
+      alt="PowerShell Gallery" title="PowerShell Gallery" />
   </a>
 </div>
