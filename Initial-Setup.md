@@ -71,19 +71,19 @@ If you'd like to import the compiled module in a new session, you can find it un
 ### Creating the Project, Service Account and P12 Key in Google's Developer Console
 
 1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com,tasks):
-  * Admin SDK
-  * Apps Activity API
-  * Contacts API
-  * Enterprise License Manager API
-  * Gmail API
-  * Google Calendar API
-  * Google Drive API
-  * Google Sheets API
-  * Google+ API (Coming soon)
-  * Groups Settings API
-  * Tasks API
-  * URL Shortener API
-  * Google Classroom API (if you are using Google Classroom, e.g. for G Suite Education accounts)
+      * Admin SDK
+      * Apps Activity API
+      * Contacts API
+      * Enterprise License Manager API
+      * Gmail API
+      * Google Calendar API
+      * Google Drive API
+      * Google Sheets API
+      * Google+ API (Coming soon)
+      * Groups Settings API
+      * Tasks API
+      * URL Shortener API
+      * Google Classroom API (if you are using Google Classroom, e.g. for G Suite Education accounts)
 2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button.
     * If you encounter an error stating that `You may not have permission to create projects in this organization. Contact your Google Apps account admin to verify you have the Project Creator role.`, you may need to manually create a project instead as noted in [Issue #116](https://github.com/scrthq/PSGSuite/issues/116). If you are still unable to create a project manually, you will need to contact your domain's G Suite administrators to have them place you in the Project Creator role or create the project for you.
 3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
@@ -104,19 +104,19 @@ If you'd like to import the compiled module in a new session, you can find it un
     >    2. Click the 3 dots button at the right side of the service account you just created and click edit
     >    3. Check the box to allow "Enable G Suite Domain-wide Delegation" and click save
 8. Click the link under where it says DwD to 'View Client ID'. You will be taken to a page that lists the AppEmail (e.g. _psgsuite@kindred-spirit-20183.iam.gserviceaccount.com_) and the ServiceAccountClientID (e.g. _10264827741861193783987_). Save these two in a Notepad, you will need them when you fill out the configuration.
-9.  Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
-  * Admin SDK
-  * Apps Activity API
-  * Contacts API
-  * Enterprise License Manager API
-  * Gmail API
-  * Google Calendar API
-  * Google Drive API
-  * Google Sheets API
-  * Google+ API
-  * Groups Settings API
-  * Tasks API
-  * URL Shortener API
+9. Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
+    * Admin SDK
+    * Apps Activity API
+    * Contacts API
+    * Enterprise License Manager API
+    * Gmail API
+    * Google Calendar API
+    * Google Drive API
+    * Google Sheets API
+    * Google+ API
+    * Groups Settings API
+    * Tasks API
+    * URL Shortener API
 
 ***
 
@@ -206,7 +206,7 @@ You will also need to take a slightly different route when creating credentials 
     * If you encounter an error stating that `You may not have permission to create projects in this organization. Contact your Google Apps account admin to verify you have the Project Creator role.`, you may need to manually create a project instead as noted in [Issue #116](https://github.com/scrthq/PSGSuite/issues/116).
     * If you are still unable to create a project manually, you will need to contact your domain's G Suite administrators to have them place you in the Project Creator role or create the project for you.
 3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says `client ID` right above the '**Which API are you using?**' question to go to the OAuth Client ID Creation page:
-   ![image](https://user-images.githubusercontent.com/12724445/50328262-0bcd2c80-04b8-11e9-8ffe-32ee580880c0.png)
+    ![image](https://user-images.githubusercontent.com/12724445/50328262-0bcd2c80-04b8-11e9-8ffe-32ee580880c0.png)
 4. On the OAuth Client ID creation page, click the blue button on the top of the screen to `Configure consent screen`:
     ![image](https://user-images.githubusercontent.com/12724445/50328306-33bc9000-04b8-11e9-85d7-94a6827a312e.png)
 5. On the OAuth consent screen...
