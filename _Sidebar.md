@@ -2,6 +2,7 @@
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
 * [Using With Multiple Computers or Admins](Using-With-Multiple-Computers-or-Admins)
+* [Free Google Account Users and G Suite Users without SuperAdmin access](https://github.com/scrthq/PSGSuite/wiki/Initial-Setup#free-google-account-users-and-g-suite-users-without-superadmin-access)
 * [Google API to PSGSuite Function Map](API-to-Function-Map) _(Work in Progress)_
 
 # Examples
@@ -256,4 +257,3 @@
 * [Sync-GSUserCache](Sync-GSUserCache)
 * [Update-GSUser](Update-GSUser)
 * [Update-GSUserPhoto](Update-GSUserPhoto)
-
