@@ -11,6 +11,7 @@
 * [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-_without_-superadmin-access)
   * [Creating the Project and Client ID/Secret in Google's Developer Console](#creating-the-project-and-client-idsecret-in-googles-developer-console)
 * [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
+* [First-time authentication for free/non-admin accounts](#first-time-authentication-for-freenon-admin-accounts)
 
 <!-- /TOC -->
 
@@ -284,32 +285,38 @@ You will also need to take a slightly different route when creating credentials 
         Set-PSGSuiteConfig @props
     }
     ```
-4. If you are using a `client_secrets.json` for your configuration, you must also complete OAuth in browser to finalize your configuration:
-    1. Import the module: `Import-Module PSGSuite`
-    2. Run `Get-GSGmailProfile -Verbose` (or any other Gmail, Drive, Calendar, Contacts or Tasks command) to trigger the authentication/authorization process:
-        * If you are using Windows PowerShell, you should see your browser open with a Google login prompt:
-            1. Authenticate using the AdminEmail account configured with `Set-PSGSuiteConfig`.
-            2. Allow PSGSuite to access the below scopes on your account that you desire.
-            3. You should see a message in your browser tab stating the following once complete: `Received verification code. You may now close this window.`
-        * If you are using PowerShell Core (6+), you will be provided a URL to visit to complete authentication/authorization:
-            1. Open your browser and go the the URL provided in the console output.
-            2. Authenticate using the AdminEmail account configured with `Set-PSGSuiteConfig`.
-            3. Allow PSGSuite to access the below scopes on your account that you desire.
-            4. You should see a pop-up in your browser with a code to copy. Select and copy or click the button to the right of the code to copy, then paste the code back in your console where prompted, then hit `Enter`.
-            5. You should see the command complete successfully at this point.
-        * The scopes are as follows, for reference:
-            * https://www.google.com/m8/feeds
-            * https://mail.google.com
-            * https://www.googleapis.com/auth/gmail.settings.basic
-            * https://www.googleapis.com/auth/gmail.settings.sharing
-            * https://www.googleapis.com/auth/calendar
-            * https://www.googleapis.com/auth/drive
-            * https://www.googleapis.com/auth/tasks
-            * https://www.googleapis.com/auth/tasks.readonly
-        * Screenshots of the PowerShell Core process:
 
-            ![image](https://user-images.githubusercontent.com/12724445/50432027-bb2d4900-0894-11e9-8aa7-fe5f22e8cdc6.png)
+***
 
-            ![image](https://user-images.githubusercontent.com/12724445/50432132-63dba880-0895-11e9-8c96-ba23bf994757.png)
+## First-time authentication for free/non-admin accounts
 
-            ![image](https://user-images.githubusercontent.com/12724445/50432170-99809180-0895-11e9-87db-866450e7f6bf.png)
+If you are using a `client_secrets.json` for your configuration, you must also complete OAuth in browser to finalize your configuration. This will generate your `refresh_token` and initial `access_token` for the scopes listed below. Follow these steps to complete your configuration:
+
+1. Import the module: `Import-Module PSGSuite`
+2. Run `Get-GSGmailProfile -Verbose` (or any other Gmail, Drive, Calendar, Contacts or Tasks command) to trigger the authentication/authorization process:
+  * If you are using Windows PowerShell, you should see your browser open with a Google login prompt:
+    1. Authenticate using the AdminEmail account configured with `Set-PSGSuiteConfig`.
+    2. Allow PSGSuite to access the below scopes on your account that you desire.
+    3. You should see a message in your browser tab stating the following once complete: `Received verification code. You may now close this window.`
+  * If you are using PowerShell Core (6+), you will be provided a URL to visit to complete authentication/authorization:
+    1. Open your browser and go the the URL provided in the console output.
+    2. Authenticate using the AdminEmail account configured with `Set-PSGSuiteConfig`.
+    3. Allow PSGSuite to access the below scopes on your account that you desire.
+    4. You should see a pop-up in your browser with a code to copy. Select and copy or click the button to the right of the code to copy, then paste the code back in your console where prompted, then hit `Enter`.
+    5. You should see the command complete successfully at this point.
+  * Scopes included with `client_secrets.json` auth:
+      * https://www.google.com/m8/feeds
+      * https://mail.google.com
+      * https://www.googleapis.com/auth/gmail.settings.basic
+      * https://www.googleapis.com/auth/gmail.settings.sharing
+      * https://www.googleapis.com/auth/calendar
+      * https://www.googleapis.com/auth/drive
+      * https://www.googleapis.com/auth/tasks
+      * https://www.googleapis.com/auth/tasks.readonly
+  * Screenshots of the PowerShell Core process:
+
+      ![image](https://user-images.githubusercontent.com/12724445/50432027-bb2d4900-0894-11e9-8aa7-fe5f22e8cdc6.png)
+
+      ![image](https://user-images.githubusercontent.com/12724445/50432132-63dba880-0895-11e9-8c96-ba23bf994757.png)
+
+      ![image](https://user-images.githubusercontent.com/12724445/50432170-99809180-0895-11e9-87db-866450e7f6bf.png)
