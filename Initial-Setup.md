@@ -5,10 +5,10 @@
   * [From the PowerShell Gallery](#from-the-powershell-gallery)
   * [From the GitHub release page](#from-the-github-release-page)
   * [Build from the GitHub repo](#build-from-the-github-repo)
-* [G Suite Users _with_ SuperAdmin access](#g-suite-users-with-superadmin-access)
+* [G Suite Users _with_ SuperAdmin access](#g-suite-users-_with_-superadmin-access)
   * [Creating the Project, Service Account and P12 Key in Google's Developer Console](#creating-the-project-service-account-and-p12-key-in-googles-developer-console)
   * [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
-* [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-without-superadmin-access)
+* [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-_without_-superadmin-access)
   * [Creating the Project and Client ID/Secret in Google's Developer Console](#creating-the-project-and-client-idsecret-in-googles-developer-console)
 * [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
 
@@ -247,40 +247,40 @@ You will also need to take a slightly different route when creating credentials 
         * **AdminEmail**: This is the email address for your account.
 3. Run the appropriate command from the following to create the config file using the values from Step 2 of this section to replace the variables below:
 
-_**G Suite SuperAdmins**_
+      _**G Suite SuperAdmins**_
 
-```powershell
-Set-PSGSuiteConfig -ConfigName MyConfig -SetAsDefaultConfig -P12KeyPath $P12KeyPath -AppEmail $AppEmail -AdminEmail $AdminEmail -CustomerID $CustomerID -Domain $Domain -Preference $Preference -ServiceAccountClientID $ServiceAccountClientID
-```
+    ```powershell
+    Set-PSGSuiteConfig -ConfigName MyConfig -SetAsDefaultConfig -P12KeyPath $P12KeyPath -AppEmail $AppEmail -AdminEmail $AdminEmail -CustomerID $CustomerID -Domain $Domain -Preference $Preference -ServiceAccountClientID $ServiceAccountClientID
+    ```
 
-_**Free account / G Suite standard users**_
+    _**Free account / G Suite standard users**_
 
-```powershell
-Set-PSGSuiteConfig -ConfigName MyConfig -SetAsDefaultConfig -ClientSecretsPath $ClientSecretsPath -AdminEmail $AdminEmail
-```
+    ```powershell
+    Set-PSGSuiteConfig -ConfigName MyConfig -SetAsDefaultConfig -ClientSecretsPath $ClientSecretsPath -AdminEmail $AdminEmail
+    ```
 
-Here's another way to set multiple configs at the same time:
+    Here's another way to set multiple configs at the same time:
 
-```powershell
-@(
-    @{
-        SetAsDefaultConfig     = $true
-        ConfigName             = "GSuite"
-        P12KeyPath             = "C:\P12s\PSGSuite.p12"
-        AppEmail               = "psgsuite@developer-shore.iam.gserviceaccount.com"
-        AdminEmail             = "admin@mydomain.io"
-        CustomerID             = "C021xxxxxx"
-        Domain                 = "mydomain.io"
-        Preference             = "CustomerID"
-        ServiceAccountClientID = "98723498723489723498239"
+    ```powershell
+    @(
+        @{
+            SetAsDefaultConfig     = $true
+            ConfigName             = "GSuite"
+            P12KeyPath             = "C:\P12s\PSGSuite.p12"
+            AppEmail               = "psgsuite@developer-shore.iam.gserviceaccount.com"
+            AdminEmail             = "admin@mydomain.io"
+            CustomerID             = "C021xxxxxx"
+            Domain                 = "mydomain.io"
+            Preference             = "CustomerID"
+            ServiceAccountClientID = "98723498723489723498239"
+        }
+        @{
+            ConfigName             = "Gmail"
+            ClientSecretsPath      = "C:\Keys\client_secret.json"
+            AdminEmail             = "mypersonalinbox@gmail.com"
+        }
+    ) | ForEach-Object {
+        $props = $_
+        Set-PSGSuiteConfig @props
     }
-    @{
-        ConfigName             = "Gmail"
-        ClientSecretsPath      = "C:\Keys\client_secret.json"
-        AdminEmail             = "mypersonalinbox@gmail.com"
-    }
-) | ForEach-Object {
-    $props = $_
-    Set-PSGSuiteConfig @props
-}
-```
+    ```
