@@ -38,7 +38,7 @@ Get-ChildItem (Resolve-Path "..\PSGSuite\PSGSuite\Public").Path -Directory | Sor
     $strings += ""
 }
 
-$strings += "***`n`n## Badges`n"
+$strings += "# Badges`n"
 
 $strings +=@'
 <div align="center">

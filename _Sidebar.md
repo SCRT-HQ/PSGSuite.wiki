@@ -258,9 +258,7 @@
 * [Update-GSUser](Update-GSUser)
 * [Update-GSUserPhoto](Update-GSUserPhoto)
 
-***
-
-## Badges
+# Badges
 
 <div align="center">
     <!-- PS Gallery -->
