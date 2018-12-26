@@ -38,10 +38,15 @@ Get-ChildItem (Resolve-Path "..\PSGSuite\PSGSuite\Public").Path -Directory | Sor
     $strings += ""
 }
 
-$strings += "***`n`n## Badges`n`n"
+$strings += "## Badges`n"
 
 $strings +=@'
 <div align="center">
+    <!-- PS Gallery -->
+    <a href="https://www.PowerShellGallery.com/packages/PSGSuite">
+        <img src="https://img.shields.io/powershellgallery/dt/PSGSuite.svg?style=flat"
+        alt="PowerShell Gallery" title="PowerShell Gallery" />
+    </a><br/>
     <!-- Azure Pipelines -->
     <a href="https://dev.azure.com/scrthq/SCRT%20HQ/_build/latest?definitionId=2">
         <img src="https://dev.azure.com/scrthq/SCRT%20HQ/_apis/build/status/PSGSuite-CI"
@@ -62,11 +67,6 @@ $strings +=@'
         <img src="https://img.shields.io/badge/chat-on%20slack-orange.svg?style=flat&logo=slack"
         alt="Slack - Chat" title="Slack - Chat" />
     </a><br/>
-    <!-- PS Gallery -->
-    <a href="https://www.PowerShellGallery.com/packages/PSGSuite">
-        <img src="https://img.shields.io/powershellgallery/dt/PSGSuite.svg?style=flat"
-        alt="PowerShell Gallery" title="PowerShell Gallery" />
-    </a>
 </div>
 '@
 
