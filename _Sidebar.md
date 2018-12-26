@@ -1,6 +1,7 @@
 # Getting Started
 * [Home](Home)
 * [Initial Setup](Initial-Setup)
+  * [Free Google Account Users and G Suite Users without SuperAdmin access](https://github.com/scrthq/PSGSuite/wiki/Initial-Setup#free-google-account-users-and-g-suite-users-without-superadmin-access)
 * [Using With Multiple Computers or Admins](Using-With-Multiple-Computers-or-Admins)
 * [Google API to PSGSuite Function Map](API-to-Function-Map) _(Work in Progress)_
 
