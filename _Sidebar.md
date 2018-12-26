@@ -258,6 +258,8 @@
 * [Update-GSUser](Update-GSUser)
 * [Update-GSUserPhoto](Update-GSUserPhoto)
 
+***
+
 ## Badges
 
 <div align="center">
