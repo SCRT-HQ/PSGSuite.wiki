@@ -238,7 +238,7 @@ You will also need to take a slightly different route when creating credentials 
         * **AppEmail**: This is email address for the service account created earlier. It will look something like this:
         * **AdminEmail**: This is email address for the SuperAdmin account that created the project (usually your email)
             * _{service account name}_@_{project name}_.iam.gserviceaccount.com
-        * **CustomerI**: This is the Customer ID of the G Suite account. If you do not know it currently, you can set it later. After importing the module, you can run ```(Get-GSUser).CustomerId``` and view the Customer ID in the response.
+        * **CustomerId**: This is the Customer ID of the G Suite account. If you do not know it currently, you can set it later. After importing the module, you can run ```(Get-GSUser).CustomerId``` and view the Customer ID in the response.
         * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_
         * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.
         * **Service Account Client ID**: This stores the Service Account Client ID to allow easy callback without having to open the project page. It is purely a convenience parameter. The Service Account Client ID is the large integer that you copy during Steps 7 & 8 while [Adding API Client Access in Admin Console](https://github.com/nferrell/PSGSuite/wiki/Initial-Setup#adding-api-client-access-in-admin-console)
