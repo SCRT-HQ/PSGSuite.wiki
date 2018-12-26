@@ -99,7 +99,7 @@ Accept wildcard characters: False
 ```
 
 ### -OrderBy
-Device property to use for sorting results. 
+Device property to use for sorting results.
 
 Acceptable values are:
 * "deviceId": The serial number for a Google Sync mobile device.
@@ -152,6 +152,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Admin.Directory.directory_v1.Data.MobileDevice
 ## NOTES
 
 ## RELATED LINKS

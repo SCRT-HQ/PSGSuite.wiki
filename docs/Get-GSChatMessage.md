@@ -48,6 +48,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.HangoutsChat.v1.Data.Message
 ## NOTES
 
 ## RELATED LINKS

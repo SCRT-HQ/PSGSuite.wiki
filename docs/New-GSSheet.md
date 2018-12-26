@@ -76,6 +76,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Sheets.v4.Data.Spreadsheet
 ## NOTES
 
 ## RELATED LINKS

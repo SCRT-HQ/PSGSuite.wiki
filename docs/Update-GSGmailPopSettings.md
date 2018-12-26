@@ -40,7 +40,7 @@ Accept wildcard characters: False
 ```
 
 ### -AccessWindow
-The range of messages which are accessible via POP. 
+The range of messages which are accessible via POP.
 
 Acceptable values are:
 * "accessWindowUnspecified": Unspecified range.
@@ -61,7 +61,7 @@ Accept wildcard characters: False
 ```
 
 ### -Disposition
-The action that will be executed on a message after it has been fetched via POP. 
+The action that will be executed on a message after it has been fetched via POP.
 
 Acceptable values are:
 * "archive": Archive the message.
@@ -90,6 +90,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Gmail.v1.Data.PopSettings
 ## NOTES
 
 ## RELATED LINKS

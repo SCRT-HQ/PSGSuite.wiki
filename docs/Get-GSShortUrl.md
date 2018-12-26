@@ -57,7 +57,7 @@ Accept wildcard characters: False
 ```
 
 ### -Projection
-Additional information to return. 
+Additional information to return.
 
 Acceptable values are:
 * "ANALYTICS_CLICKS" - Returns short URL click counts.
@@ -83,6 +83,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Urlshortener.v1.Data.Url
 ## NOTES
 
 ## RELATED LINKS

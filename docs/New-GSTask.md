@@ -173,6 +173,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Tasks.v1.Data.Task
 ## NOTES
 
 ## RELATED LINKS

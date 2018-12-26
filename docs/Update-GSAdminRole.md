@@ -100,6 +100,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Admin.Directory.directory_v1.Data.Role
 ## NOTES
 
 ## RELATED LINKS

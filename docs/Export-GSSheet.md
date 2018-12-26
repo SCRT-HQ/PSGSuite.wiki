@@ -192,7 +192,7 @@ Accept wildcard characters: False
 ### -ValueInputOption
 How the input data should be interpreted
 
-Available values are: 
+Available values are:
 * "INPUT_VALUE_OPTION_UNSPECIFIED"
 * "RAW"
 * "USER_ENTERED"
@@ -248,6 +248,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Sheets.v4.Data.Spreadsheet
 ## NOTES
 
 ## RELATED LINKS

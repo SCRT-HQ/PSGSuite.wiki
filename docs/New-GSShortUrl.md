@@ -63,6 +63,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Urlshortener.v1.Data.Url
 ## NOTES
 
 ## RELATED LINKS

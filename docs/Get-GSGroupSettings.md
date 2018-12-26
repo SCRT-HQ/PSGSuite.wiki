@@ -48,6 +48,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Groupssettings.v1.Data.Groups
 ## NOTES
 
 ## RELATED LINKS

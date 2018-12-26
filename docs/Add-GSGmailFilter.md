@@ -216,7 +216,7 @@ Accept wildcard characters: False
 ```
 
 ### -SizeComparison
-How the message size in bytes should be in relation to the size field. 
+How the message size in bytes should be in relation to the size field.
 
 Acceptable values are:
 * "larger"
@@ -259,6 +259,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Gmail.v1.Data.Filter
 ## NOTES
 
 ## RELATED LINKS

@@ -293,7 +293,7 @@ Accept wildcard characters: False
 ### -MessageModerationLevel
 Moderation level for messages
 
-Available values are: 
+Available values are:
 * "MODERATE_ALL_MESSAGES"
 * "MODERATE_NON_MEMBERS"
 * "MODERATE_NEW_MEMBERS"
@@ -314,7 +314,7 @@ Accept wildcard characters: False
 ### -ReplyTo
 Who should the default reply to a message go to
 
-Available values are: 
+Available values are:
 * "REPLY_TO_CUSTOM"
 * "REPLY_TO_SENDER"
 * "REPLY_TO_LIST"
@@ -367,10 +367,10 @@ Accept wildcard characters: False
 ### -SpamModerationLevel
 Moderation level for messages detected as spam
 
-Available values are: 
-* "ALLOW" 
-* "MODERATE" 
-* "SILENTLY_MODERATE" 
+Available values are:
+* "ALLOW"
+* "MODERATE"
+* "SILENTLY_MODERATE"
 * "REJECT"
 
 ```yaml
@@ -388,7 +388,7 @@ Accept wildcard characters: False
 ### -WhoCanAdd
 Permissions to add members
 
-Available values are: 
+Available values are:
 * "ALL_MANAGERS_CAN_ADD"
 * "ALL_MEMBERS_CAN_ADD"
 * "NONE_CAN_ADD"
@@ -408,10 +408,10 @@ Accept wildcard characters: False
 ### -WhoCanContactOwner
 Permission to contact owner of the group via web UI
 
-Available values are: 
-* "ANYONE_CAN_CONTACT" 
-* "ALL_IN_DOMAIN_CAN_CONTACT" 
-* "ALL_MEMBERS_CAN_CONTACT" 
+Available values are:
+* "ANYONE_CAN_CONTACT"
+* "ALL_IN_DOMAIN_CAN_CONTACT"
+* "ALL_MEMBERS_CAN_CONTACT"
 * "ALL_MANAGERS_CAN_CONTACT"
 
 ```yaml
@@ -427,10 +427,10 @@ Accept wildcard characters: False
 ```
 
 ### -WhoCanInvite
-Permissions to invite members. 
-Available values are: 
-* "ALL_MEMBERS_CAN_INVITE" 
-* "ALL_MANAGERS_CAN_INVITE" 
+Permissions to invite members.
+Available values are:
+* "ALL_MEMBERS_CAN_INVITE"
+* "ALL_MANAGERS_CAN_INVITE"
 * "NONE_CAN_INVITE"
 
 ```yaml
@@ -446,11 +446,11 @@ Accept wildcard characters: False
 ```
 
 ### -WhoCanJoin
-Permissions to join the group. 
-Available values are: 
-* "ANYONE_CAN_JOIN" 
-* "ALL_IN_DOMAIN_CAN_JOIN" 
-* "INVITED_CAN_JOIN" 
+Permissions to join the group.
+Available values are:
+* "ANYONE_CAN_JOIN"
+* "ALL_IN_DOMAIN_CAN_JOIN"
+* "INVITED_CAN_JOIN"
 * "CAN_REQUEST_TO_JOIN"
 
 ```yaml
@@ -468,9 +468,9 @@ Accept wildcard characters: False
 ### -WhoCanLeaveGroup
 Permission to leave the group.
 
-Available values are: 
-* "ALL_MANAGERS_CAN_LEAVE" 
-* "ALL_MEMBERS_CAN_LEAVE" 
+Available values are:
+* "ALL_MANAGERS_CAN_LEAVE"
+* "ALL_MEMBERS_CAN_LEAVE"
 * "NONE_CAN_LEAVE"
 
 ```yaml
@@ -486,14 +486,14 @@ Accept wildcard characters: False
 ```
 
 ### -WhoCanPostMessage
-Permissions to post messages to the group. 
+Permissions to post messages to the group.
 
-Available values are: 
-* "NONE_CAN_POST" 
-* "ALL_MANAGERS_CAN_POST" 
-* "ALL_MEMBERS_CAN_POST" 
-* "ALL_OWNERS_CAN_POST" 
-* "ALL_IN_DOMAIN_CAN_POST" 
+Available values are:
+* "NONE_CAN_POST"
+* "ALL_MANAGERS_CAN_POST"
+* "ALL_MEMBERS_CAN_POST"
+* "ALL_OWNERS_CAN_POST"
+* "ALL_IN_DOMAIN_CAN_POST"
 * "ANYONE_CAN_POST"
 
 ```yaml
@@ -509,12 +509,12 @@ Accept wildcard characters: False
 ```
 
 ### -WhoCanViewGroup
-Permissions to view group. 
+Permissions to view group.
 
-Available values are: 
-* "ANYONE_CAN_VIEW" 
-* "ALL_IN_DOMAIN_CAN_VIEW" 
-* "ALL_MEMBERS_CAN_VIEW" 
+Available values are:
+* "ANYONE_CAN_VIEW"
+* "ALL_IN_DOMAIN_CAN_VIEW"
+* "ALL_MEMBERS_CAN_VIEW"
 * "ALL_MANAGERS_CAN_VIEW"
 
 ```yaml
@@ -530,11 +530,11 @@ Accept wildcard characters: False
 ```
 
 ### -WhoCanViewMembership
-Permissions to view membership. 
+Permissions to view membership.
 
-Available values are: 
-* "ALL_IN_DOMAIN_CAN_VIEW" 
-* "ALL_MEMBERS_CAN_VIEW" 
+Available values are:
+* "ALL_IN_DOMAIN_CAN_VIEW"
+* "ALL_MEMBERS_CAN_VIEW"
 * "ALL_MANAGERS_CAN_VIEW"
 
 ```yaml
@@ -557,6 +557,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Groupssettings.v1.Data.Groups
 ## NOTES
 
 ## RELATED LINKS

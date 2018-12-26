@@ -64,6 +64,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Gmail.v1.Data.ForwardingAddress
 ## NOTES
 
 ## RELATED LINKS

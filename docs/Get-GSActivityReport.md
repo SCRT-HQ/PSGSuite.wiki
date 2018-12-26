@@ -42,7 +42,7 @@ Accept wildcard characters: False
 ```
 
 ### -ApplicationName
-Application name for which the events are to be retrieved. 
+Application name for which the events are to be retrieved.
 
 Available values are:
 * "Admin": The Admin console application's activity reports return account information about different types of administrator activity events.
@@ -169,6 +169,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Admin.Reports.reports_v1.Data.Activity
 ## NOTES
 
 ## RELATED LINKS

@@ -96,6 +96,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Admin.DataTransfer.datatransfer_v1.Data.DataTransfer
 ## NOTES
 
 ## RELATED LINKS

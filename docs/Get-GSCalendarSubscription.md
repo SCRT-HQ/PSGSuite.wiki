@@ -67,6 +67,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Calendar.v3.Data.CalendarListEntry
 ## NOTES
 
 ## RELATED LINKS

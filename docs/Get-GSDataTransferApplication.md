@@ -64,6 +64,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Admin.DataTransfer.datatransfer_v1.Data.Application
 ## NOTES
 
 ## RELATED LINKS

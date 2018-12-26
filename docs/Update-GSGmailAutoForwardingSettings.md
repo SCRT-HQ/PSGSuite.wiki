@@ -43,7 +43,7 @@ Accept wildcard characters: False
 ```
 
 ### -Disposition
-The state that a message should be left in after it has been forwarded. 
+The state that a message should be left in after it has been forwarded.
 
 Acceptable values are:
 * "archive": Archive the message.
@@ -103,6 +103,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Gmail.v1.Data.AutoForwarding
 ## NOTES
 
 ## RELATED LINKS

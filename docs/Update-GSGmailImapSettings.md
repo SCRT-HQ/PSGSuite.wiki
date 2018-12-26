@@ -71,7 +71,7 @@ Accept wildcard characters: False
 ```
 
 ### -ExpungeBehavior
-The action that will be executed on a message when it is marked as deleted and expunged from the last visible IMAP folder. 
+The action that will be executed on a message when it is marked as deleted and expunged from the last visible IMAP folder.
 
 Acceptable values are:
 * "archive": Archive messages marked as deleted.
@@ -117,6 +117,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Gmail.v1.Data.ImapSettings
 ## NOTES
 
 ## RELATED LINKS

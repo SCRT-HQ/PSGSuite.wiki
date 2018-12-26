@@ -191,6 +191,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Drive.v3.Data.File
 ## NOTES
 
 ## RELATED LINKS
