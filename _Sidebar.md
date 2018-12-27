@@ -60,8 +60,10 @@
 * [Update-GSCourse](Update-GSCourse)
 
 ### Configuration
+* [Export-PSGSuiteConfig](Export-PSGSuiteConfig)
 * [Get-GSChatConfig](Get-GSChatConfig)
 * [Get-PSGSuiteConfig](Get-PSGSuiteConfig)
+* [Import-PSGSuiteConfig](Import-PSGSuiteConfig)
 * [Set-PSGSuiteConfig](Set-PSGSuiteConfig)
 * [Show-PSGSuiteConfig](Show-PSGSuiteConfig)
 * [Switch-PSGSuiteConfig](Switch-PSGSuiteConfig)
