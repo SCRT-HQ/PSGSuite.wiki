@@ -7,7 +7,8 @@ Returns the full calendar list if no CalendarId is specified.
 ## SYNTAX
 
 ```
-Get-GSCalendarSubscription [[-User] <String>] [[-CalendarId] <String[]>] [<CommonParameters>]
+Get-GSCalendarSubscription [[-User] <String>] [[-CalendarId] <String[]>] [-ShowDeleted] [-ShowHidden]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -55,6 +56,40 @@ Aliases:
 Required: False
 Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ShowDeleted
+Whether to include deleted calendar list entries in the result.
+Optional.
+The default is False.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ShowHidden
+Whether to show hidden entries.
+Optional.
+The default is False.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

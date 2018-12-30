@@ -95,6 +95,7 @@
 * [Get-GSTeamDrive](Get-GSTeamDrive)
 * [New-GSDriveFile](New-GSDriveFile)
 * [New-GSTeamDrive](New-GSTeamDrive)
+* [Remove-GSDriveFile](Remove-GSDriveFile)
 * [Remove-GSDrivePermission](Remove-GSDrivePermission)
 * [Remove-GSTeamDrive](Remove-GSTeamDrive)
 * [Set-GSDocContent](Set-GSDocContent)
