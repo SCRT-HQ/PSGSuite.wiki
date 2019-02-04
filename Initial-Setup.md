@@ -5,10 +5,10 @@
   * [From the PowerShell Gallery](#from-the-powershell-gallery)
   * [From the GitHub release page](#from-the-github-release-page)
   * [Build from the GitHub repo](#build-from-the-github-repo)
-* [G Suite Users _with_ SuperAdmin access](#g-suite-users-_with_-superadmin-access)
+* [G Suite Users _with_ SuperAdmin access](#g-suite-users-with-superadmin-access)
   * [Creating the Project, Service Account and P12 Key in Google's Developer Console](#creating-the-project-service-account-and-p12-key-in-googles-developer-console)
   * [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
-* [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-_without_-superadmin-access)
+* [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-without-superadmin-access)
   * [Creating the Project and Client ID/Secret in Google's Developer Console](#creating-the-project-and-client-idsecret-in-googles-developer-console)
 * [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
 * [First-time authentication for free/non-admin accounts](#first-time-authentication-for-freenon-admin-accounts)
@@ -139,6 +139,7 @@ https://www.googleapis.com/auth/activity,
 https://www.googleapis.com/auth/admin.datatransfer,
 https://www.googleapis.com/auth/admin.directory,
 https://www.googleapis.com/auth/admin.directory.customer,
+https://www.googleapis.com/auth/admin.directory.device.chromeos,
 https://www.googleapis.com/auth/admin.directory.device.mobile,
 https://www.googleapis.com/auth/admin.directory.domain,
 https://www.googleapis.com/auth/admin.directory.group,

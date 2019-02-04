@@ -100,6 +100,7 @@
 * [Remove-GSTeamDrive](Remove-GSTeamDrive)
 * [Set-GSDocContent](Set-GSDocContent)
 * [Start-GSDriveFileUpload](Start-GSDriveFileUpload)
+* [Stop-GSDriveFileUpload](Stop-GSDriveFileUpload)
 * [Update-GSDriveFile](Update-GSDriveFile)
 * [Update-GSTeamDrive](Update-GSTeamDrive)
 * [Watch-GSDriveUpload](Watch-GSDriveUpload)
@@ -212,6 +213,7 @@
 * [Update-GSUserSchema](Update-GSUserSchema)
 
 ### Security
+* [Get-GSChromeOSDevice](Get-GSChromeOSDevice)
 * [Get-GSMobileDevice](Get-GSMobileDevice)
 * [Get-GSUserASP](Get-GSUserASP)
 * [Get-GSUserToken](Get-GSUserToken)
@@ -221,6 +223,7 @@
 * [Remove-GSUserASP](Remove-GSUserASP)
 * [Remove-GSUserToken](Remove-GSUserToken)
 * [Revoke-GSUserVerificationCodes](Revoke-GSUserVerificationCodes)
+* [Update-GSChromeOSDevice](Update-GSChromeOSDevice)
 * [Update-GSMobileDevice](Update-GSMobileDevice)
 
 ### Sheets
