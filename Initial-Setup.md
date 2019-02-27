@@ -5,10 +5,10 @@
   * [From the PowerShell Gallery](#from-the-powershell-gallery)
   * [From the GitHub release page](#from-the-github-release-page)
   * [Build from the GitHub repo](#build-from-the-github-repo)
-* [G Suite Users _with_ SuperAdmin access](#g-suite-users-_with_-superadmin-access)
+* [G Suite Users _with_ SuperAdmin access](#g-suite-users-with-superadmin-access)
   * [Creating the Project, Service Account and P12 Key in Google's Developer Console](#creating-the-project-service-account-and-p12-key-in-googles-developer-console)
   * [Adding API Client Access in Admin Console](#adding-api-client-access-in-admin-console)
-* [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-_without_-superadmin-access)
+* [Free Google Account Users and G Suite Users _without_ SuperAdmin access](#free-google-account-users-and-g-suite-users-without-superadmin-access)
   * [Creating the Project and Client ID/Secret in Google's Developer Console](#creating-the-project-and-client-idsecret-in-googles-developer-console)
 * [Creating the PSGSuite Configuration File](#creating-the-psgsuite-configuration-file)
 * [First-time authentication for free/non-admin accounts](#first-time-authentication-for-freenon-admin-accounts)
@@ -71,53 +71,59 @@ If you'd like to import the compiled module in a new session, you can find it un
 
 ### Creating the Project, Service Account and P12 Key in Google's Developer Console
 
-1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,calendar,drive,gmail,groupssettings,licensing,plus,contacts,urlshortener,sheets.googleapis.com,tasks):
-      * Admin SDK
-      * Apps Activity API
-      * Contacts API
-      * Enterprise License Manager API
-      * Gmail API
-      * Google Calendar API
-      * Google Drive API
-      * Google Sheets API
-      * Google+ API (Coming soon)
-      * Groups Settings API
-      * Tasks API
-      * URL Shortener API
-      * Google Classroom API (if you are using Google Classroom, e.g. for G Suite Education accounts)
-2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button.
-    * If you encounter an error stating that `You may not have permission to create projects in this organization. Contact your Google Apps account admin to verify you have the Project Creator role.`, you may need to manually create a project instead as noted in [Issue #116](https://github.com/scrthq/PSGSuite/issues/116). If you are still unable to create a project manually, you will need to contact your domain's G Suite administrators to have them place you in the Project Creator role or create the project for you.
-3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
-4. On the Service Accounts page, click the blue button on the top of the screen to 'CREATE SERVICE ACCOUNT'
-5. Set the following information on the Service Account creation window:
-    * Service account name
-        * _This is whatever you want to make it_
-    * Role
-        * _Set this to Project > Owner_
-    * CHECK the box to **Furnish a new private key**
-    * Set **Key type** to **P12**
-    * CHECK the box to **Enable G Suite Domain-wide Delegation**
-    * Enter a name in bottom field for 'Product name for the consent screen'
-6. Click the blue 'CREATE' button
-7. You should have downloaded a P12 key file in your browser and be back on the Service Accounts screen. You should now see your new service account listed, with DwD showing under the Options column on the far right.
-    > **If you do not see "DwD" under the options, enable it before continuing by...**
-    >    1. Click on Manage Service accounts on the far right side of the screen
-    >    2. Click the 3 dots button at the right side of the service account you just created and click edit
-    >    3. Check the box to allow "Enable G Suite Domain-wide Delegation" and click save
-8. Click the link under where it says DwD to 'View Client ID'. You will be taken to a page that lists the AppEmail (e.g. _psgsuite@kindred-spirit-20183.iam.gserviceaccount.com_) and the ServiceAccountClientID (e.g. _10264827741861193783987_). Save these two in a Notepad, you will need them when you fill out the configuration.
-9. Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
+1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=admin,appsactivity,contacts,driveactivity.googleapis.com,licensing,gmail,calendar,classroom.googleapis.com,docs.googleapis.com,drive,sheets.googleapis.com,slides.googleapis.com,groupssettings,chat.googleapis.com,people.googleapis.com,tasks):
     * Admin SDK
     * Apps Activity API
     * Contacts API
+    * Drive Activity API (Apps Activity API v2)
     * Enterprise License Manager API
     * Gmail API
     * Google Calendar API
+    * Google Classroom API
+    * Google Docs API
     * Google Drive API
     * Google Sheets API
-    * Google+ API
+    * Google Slides API
     * Groups Settings API
+    * Hangouts Chat API
+    * People API
     * Tasks API
-    * URL Shortener API
+2. Leave the dropdown set to 'Create a project' and click the blue 'Continue' button.
+    * If you encounter an error stating that `You may not have permission to create projects in this organization. Contact your Google Apps account admin to verify you have the Project Creator role.`, you may need to manually create a project instead as noted in [Issue #116](https://github.com/scrthq/PSGSuite/issues/116). If you are still unable to create a project manually, you will need to contact your domain's G Suite administrators to have them place you in the Project Creator role or create the project for you.
+3. On the next screen, it will run the wizard to assist in adding credentials. Click the blue link that says 'service account' right above the '**Which API are you using?**' question to go to the Service Account Creation page.
+4. On the Service Accounts page, click the blue button on the top of the screen to 'CREATE SERVICE ACCOUNT' and you'll be walked through the following 3 pages:
+    * **Service account details:**
+        1. Set the service account name to whatever you'd like and optionally add a description
+        2. Click the `CREATE` button
+    * **Grant this service account access to this project:**
+        1. Set the Service Account permissions to _Project > Owner_
+    * **Grant users access to this service account**
+        1. Click the `CREATE KEY` button
+        2. Set **Key type** to **P12**
+        3. Click the blue `CREATE` button. You should download the P12 key file in your browser once clicking it.
+        4. Click the blue `DONE` button to return to the Service accounts screen.
+5. Click the 3 dots button at the right side of the service account you just created then select `Edit`.
+6. Click the blue link to `SHOW DOMAIN-WIDE DELEGATION`.
+7. Check the box to allow `Enable G Suite Domain-wide Delegation`. You should see additional fields appear for Product Name and Email Address.
+8. Set an appropriate product name (i.e. `PSGSuite`), then click the blue `SAVE` button.
+9. Once back on the Service Accounts page, click the link under where it says DwD to 'View Client ID'. You will be taken to a page that lists the AppEmail (e.g. `psgsuite@kindred-spirit-20183.iam.gserviceaccount.com`) and the ServiceAccountClientID (e.g. `10264827741861193783987`). Save these two in a Notepad, you will need them when you fill out the configuration.
+10. Under [API Manager >> Library](https://console.developers.google.com/apis/dashboard), make sure the following API's are showing as enabled:
+    * Admin SDK
+    * Apps Activity API
+    * Contacts API
+    * Drive Activity API (Apps Activity API v2)
+    * Enterprise License Manager API
+    * Gmail API
+    * Google Calendar API
+    * Google Classroom API
+    * Google Docs API
+    * Google Drive API
+    * Google Sheets API
+    * Google Slides API
+    * Groups Settings API
+    * Hangouts Chat API
+    * People API
+    * Tasks API
 
 ***
 
@@ -163,7 +169,6 @@ https://www.googleapis.com/auth/plus.login,
 https://www.googleapis.com/auth/plus.me,
 https://www.googleapis.com/auth/tasks,
 https://www.googleapis.com/auth/tasks.readonly,
-https://www.googleapis.com/auth/urlshortener,
 https://www.googleapis.com/auth/userinfo.email,
 https://www.googleapis.com/auth/userinfo.profile,
 https://www.googleapis.com/auth/classroom.courses,
@@ -187,22 +192,29 @@ If you are not a G Suite super admin or even a G Suite user at all, you can stil
 * Contacts API
 * Gmail API
 * Google Calendar API
+* Google Docs API
 * Google Drive API
 * Google Sheets API
+* Google Slides API
+* People API (new Contacts API)
 * Tasks API
 
 You will also need to take a slightly different route when creating credentials and create an OAuth Client ID instead of a Service Account and P12 Key.
 
 ### Creating the Project and Client ID/Secret in Google's Developer Console
 
-1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=calendar,drive,gmail,contacts,sheets.googleapis.com,tasks):
+1. [Click here to create a new project with the following API's enabled](https://console.developers.google.com/flows/enableapi?apiid=contacts,calendar,gmail,docs.googleapis.com,drive,sheets.googleapis.com,slides.googleapis.com,people.googleapis.com,tasks):
     * Contacts API
     * Gmail API
     * Google Calendar API
+    * Google Docs API
     * Google Drive API
     * Google Sheets API
+    * Google Slides API
+    * People API (new Contacts API)
     * Tasks API
-      ![image](https://user-images.githubusercontent.com/12724445/50328194-da546100-04b7-11e9-9ddd-c151fc8e83d3.png)
+
+        ![image](https://user-images.githubusercontent.com/12724445/50328194-da546100-04b7-11e9-9ddd-c151fc8e83d3.png)
 2. Leave the dropdown set to `Create a project` and click the blue 'Continue' button.
     * If you encounter an error stating that `You may not have permission to create projects in this organization. Contact your Google Apps account admin to verify you have the Project Creator role.`, you may need to manually create a project instead as noted in [Issue #116](https://github.com/scrthq/PSGSuite/issues/116).
     * If you are still unable to create a project manually, you will need to contact your domain's G Suite administrators to have them place you in the Project Creator role or create the project for you.
