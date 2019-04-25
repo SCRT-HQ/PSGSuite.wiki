@@ -8,15 +8,15 @@ Updates the metadata for a Drive file
 ### Depth (Default)
 ```
 Update-GSDriveFile [-FileId] <String> [[-Path] <String>] [-Name <String>] [-Description <String>]
- [-AddParents <String[]>] [-RemoveParents <String[]>] [-Projection <String>] [-User <String>]
- [<CommonParameters>]
+ [-FolderColorRgb <String>] [-AddParents <String[]>] [-RemoveParents <String[]>] [-Projection <String>]
+ [-User <String>] [<CommonParameters>]
 ```
 
 ### Fields
 ```
 Update-GSDriveFile [-FileId] <String> [[-Path] <String>] [-Name <String>] [-Description <String>]
- [-AddParents <String[]>] [-RemoveParents <String[]>] [-Fields <String[]>] [-User <String>]
- [<CommonParameters>]
+ [-FolderColorRgb <String>] [-AddParents <String[]>] [-RemoveParents <String[]>] [-Fields <String[]>]
+ [-User <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -73,7 +73,7 @@ Accept wildcard characters: False
 ```
 
 ### -Name
-The new name of the Drive file
+The name of the Drive file
 
 ```yaml
 Type: String
@@ -88,7 +88,48 @@ Accept wildcard characters: False
 ```
 
 ### -Description
-The new description of the Drive file
+The description of the Drive file
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -FolderColorRgb
+The color for a folder as an RGB hex string.
+
+Available values are:
+* "ChocolateIceCream"
+* "OldBrickRed"
+* "Cardinal"
+* "WildStrawberries"
+* "MarsOrange"
+* "YellowCab"
+* "Spearmint"
+* "VernFern"
+* "Asparagus"
+* "SlimeGreen"
+* "DesertSand"
+* "Macaroni"
+* "SeaFoam"
+* "Pool"
+* "Denim"
+* "RainySky"
+* "BlueVelvet"
+* "PurpleDino"
+* "Mouse"
+* "MountainGrey"
+* "Earthworm"
+* "BubbleGum"
+* "PurpleRain"
+* "ToyEggplant"
 
 ```yaml
 Type: String

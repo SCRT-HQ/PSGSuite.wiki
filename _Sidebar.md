@@ -16,16 +16,20 @@
 # Function Help
 
 ### Authentication
+* [Clear-PSGSuiteServiceCache](Clear-PSGSuiteServiceCache)
 * [Get-GSToken](Get-GSToken)
+* [Get-PSGSuiteServiceCache](Get-PSGSuiteServiceCache)
 * [New-GoogleService](New-GoogleService)
 
 ### Calendar
 * [Add-GSCalendarSubscription](Add-GSCalendarSubscription)
+* [Get-GSCalendar](Get-GSCalendar)
 * [Get-GSCalendarACL](Get-GSCalendarACL)
 * [Get-GSCalendarEvent](Get-GSCalendarEvent)
 * [Get-GSCalendarSubscription](Get-GSCalendarSubscription)
 * [New-GSCalendarACL](New-GSCalendarACL)
 * [New-GSCalendarEvent](New-GSCalendarEvent)
+* [Remove-GSCalendarAcl](Remove-GSCalendarAcl)
 * [Remove-GSCalendarEvent](Remove-GSCalendarEvent)
 * [Remove-GSCalendarSubscription](Remove-GSCalendarSubscription)
 * [Update-GSCalendarEvent](Update-GSCalendarEvent)
@@ -57,6 +61,7 @@
 * [Remove-GSCourseInvitation](Remove-GSCourseInvitation)
 * [Remove-GSCourseParticipant](Remove-GSCourseParticipant)
 * [Remove-GSStudentGuardian](Remove-GSStudentGuardian)
+* [Revoke-GSStudentGuardianInvitation](Revoke-GSStudentGuardianInvitation)
 * [Update-GSCourse](Update-GSCourse)
 
 ### Configuration
@@ -80,6 +85,8 @@
 * [Add-GSGmailDelegate](Add-GSGmailDelegate)
 * [Get-GSGmailDelegate](Get-GSGmailDelegate)
 * [Remove-GSGmailDelegate](Remove-GSGmailDelegate)
+
+### Docs
 
 ### Drive
 * [Add-GSDocContent](Add-GSDocContent)
@@ -171,6 +178,8 @@
 * [Add-GSUserAddress](Add-GSUserAddress)
 * [Add-GSUserEmail](Add-GSUserEmail)
 * [Add-GSUserExternalId](Add-GSUserExternalId)
+* [Add-GSUserIm](Add-GSUserIm)
+* [Add-GSUserLocation](Add-GSUserLocation)
 * [Add-GSUserOrganization](Add-GSUserOrganization)
 * [Add-GSUserPhone](Add-GSUserPhone)
 * [Add-GSUserRelation](Add-GSUserRelation)
@@ -240,6 +249,9 @@
 * [Get-GSSheetInfo](Get-GSSheetInfo)
 * [Import-GSSheet](Import-GSSheet)
 * [New-GSSheet](New-GSSheet)
+* [Update-GSSheet](Update-GSSheet)
+
+### Slides
 
 ### Tasks
 * [Clear-GSTasklist](Clear-GSTasklist)

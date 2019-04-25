@@ -1,22 +1,22 @@
-# Get-GSCalendarACL
+# Get-GSCalendarAcl
 
 ## SYNOPSIS
-Gets the ACL calendar for a calendar
+Gets the Access Control List for a calendar
 
 ## SYNTAX
 
 ### List (Default)
 ```
-Get-GSCalendarACL [[-User] <String[]>] [-CalendarId <String>] [-PageSize <Int32>] [<CommonParameters>]
+Get-GSCalendarAcl [[-User] <String[]>] [-CalendarId <String[]>] [-PageSize <Int32>] [<CommonParameters>]
 ```
 
 ### Get
 ```
-Get-GSCalendarACL [[-User] <String[]>] [-CalendarId <String>] [-RuleId <String>] [<CommonParameters>]
+Get-GSCalendarAcl [[-User] <String[]>] [-CalendarId <String[]>] [-RuleId <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Gets the ACL for a calendar
+Gets the Access Control List for a calendar
 
 ## EXAMPLES
 
@@ -53,14 +53,14 @@ The calendar ID of the calendar you would like to list ACLS for.
 Defaults to the user's primary calendar
 
 ```yaml
-Type: String
+Type: String[]
 Parameter Sets: (All)
-Aliases:
+Aliases: Id
 
 Required: False
 Position: Named
 Default value: Primary
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 

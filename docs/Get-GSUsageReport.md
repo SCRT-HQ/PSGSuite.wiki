@@ -1,29 +1,33 @@
 # Get-GSUsageReport
 
 ## SYNOPSIS
-Retrieves a list of activities
+Retrieves the usage report for the specified type.
+
+Defaults to Customer Usage Report type.
 
 ## SYNTAX
 
 ### Customer (Default)
 ```
-Get-GSUsageReport -Date <DateTime> [-Parameters <String[]>] [<CommonParameters>]
+Get-GSUsageReport [-Date <DateTime>] [-Parameters <String[]>] [-Flat] [-Raw] [<CommonParameters>]
 ```
 
 ### User
 ```
-Get-GSUsageReport -Date <DateTime> -UserKey <String> [-Filters <String[]>] [-Parameters <String[]>]
- [-PageSize <Int32>] [<CommonParameters>]
+Get-GSUsageReport [-Date <DateTime>] -UserKey <String> [-Filters <String[]>] [-Parameters <String[]>]
+ [-PageSize <Int32>] [-Flat] [-Raw] [<CommonParameters>]
 ```
 
 ### Entity
 ```
-Get-GSUsageReport -Date <DateTime> -EntityType <String> -EntityKey <String> [-Filters <String[]>]
- [-Parameters <String[]>] [-PageSize <Int32>] [<CommonParameters>]
+Get-GSUsageReport [-Date <DateTime>] -EntityType <String> [-EntityKey <String>] [-Filters <String[]>]
+ [-Parameters <String[]>] [-PageSize <Int32>] [-Flat] [-Raw] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Retrieves a list of activities
+Retrieves the usage report for the specified type.
+
+Defaults to Customer Usage Report type.
 
 ## EXAMPLES
 
@@ -37,22 +41,25 @@ Gets the Customer Usage report from 30 days prior
 ## PARAMETERS
 
 ### -Date
-Represents the date for which the data is to be fetched
+Represents the date for which the data is to be fetched.
+Defaults to 3 days before the current date.
 
 ```yaml
 Type: DateTime
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
-Default value: None
+Default value: (Get-Date).AddDays(-3)
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -UserKey
-Represents the profile id or the user email for which the data should be filtered
+\[User Usage Report\] Represents the profile id or the user email for which the data should be filtered.
+
+Use 'all' to retrieve the report for all users.
 
 ```yaml
 Type: String
@@ -67,8 +74,9 @@ Accept wildcard characters: False
 ```
 
 ### -EntityType
-Type of object.
-Should be one of - gplus_communities
+\[Entity Usage Report\] Type of object.
+Should be one of:
+* gplus_communities
 
 ```yaml
 Type: String
@@ -83,16 +91,18 @@ Accept wildcard characters: False
 ```
 
 ### -EntityKey
-Represents the key of object for which the data should be filtered
+\[Entity Usage Report\] Represents the key of object for which the data should be filtered.
+
+Use 'all' to retrieve the report for all users.
 
 ```yaml
 Type: String
 Parameter Sets: Entity
 Aliases:
 
-Required: True
+Required: False
 Position: Named
-Default value: None
+Default value: All
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -139,6 +149,36 @@ Aliases: MaxResults
 Required: False
 Position: Named
 Default value: 1000
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Flat
+{{Fill Flat Description}}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Raw
+{{Fill Raw Description}}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

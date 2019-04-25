@@ -136,9 +136,9 @@ Accept wildcard characters: False
 ```
 
 ### -ResponseStatus
-The attendee's response status. 
+The attendee's response status.
 
-Possible values are: 
+Possible values are:
 * "NeedsAction": The attendee has not responded to the invitation.
 * "Declined": The attendee has declined the invitation.
 * "Tentative": The attendee has tentatively accepted the invitation.
@@ -179,6 +179,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## OUTPUTS
 
+### Google.Apis.Calendar.v3.Data.EventAttendee
 ## NOTES
 
 ## RELATED LINKS

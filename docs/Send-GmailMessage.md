@@ -34,7 +34,7 @@ Defaults to the AdminEmail user
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases: PrimaryEmail, UserKey, Mail
+Aliases: PrimaryEmail, UserKey, Mail, User
 
 Required: False
 Position: 1

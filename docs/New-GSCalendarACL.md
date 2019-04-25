@@ -1,17 +1,17 @@
-# New-GSCalendarACL
+# New-GSCalendarAcl
 
 ## SYNOPSIS
-Adds Google User to Calendar
+Adds a new Access Control Rule to a calendar.
 
 ## SYNTAX
 
 ```
-New-GSCalendarACL [[-User] <String[]>] [[-CalendarId] <String[]>] [-Role] <String> [-Value] <String>
+New-GSCalendarAcl [[-User] <String[]>] [[-CalendarId] <String[]>] [-Role] <String> [-Value] <String>
  [[-Type] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Adds Google User to Calendar
+Adds a new Access Control Rule to a calendar.
 
 ## EXAMPLES
 

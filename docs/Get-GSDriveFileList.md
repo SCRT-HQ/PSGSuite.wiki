@@ -7,8 +7,8 @@ Gets the list of Drive files owned by the user
 
 ```
 Get-GSDriveFileList [[-User] <String>] [-Filter <String[]>] [-TeamDriveId <String>] [-ParentFolderId <String>]
- [-IncludeTeamDriveItems] [-Corpora <String>] [-Spaces <String[]>] [-OrderBy <String[]>] [-PageSize <Int32>]
- [<CommonParameters>]
+ [-IncludeTeamDriveItems] [-Fields <String[]>] [-Corpora <String>] [-Spaces <String[]>] [-OrderBy <String[]>]
+ [-PageSize <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -103,6 +103,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Fields
+The specific fields to fetch for the listed files.
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: @('files','kind','nextPageToken')
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

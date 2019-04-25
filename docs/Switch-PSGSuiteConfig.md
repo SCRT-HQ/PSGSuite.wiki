@@ -7,12 +7,12 @@ Switches the active config
 
 ### ConfigName (Default)
 ```
-Switch-PSGSuiteConfig [-ConfigName] <String> [-SetToDefault] [<CommonParameters>]
+Switch-PSGSuiteConfig [-SetToDefault] -ConfigName <String> [<CommonParameters>]
 ```
 
 ### Domain
 ```
-Switch-PSGSuiteConfig [-Domain] <String> [-SetToDefault] [<CommonParameters>]
+Switch-PSGSuiteConfig -Domain <String> [-SetToDefault] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,21 +29,6 @@ Switches the config to the "newCustomer" config
 
 ## PARAMETERS
 
-### -ConfigName
-The friendly name of the config you would like to set as active for the session
-
-```yaml
-Type: String
-Parameter Sets: ConfigName
-Aliases:
-
-Required: True
-Position: 1
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Domain
 The domain name for the config you would like to set as active for the session
 
@@ -53,7 +38,7 @@ Parameter Sets: Domain
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -70,6 +55,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ConfigName
+{{Fill ConfigName Description}}
+
+```yaml
+Type: String
+Parameter Sets: ConfigName
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

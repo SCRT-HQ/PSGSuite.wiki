@@ -68,7 +68,7 @@ Aliases: PrimaryEmail, UserKey, Mail
 Required: False
 Position: 3
 Default value: $Script:PSGSuite.AdminEmail
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 

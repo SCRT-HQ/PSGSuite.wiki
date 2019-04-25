@@ -43,7 +43,7 @@ Accept wildcard characters: False
 ```
 
 ### -CalendarID
-The calendar ID of the calendar you would like to list events from.
+The calendar ID of the calendar you would like to remove events from.
 
 Defaults to the user's primary calendar.
 

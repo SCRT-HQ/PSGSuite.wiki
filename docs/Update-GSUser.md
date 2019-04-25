@@ -9,9 +9,9 @@ Updates a user
 Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
  [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
  [-Suspended] [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>]
- [-Organizations <UserOrganization[]>] [-Relations <UserRelation[]>] [-Phones <UserPhone[]>]
- [-IncludeInGlobalAddressList] [-IpWhitelisted] [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm]
- [<CommonParameters>]
+ [-Ims <UserIm[]>] [-Locations <UserLocation[]>] [-Organizations <UserOrganization[]>]
+ [-Relations <UserRelation[]>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted]
+ [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -213,6 +213,46 @@ To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
 
 ```yaml
 Type: UserExternalId[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Ims
+The IM objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserIm\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserIm'
+
+To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
+
+```yaml
+Type: UserIm[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Locations
+The Location objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserLocation\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserLocation'
+
+To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
+
+```yaml
+Type: UserLocation[]
 Parameter Sets: (All)
 Aliases:
 

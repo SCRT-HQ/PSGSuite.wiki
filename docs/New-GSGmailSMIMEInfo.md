@@ -97,7 +97,7 @@ Aliases: PrimaryEmail, UserKey, Mail
 Required: True
 Position: 4
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 

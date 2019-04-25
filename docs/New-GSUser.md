@@ -8,9 +8,10 @@ Creates a new G Suite user
 ```
 New-GSUser [-PrimaryEmail] <String> -GivenName <String> -FamilyName <String> [-FullName <String>]
  -Password <SecureString> [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>] [-Suspended]
- [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>]
- [-Organizations <UserOrganization[]>] [-Relations <UserRelation[]>] [-Phones <UserPhone[]>]
- [-IncludeInGlobalAddressList] [-IpWhitelisted] [-CustomSchemas <Hashtable>] [<CommonParameters>]
+ [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>] [-Ims <UserIm[]>]
+ [-Locations <UserLocation[]>] [-Organizations <UserOrganization[]>] [-Relations <UserRelation[]>]
+ [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted] [-CustomSchemas <Hashtable>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -201,6 +202,42 @@ You can create objects of this type easily by using the function 'Add-GSUserExte
 
 ```yaml
 Type: UserExternalId[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Ims
+The IM objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserIm\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserIm'
+
+```yaml
+Type: UserIm[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Locations
+The Location objects of the user
+
+This parameter expects a 'Google.Apis.Admin.Directory.directory_v1.Data.UserLocation\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSUserLocation'
+
+```yaml
+Type: UserLocation[]
 Parameter Sets: (All)
 Aliases:
 

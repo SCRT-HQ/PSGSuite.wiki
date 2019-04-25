@@ -7,14 +7,15 @@ Creates a blank Drive file
 
 ### BuiltIn (Default)
 ```
-New-GSDriveFile [[-User] <String>] -Name <String> [-Parents <String[]>] -MimeType <String>
- [-Projection <String>] [-Fields <String[]>] [<CommonParameters>]
+New-GSDriveFile [[-User] <String>] -Name <String> [-Description <String>] [-FolderColorRgb <String>]
+ [-Parents <String[]>] -MimeType <String> [-Projection <String>] [-Fields <String[]>] [<CommonParameters>]
 ```
 
 ### Custom
 ```
-New-GSDriveFile [[-User] <String>] -Name <String> [-Parents <String[]>] -CustomMimeType <String>
- [-Projection <String>] [-Fields <String[]>] [<CommonParameters>]
+New-GSDriveFile [[-User] <String>] -Name <String> [-Description <String>] [-FolderColorRgb <String>]
+ [-Parents <String[]>] -CustomMimeType <String> [-Projection <String>] [-Fields <String[]>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -57,6 +58,62 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Description
+The description of the Drive file
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -FolderColorRgb
+The color for a folder as an RGB hex string.
+
+Available values are:
+* "ChocolateIceCream"
+* "OldBrickRed"
+* "Cardinal"
+* "WildStrawberries"
+* "MarsOrange"
+* "YellowCab"
+* "Spearmint"
+* "VernFern"
+* "Asparagus"
+* "SlimeGreen"
+* "DesertSand"
+* "Macaroni"
+* "SeaFoam"
+* "Pool"
+* "Denim"
+* "RainySky"
+* "BlueVelvet"
+* "PurpleDino"
+* "Mouse"
+* "MountainGrey"
+* "Earthworm"
+* "BubbleGum"
+* "PurpleRain"
+* "ToyEggplant"
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
 Position: Named
 Default value: None
 Accept pipeline input: False

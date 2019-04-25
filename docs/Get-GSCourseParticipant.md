@@ -36,12 +36,12 @@ This identifier can be either the Classroom-assigned identifier or an alias.
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases:
+Aliases: Id
 
 Required: True
 Position: 1
 Default value: None
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
@@ -118,7 +118,7 @@ Aliases:
 Required: False
 Position: Named
 Default value: $Script:PSGSuite.AdminEmail
-Accept pipeline input: False
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 

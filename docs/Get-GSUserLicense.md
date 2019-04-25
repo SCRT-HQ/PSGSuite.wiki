@@ -70,7 +70,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: @("Google-Apps","Google-Drive-storage","Google-Vault")
+Default value: @("Google-Apps","Google-Drive-storage","Google-Vault","Cloud-Identity","Cloud-Identity-Premium")
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
