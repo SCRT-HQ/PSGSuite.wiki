@@ -249,8 +249,8 @@ You will also need to take a slightly different route when creating credentials 
     * _**G Suite SuperAdmins**_
         * **P12KeyPath**: This is the full path to the P12 file that you created during Step 9 of [Creating the Project, Service Account and P12 Key in Google's Developer Console](#creating-the-project-service-account-and-p12-key-in-googles-developer-console)
         * **AppEmail**: This is email address for the service account created earlier. It will look something like this:
-        * **AdminEmail**: This is email address for the SuperAdmin account that created the project (usually your email)
             * _{service account name}_@_{project name}_.iam.gserviceaccount.com
+        * **AdminEmail**: This is email address for the SuperAdmin account that created the project (usually your email)
         * **CustomerId**: This is the Customer ID of the G Suite account. If you do not know it currently, you can set it later. After importing the module, you can run ```(Get-GSUser).CustomerId``` and view the Customer ID in the response.
         * **Domain**: This is the primary domain name for the customer, i.e. _scrthq.com_
         * **Preference**: This is referenced by certain functions that allow either the Customer ID or Domain to be queried against. You can choose between "CustomerID" or "Domain" for this value.
