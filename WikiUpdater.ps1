@@ -24,7 +24,10 @@ Get-Module PSGSuite | Remove-Module -Force -ErrorAction SilentlyContinue
 
 Push-Location "$($PSScriptRoot)\..\PSGSuite"
 
+$prev = $env:NoNugetRestore
+$env:NoNugetRestore = 'True'
 . .\Build.ps1
+$env:NoNugetRestore = $prev
 
 Pop-Location
 
