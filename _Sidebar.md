@@ -77,6 +77,10 @@
 * [Get-GSContactList](Get-GSContactList)
 * [Remove-GSContact](Remove-GSContact)
 
+### Customers
+* [Get-GSCustomer](Get-GSCustomer)
+* [Update-GSCustomer](Update-GSCustomer)
+
 ### Data Transfer
 * [Get-GSDataTransferApplication](Get-GSDataTransferApplication)
 * [Start-GSDataTransfer](Start-GSDataTransfer)
@@ -87,6 +91,14 @@
 * [Remove-GSGmailDelegate](Remove-GSGmailDelegate)
 
 ### Docs
+
+### Domains
+* [Get-GSDomain](Get-GSDomain)
+* [Get-GSDomainAlias](Get-GSDomainAlias)
+* [New-GSDomain](New-GSDomain)
+* [New-GSDomainAlias](New-GSDomainAlias)
+* [Remove-GSDomain](Remove-GSDomain)
+* [Remove-GSDomainAlias](Remove-GSDomainAlias)
 
 ### Drive
 * [Add-GSDocContent](Add-GSDocContent)
@@ -180,6 +192,7 @@
 * [Add-GSChatKeyValue](Add-GSChatKeyValue)
 * [Add-GSChatOnClick](Add-GSChatOnClick)
 * [Add-GSChatTextParagraph](Add-GSChatTextParagraph)
+* [Add-GSCustomerPostalAddress](Add-GSCustomerPostalAddress)
 * [Add-GSEventAttendee](Add-GSEventAttendee)
 * [Add-GSGmailSmtpMsa](Add-GSGmailSmtpMsa)
 * [Add-GSUserAddress](Add-GSUserAddress)

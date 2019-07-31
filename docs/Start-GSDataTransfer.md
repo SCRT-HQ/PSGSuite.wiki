@@ -7,7 +7,7 @@ Starts a Data Transfer from one user to another
 
 ```
 Start-GSDataTransfer [-OldOwnerUserId] <String> [-NewOwnerUserId] <String> [-ApplicationId] <String>
- -PrivacyLevel <String[]> [<CommonParameters>]
+ [-PrivacyLevel <String[]>] [-ReleaseResources] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -72,6 +72,8 @@ Accept wildcard characters: False
 ### -PrivacyLevel
 The privacy level for the data you'd like to transfer
 
+*Valid for Drive & Docs data transfers only.*
+
 Available values are:
 * "SHARED": all shared content owned by the user
 * "PRIVATE": all private (unshared) content owned by the user
@@ -81,9 +83,26 @@ Type: String[]
 Parameter Sets: (All)
 Aliases:
 
-Required: True
+Required: False
 Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ReleaseResources
+If true, releases Calendar resources booked by the OldOwner to the NewOwner.
+
+*Valid for Calendar data transfers only.*
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
