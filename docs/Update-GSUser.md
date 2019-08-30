@@ -5,13 +5,24 @@ Updates a user
 
 ## SYNTAX
 
+### NamePart (Default)
 ```
 Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-GivenName <String>] [-FamilyName <String>]
- [-FullName <String>] [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>]
- [-Suspended] [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>]
- [-Ims <UserIm[]>] [-Locations <UserLocation[]>] [-Organizations <UserOrganization[]>]
- [-Relations <UserRelation[]>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted]
- [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-Password <SecureString>] [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>] [-Suspended]
+ [-Addresses <UserAddress[]>] [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>] [-Ims <UserIm[]>]
+ [-Locations <UserLocation[]>] [-Organizations <UserOrganization[]>] [-Relations <UserRelation[]>]
+ [-RecoveryEmail <String>] [-RecoveryPhone <String>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList]
+ [-IpWhitelisted] [-IsAdmin] [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
+### FullName
+```
+Update-GSUser [-User] <String[]> [-PrimaryEmail <String>] [-FullName <String>] [-Password <SecureString>]
+ [-ChangePasswordAtNextLogin] [-OrgUnitPath <String>] [-Suspended] [-Addresses <UserAddress[]>]
+ [-Emails <UserEmail[]>] [-ExternalIds <UserExternalId[]>] [-Ims <UserIm[]>] [-Locations <UserLocation[]>]
+ [-Organizations <UserOrganization[]>] [-Relations <UserRelation[]>] [-RecoveryEmail <String>]
+ [-RecoveryPhone <String>] [-Phones <UserPhone[]>] [-IncludeInGlobalAddressList] [-IpWhitelisted] [-IsAdmin]
+ [-CustomSchemas <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -65,7 +76,7 @@ The new given (first) name for the user
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: NamePart
 Aliases:
 
 Required: False
@@ -80,7 +91,7 @@ The new family (last) name for the user
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: NamePart
 Aliases:
 
 Required: False
@@ -95,7 +106,7 @@ The new full name for the user
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: FullName
 Aliases:
 
 Required: False
@@ -293,6 +304,39 @@ To CLEAR all values for a user, pass \`$null\` as the value for this parameter.
 
 ```yaml
 Type: UserRelation[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RecoveryEmail
+Recovery email of the user.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RecoveryPhone
+Recovery phone of the user.
+The phone number must be in the E.164 format, starting with the plus sign (+).
+Example: +16506661212.
+The value provided for RecoveryPhone is stripped of all non-digit characters and prepended with a + to ensure correct formatting.
+
+```yaml
+Type: String
 Parameter Sets: (All)
 Aliases:
 
