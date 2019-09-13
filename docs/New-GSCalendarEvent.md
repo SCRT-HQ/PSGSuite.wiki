@@ -9,9 +9,9 @@ Creates a new calendar event
 ```
 New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-Id <String>] [-User <String[]>]
  [-CalendarID <String[]>] [-AttendeeEmails <String[]>] [-Location <String>] [-EventColor <String>]
- [-DisableReminder] [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>]
- [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>]
- [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
+ [-Reminders <EventReminder[]>] [-DisableDefaultReminder] [-LocalStartDateTime <DateTime>]
+ [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>] [-UTCStartDateTime <String>]
+ [-UTCEndDateTime <String>] [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
  [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
 ```
 
@@ -19,9 +19,9 @@ New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-Id <String>] [
 ```
 New-GSCalendarEvent [-Summary] <String> [-Description <String>] [-Id <String>] [-User <String[]>]
  [-CalendarID <String[]>] [-Attendees <EventAttendee[]>] [-Location <String>] [-EventColor <String>]
- [-DisableReminder] [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>]
- [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>]
- [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
+ [-Reminders <EventReminder[]>] [-DisableDefaultReminder] [-LocalStartDateTime <DateTime>]
+ [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>] [-UTCStartDateTime <String>]
+ [-UTCEndDateTime <String>] [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
  [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
 ```
 
@@ -195,13 +195,31 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -DisableReminder
+### -Reminders
+A list of reminders to add to this calendar event other than the default calendar reminder.
+
+This parameter expects a 'Google.Apis.Calendar.v3.Data.EventReminder\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSCalendarEventReminder'
+
+```yaml
+Type: EventReminder[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -DisableDefaultReminder
 When $true, disables inheritance of the default Reminders from the Calendar the event was created on.
 
 ```yaml
 Type: SwitchParameter
 Parameter Sets: (All)
-Aliases:
+Aliases: DisableReminder
 
 Required: False
 Position: Named

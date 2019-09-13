@@ -58,7 +58,7 @@ Accept wildcard characters: False
 ```
 
 ### -Type
-{{ Fill Type Description }}
+Whether to get the results in HTML or PlainText format.
 
 ```yaml
 Type: String

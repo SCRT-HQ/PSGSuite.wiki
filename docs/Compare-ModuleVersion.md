@@ -1,7 +1,7 @@
 # Compare-ModuleVersion
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Compares the installed version of a module with the latest version on the PowerShell Gallery
 
 ## SYNTAX
 
@@ -10,21 +10,19 @@ Compare-ModuleVersion [[-ModuleName] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Compares the installed version of a module with the latest version on the PowerShell Gallery
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+Compare-ModuleVersion PSGSuite
+```
 
 ## PARAMETERS
 
 ### -ModuleName
-{{ Fill ModuleName Description }}
+The name of the module to compare
 
 ```yaml
 Type: String[]
@@ -32,8 +30,8 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
-Default value: None
+Position: 1
+Default value: PSGSuite
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -43,11 +41,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
-
 ## OUTPUTS
 
-### System.Object
 ## NOTES
 
 ## RELATED LINKS

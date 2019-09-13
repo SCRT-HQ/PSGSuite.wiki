@@ -122,7 +122,7 @@ Accept wildcard characters: False
 ```
 
 ### -Force
-{{ Fill Force Description }}
+If $true and OutFilePath is specified, overwrites any existing files at the desired path.
 
 ```yaml
 Type: SwitchParameter

@@ -21,12 +21,10 @@ Adds an event attendee to a calendar event
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+Add-GSEventAttendee -Email 'joe@domain.com'
+```
 
 ## PARAMETERS
 

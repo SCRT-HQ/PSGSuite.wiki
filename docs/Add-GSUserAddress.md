@@ -229,10 +229,10 @@ Accept wildcard characters: False
 The address type.
 
 Acceptable values are:
-* "Custom"
-* "Home"
-* "Other"
-* "Work"
+* "custom"
+* "home"
+* "other"
+* "work"
 
 ```yaml
 Type: String

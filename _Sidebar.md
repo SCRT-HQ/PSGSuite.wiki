@@ -33,6 +33,7 @@
 * [Remove-GSCalendarEvent](Remove-GSCalendarEvent)
 * [Remove-GSCalendarSubscription](Remove-GSCalendarSubscription)
 * [Update-GSCalendarEvent](Update-GSCalendarEvent)
+* [Update-GSCalendarSubscription](Update-GSCalendarSubscription)
 
 ### Chat
 * [Get-GSChatMember](Get-GSChatMember)
@@ -138,6 +139,7 @@
 * [Get-GSGmailForwardingAddress](Get-GSGmailForwardingAddress)
 * [Get-GSGmailImapSettings](Get-GSGmailImapSettings)
 * [Get-GSGmailLabel](Get-GSGmailLabel)
+* [Get-GSGmailLanguageSettings](Get-GSGmailLanguageSettings)
 * [Get-GSGmailMessage](Get-GSGmailMessage)
 * [Get-GSGmailMessageList](Get-GSGmailMessageList)
 * [Get-GSGmailPopSettings](Get-GSGmailPopSettings)
@@ -159,6 +161,7 @@
 * [Update-GSGmailAutoForwardingSettings](Update-GSGmailAutoForwardingSettings)
 * [Update-GSGmailImapSettings](Update-GSGmailImapSettings)
 * [Update-GSGmailLabel](Update-GSGmailLabel)
+* [Update-GSGmailLanguageSettings](Update-GSGmailLanguageSettings)
 * [Update-GSGmailMessageLabels](Update-GSGmailMessageLabels)
 * [Update-GSGmailPopSettings](Update-GSGmailPopSettings)
 * [Update-GSGmailSendAsAlias](Update-GSGmailSendAsAlias)
@@ -184,6 +187,8 @@
 * [Update-GSGroupSettings](Update-GSGroupSettings)
 
 ### Helpers
+* [Add-GSCalendarEventReminder](Add-GSCalendarEventReminder)
+* [Add-GSCalendarNotification](Add-GSCalendarNotification)
 * [Add-GSChatButton](Add-GSChatButton)
 * [Add-GSChatCard](Add-GSChatCard)
 * [Add-GSChatCardAction](Add-GSChatCardAction)

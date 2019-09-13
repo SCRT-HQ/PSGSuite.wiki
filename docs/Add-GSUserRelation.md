@@ -12,8 +12,7 @@ Add-GSUserRelation [-InputObject <UserRelation[]>] [<CommonParameters>]
 
 ### Fields
 ```
-Add-GSUserRelation [-Type <String>] [-Value <String>] [-CustomType <String>] [-ETag <String>]
- [<CommonParameters>]
+Add-GSUserRelation [-Type <String>] [-Value <String>] [-CustomType <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -90,21 +89,6 @@ Accept wildcard characters: False
 
 ### -CustomType
 If the value of \`Type\` is \`custom\`, this property contains the custom type.
-
-```yaml
-Type: String
-Parameter Sets: Fields
-Aliases:
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ETag
-{{ Fill ETag Description }}
 
 ```yaml
 Type: String

@@ -41,7 +41,7 @@ Accept wildcard characters: False
 ```
 
 ### -Fields
-{{ Fill Fields Description }}
+The specific fields to request
 
 ```yaml
 Type: String[]

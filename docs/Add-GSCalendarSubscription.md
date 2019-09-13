@@ -6,8 +6,9 @@ Adds a calendar to a users calendar list (aka subscribes to the specified calend
 ## SYNTAX
 
 ```
-Add-GSCalendarSubscription [-User] <String> -CalendarId <String[]> [-Selected] [-Hidden]
- [-DefaultReminderMethod <String>] [-DefaultReminderMinutes <Int32>] [-DefaultNotificationMethod <String>]
+Add-GSCalendarSubscription [-User] <String> [-CalendarId] <String[]> [-ColorRgbFormat] [-Selected] [-Hidden]
+ [-Reminders <EventReminder[]>] [-DefaultReminderMethod <String>] [-DefaultReminderMinutes <Int32>]
+ [-Notifications <CalendarNotification[]>] [-DefaultNotificationMethod <String>]
  [-DefaultNotificationType <String>] [-Color <String>] [-SummaryOverride <String>] [<CommonParameters>]
 ```
 
@@ -50,8 +51,24 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 2
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ColorRgbFormat
+Whether to use the foregroundColor and backgroundColor fields to write the calendar colors (RGB).
+If this feature is used, the index-based colorId field will be set to the best matching option automatically.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -90,6 +107,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Reminders
+A list of reminders to add to this calendar.
+
+This parameter expects a 'Google.Apis.Calendar.v3.Data.EventReminder\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSCalendarEventReminder'
+
+```yaml
+Type: EventReminder[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -DefaultReminderMethod
 The method used by this reminder.
 Defaults to email.
@@ -108,7 +143,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: Email
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -131,9 +166,26 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Notifications
+A list of notifications to add to this calendar.
+
+This parameter expects a 'Google.Apis.Calendar.v3.Data.CalendarNotification\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSCalendarNotification'
+
+```yaml
+Type: CalendarNotification[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -DefaultNotificationMethod
 The method used to deliver the notification.
-Defaults to email.
 
 Possible values are:
 * "email" - Reminders are sent via email.
@@ -148,14 +200,13 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: Email
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -DefaultNotificationType
 The type of notification.
-Defaults to eventChange.
 
 Possible values are:
 * "eventCreation" - Notification sent when a new event is put on the calendar.
@@ -171,7 +222,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: EventChange
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

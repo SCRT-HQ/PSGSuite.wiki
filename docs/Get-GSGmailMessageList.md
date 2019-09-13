@@ -51,7 +51,7 @@ Accept wildcard characters: False
 ### -Filter
 Only return messages matching the specified query.
 Supports the same query format as the Gmail search box.
-For example, "from:someuser@example.com rfc822msgid: is:unread"
+For example, "from:someuser@example.com rfc822msgid:\<lkj123l4jj1lj@gmail.com\> is:unread"
 
 More info on Gmail search operators here: https://support.google.com/mail/answer/7190?hl=en
 
@@ -68,7 +68,7 @@ Accept wildcard characters: False
 ```
 
 ### -Rfc822MsgId
-{{ Fill Rfc822MsgId Description }}
+The RFC822 Message ID to add to your filter.
 
 ```yaml
 Type: String

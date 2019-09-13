@@ -212,7 +212,7 @@ Accept wildcard characters: False
 ```
 
 ### -Webhook
-Web
+Chat Webhooks to add to the config.
 
 ```yaml
 Type: Hashtable[]
@@ -227,7 +227,7 @@ Accept wildcard characters: False
 ```
 
 ### -Space
-{{ Fill Space Description }}
+Chat spaces to add to the config.
 
 ```yaml
 Type: Hashtable[]

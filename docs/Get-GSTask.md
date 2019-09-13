@@ -88,7 +88,7 @@ Accept wildcard characters: False
 ```
 
 ### -CompletedMax
-{{ Fill CompletedMax Description }}
+Upper bound for a task's completion date to filter by.
 
 ```yaml
 Type: DateTime
@@ -103,7 +103,7 @@ Accept wildcard characters: False
 ```
 
 ### -CompletedMin
-{{ Fill CompletedMin Description }}
+Lower bound for a task's completion date to filter by.
 
 ```yaml
 Type: DateTime
@@ -118,7 +118,7 @@ Accept wildcard characters: False
 ```
 
 ### -DueMax
-{{ Fill DueMax Description }}
+Upper bound for a task's due date to filter by.
 
 ```yaml
 Type: DateTime
@@ -133,7 +133,7 @@ Accept wildcard characters: False
 ```
 
 ### -DueMin
-{{ Fill DueMin Description }}
+Lower bound for a task's due date to filter by.
 
 ```yaml
 Type: DateTime
@@ -148,7 +148,7 @@ Accept wildcard characters: False
 ```
 
 ### -UpdatedMin
-{{ Fill UpdatedMin Description }}
+Lower bound for a task's last modification time to filter by.
 
 ```yaml
 Type: DateTime
@@ -163,7 +163,7 @@ Accept wildcard characters: False
 ```
 
 ### -ShowCompleted
-{{ Fill ShowCompleted Description }}
+Flag indicating whether completed tasks are returned in the result.
 
 ```yaml
 Type: SwitchParameter
@@ -178,7 +178,7 @@ Accept wildcard characters: False
 ```
 
 ### -ShowDeleted
-{{ Fill ShowDeleted Description }}
+Flag indicating whether deleted tasks are returned in the result.
 
 ```yaml
 Type: SwitchParameter
@@ -193,7 +193,7 @@ Accept wildcard characters: False
 ```
 
 ### -ShowHidden
-{{ Fill ShowHidden Description }}
+Flag indicating whether hidden tasks are returned in the result.
 
 ```yaml
 Type: SwitchParameter

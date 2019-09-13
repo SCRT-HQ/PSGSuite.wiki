@@ -21,12 +21,12 @@ Gets the calendars for a user
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Get-GSCalendar
 ```
 
-{{ Add example description here }}
+Gets the list of calendar subscriptions for the AdminEmail user.
 
 ## PARAMETERS
 

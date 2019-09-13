@@ -8,21 +8,21 @@ Updates an event
 ### AttendeeEmails (Default)
 ```
 Update-GSCalendarEvent [-EventId] <String[]> [-CalendarId <String[]>] [-User <String[]>] [-Summary <String>]
- [-Description <String>] [-AttendeeEmails <String[]>] [-Location <String>] [-EventColor <String>]
- [-DisableReminder] [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>]
- [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>]
- [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
- [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
+ [-Description <String>] [-AttendeeEmails <String[]>] [-Location <String>] [-Visibility <String>]
+ [-EventColor <String>] [-Reminders <EventReminder[]>] [-RemoveAllReminders] [-DisableDefaultReminder]
+ [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>]
+ [-UTCStartDateTime <String>] [-UTCEndDateTime <String>] [-PrivateExtendedProperties <Hashtable>]
+ [-SharedExtendedProperties <Hashtable>] [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
 ```
 
 ### AttendeeObjects
 ```
 Update-GSCalendarEvent [-EventId] <String[]> [-CalendarId <String[]>] [-User <String[]>] [-Summary <String>]
- [-Description <String>] [-Attendees <EventAttendee[]>] [-Location <String>] [-EventColor <String>]
- [-DisableReminder] [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>]
- [-EndDate <String>] [-UTCStartDateTime <String>] [-UTCEndDateTime <String>]
- [-PrivateExtendedProperties <Hashtable>] [-SharedExtendedProperties <Hashtable>]
- [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
+ [-Description <String>] [-Attendees <EventAttendee[]>] [-Location <String>] [-Visibility <String>]
+ [-EventColor <String>] [-Reminders <EventReminder[]>] [-RemoveAllReminders] [-DisableDefaultReminder]
+ [-LocalStartDateTime <DateTime>] [-LocalEndDateTime <DateTime>] [-StartDate <String>] [-EndDate <String>]
+ [-UTCStartDateTime <String>] [-UTCEndDateTime <String>] [-PrivateExtendedProperties <Hashtable>]
+ [-SharedExtendedProperties <Hashtable>] [-ExtendedProperties <ExtendedPropertiesData>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -168,6 +168,29 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Visibility
+Visibility of the event.
+
+Possible values are:
+* "default" - Uses the default visibility for events on the calendar.
+This is the default value.
+* "public" - The event is public and event details are visible to all readers of the calendar.
+* "private" - The event is private and only event attendees may view event details.
+* "confidential" - The event is private.
+This value is provided for compatibility reasons.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -EventColor
 Color of the event as seen in Calendar
 
@@ -183,13 +206,46 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -DisableReminder
-When $true, disables inheritance of the default Reminders from the Calendar the event was created on.
+### -Reminders
+A list of reminders to add to this calendar event.
+
+This parameter expects a 'Google.Apis.Calendar.v3.Data.EventReminder\[\]' object type.
+You can create objects of this type easily by using the function 'Add-GSCalendarEventReminder'
+
+```yaml
+Type: EventReminder[]
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -RemoveAllReminders
+If $true, removes all reminder overrides and disables the default reminder inheritance from the calendar that the event is on.
 
 ```yaml
 Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -DisableDefaultReminder
+When $true, disables inheritance of the default Reminders from the Calendar the event was created on.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: DisableReminder
 
 Required: False
 Position: Named

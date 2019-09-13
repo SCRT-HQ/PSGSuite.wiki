@@ -148,7 +148,7 @@ Accept wildcard characters: False
 ```
 
 ### -Force
-{{ Fill Force Description }}
+If $true, overwrites any existing files at the same path.
 
 ```yaml
 Type: SwitchParameter

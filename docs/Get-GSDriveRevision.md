@@ -70,7 +70,7 @@ Accept wildcard characters: False
 ```
 
 ### -OutFilePath
-{{ Fill OutFilePath Description }}
+The path to save the revision to
 
 ```yaml
 Type: String
@@ -102,7 +102,7 @@ Accept wildcard characters: False
 ```
 
 ### -Fields
-The specific fields to returned
+The specific fields to be returned
 
 ```yaml
 Type: String[]
@@ -117,7 +117,7 @@ Accept wildcard characters: False
 ```
 
 ### -Force
-{{ Fill Force Description }}
+If $true, overwrites any existing files at the desired path
 
 ```yaml
 Type: SwitchParameter
@@ -132,7 +132,7 @@ Accept wildcard characters: False
 ```
 
 ### -PageSize
-{{ Fill PageSize Description }}
+The maximum size of each page to return
 
 ```yaml
 Type: Int32
@@ -147,7 +147,7 @@ Accept wildcard characters: False
 ```
 
 ### -Limit
-{{ Fill Limit Description }}
+The maximum amount of objects to return
 
 ```yaml
 Type: Int32

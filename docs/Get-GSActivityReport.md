@@ -86,7 +86,7 @@ Accept wildcard characters: False
 ```
 
 ### -StartTime
-{{ Fill StartTime Description }}
+Return events which occurred after this time
 
 ```yaml
 Type: DateTime

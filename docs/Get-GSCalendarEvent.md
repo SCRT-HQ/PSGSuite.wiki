@@ -34,7 +34,7 @@ This gets the single events on the primary calendar of the Admin for the week of
 ## PARAMETERS
 
 ### -EventId
-{{ Fill EventId Description }}
+The Id of the event to get info for
 
 ```yaml
 Type: String[]
@@ -214,7 +214,8 @@ Accept wildcard characters: False
 ```
 
 ### -PrivateExtendedProperty
-{{ Fill PrivateExtendedProperty Description }}
+Extended properties constraint specified as a hashtable where propertyName=value.
+Matches only private properties.
 
 ```yaml
 Type: Hashtable
@@ -229,7 +230,8 @@ Accept wildcard characters: False
 ```
 
 ### -SharedExtendedProperty
-{{ Fill SharedExtendedProperty Description }}
+Extended properties constraint specified as a hashtable where propertyName=value.
+Matches only shared properties.
 
 ```yaml
 Type: Hashtable

@@ -24,7 +24,7 @@ Removes the 'testingalias.com' domain alias from your account.
 ## PARAMETERS
 
 ### -DomainAliasName
-{{ Fill DomainAliasName Description }}
+Alias of the domain to remove.
 
 ```yaml
 Type: String[]

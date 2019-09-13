@@ -92,7 +92,7 @@ Accept wildcard characters: False
 ```
 
 ### -NoImport
-{{ Fill NoImport Description }}
+If $true, just returns the specified config but does not impart it in the current session.
 
 ```yaml
 Type: SwitchParameter

@@ -247,7 +247,9 @@ Accept wildcard characters: False
 ```
 
 ### -RestParent
-{{ Fill RestParent Description }}
+The resource name of the space to send the message to via REST API call, in the form "spaces".
+
+Example: spaces/AAAAMpdlehY
 
 ```yaml
 Type: String[]
@@ -300,7 +302,7 @@ Accept wildcard characters: False
 ```
 
 ### -BodyPassThru
-{{ Fill BodyPassThru Description }}
+If $true, returns the message body.
 
 ```yaml
 Type: SwitchParameter

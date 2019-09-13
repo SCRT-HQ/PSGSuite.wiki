@@ -109,7 +109,7 @@ Accept wildcard characters: False
 ```
 
 ### -BodyPassThru
-{{ Fill BodyPassThru Description }}
+If $true, returns the message body.
 
 ```yaml
 Type: SwitchParameter
@@ -233,7 +233,7 @@ Accept wildcard characters: False
 ```
 
 ### -UseRest
-{{ Fill UseRest Description }}
+If $true, uses the REST API.
 
 ```yaml
 Type: SwitchParameter

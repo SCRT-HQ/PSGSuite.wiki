@@ -33,7 +33,7 @@ Updates Joe's SendAs settings for his work SendAs alias, including signature and
 ## PARAMETERS
 
 ### -HostName
-{{ Fill HostName Description }}
+The hostname of the SMTP service.
 
 ```yaml
 Type: String

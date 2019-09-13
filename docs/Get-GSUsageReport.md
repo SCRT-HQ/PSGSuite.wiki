@@ -170,7 +170,7 @@ Accept wildcard characters: False
 ```
 
 ### -Flat
-{{ Fill Flat Description }}
+If $true, returns a flattened object for easy parsing.
 
 ```yaml
 Type: SwitchParameter
@@ -185,7 +185,7 @@ Accept wildcard characters: False
 ```
 
 ### -Raw
-{{ Fill Raw Description }}
+If $true, returns the raw, unformatted results.
 
 ```yaml
 Type: SwitchParameter

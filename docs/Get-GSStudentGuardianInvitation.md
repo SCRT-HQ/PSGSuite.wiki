@@ -85,7 +85,13 @@ Accept wildcard characters: False
 ```
 
 ### -States
-{{ Fill States Description }}
+If specified, only results with the specified state values will be returned.
+Otherwise, results with a state of PENDING will be returned.
+
+The State can be one of the following:
+
+* PENDING
+* COMPLETE
 
 ```yaml
 Type: StatesEnum[]

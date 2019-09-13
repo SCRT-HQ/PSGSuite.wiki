@@ -1,7 +1,7 @@
 # New-GoogleService
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Creates a new Google Service object that handles authentication for the scopes specified
 
 ## SYNTAX
 
@@ -10,39 +10,28 @@ New-GoogleService [-Scope] <String[]> [-ServiceType] <String> [[-User] <String>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Creates a new Google Service object that handles authentication for the scopes specified
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+$serviceParams = @{
 ```
 
-{{ Add example description here }}
+Scope       = 'https://www.googleapis.com/auth/admin.reports.audit.readonly'
+    ServiceType = 'Google.Apis.Admin.Reports.reports_v1.ReportsService'
+}
+$service = New-GoogleService @serviceParams
 
 ## PARAMETERS
 
 ### -Scope
-{{ Fill Scope Description }}
+The scope or scopes to build the service with, e.g.
+https://www.googleapis.com/auth/admin.reports.audit.readonly
 
 ```yaml
 Type: String[]
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 0
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ServiceType
-{{ Fill ServiceType Description }}
-
-```yaml
-Type: String
 Parameter Sets: (All)
 Aliases:
 
@@ -53,8 +42,24 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -ServiceType
+The type of service to create, e.g.
+Google.Apis.Admin.Reports.reports_v1.ReportsService
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -User
-{{ Fill User Description }}
+The user to request the service for during the authentication process
 
 ```yaml
 Type: String
@@ -62,8 +67,8 @@ Parameter Sets: (All)
 Aliases: AdminEmail
 
 Required: False
-Position: 2
-Default value: None
+Position: 3
+Default value: $script:PSGSuite.AdminEmail
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -73,11 +78,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
-
 ## OUTPUTS
 
-### System.Object
 ## NOTES
 
 ## RELATED LINKS

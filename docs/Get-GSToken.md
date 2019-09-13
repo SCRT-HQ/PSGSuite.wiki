@@ -29,7 +29,7 @@ $headers = @{
 ## PARAMETERS
 
 ### -Scopes
-{{ Fill Scopes Description }}
+The list of scopes to request the token for
 
 ```yaml
 Type: String[]
@@ -44,7 +44,8 @@ Accept wildcard characters: False
 ```
 
 ### -AdminEmail
-{{ Fill AdminEmail Description }}
+The email address of the user to request the token for.
+This is typically the Admin user.
 
 ```yaml
 Type: String

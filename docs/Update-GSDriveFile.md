@@ -223,7 +223,7 @@ Accept wildcard characters: False
 ```
 
 ### -WritersCanShare
-{{ Fill WritersCanShare Description }}
+If $true, sets Writers Can Share to true on the file.
 
 ```yaml
 Type: SwitchParameter

@@ -40,7 +40,7 @@ Creates a user named John Smith and adds their work address, work phone, login_i
 ## PARAMETERS
 
 ### -CostCenter
-{{ Fill CostCenter Description }}
+The cost center of the users department
 
 ```yaml
 Type: String
@@ -70,7 +70,7 @@ Accept wildcard characters: False
 ```
 
 ### -Department
-{{ Fill Department Description }}
+Department within the organization
 
 ```yaml
 Type: String
@@ -85,7 +85,7 @@ Accept wildcard characters: False
 ```
 
 ### -Description
-{{ Fill Description Description }}
+Description of the organization
 
 ```yaml
 Type: String
@@ -100,7 +100,7 @@ Accept wildcard characters: False
 ```
 
 ### -Domain
-{{ Fill Domain Description }}
+The domain to which the organization belongs to
 
 ```yaml
 Type: String
@@ -115,7 +115,7 @@ Accept wildcard characters: False
 ```
 
 ### -FullTimeEquivalent
-{{ Fill FullTimeEquivalent Description }}
+The full-time equivalent percent within the organization (100000 = 100%).
 
 ```yaml
 Type: Int32
@@ -130,7 +130,8 @@ Accept wildcard characters: False
 ```
 
 ### -Location
-{{ Fill Location Description }}
+Location of the organization.
+This need not be fully qualified address.
 
 ```yaml
 Type: String
@@ -145,7 +146,7 @@ Accept wildcard characters: False
 ```
 
 ### -Name
-{{ Fill Name Description }}
+Name of the organization
 
 ```yaml
 Type: String
@@ -160,7 +161,7 @@ Accept wildcard characters: False
 ```
 
 ### -Primary
-{{ Fill Primary Description }}
+If it is the user's primary organization
 
 ```yaml
 Type: SwitchParameter
@@ -175,7 +176,7 @@ Accept wildcard characters: False
 ```
 
 ### -Symbol
-{{ Fill Symbol Description }}
+Symbol of the organization
 
 ```yaml
 Type: String
@@ -190,7 +191,7 @@ Accept wildcard characters: False
 ```
 
 ### -Title
-{{ Fill Title Description }}
+Title (designation) of the user in the organization
 
 ```yaml
 Type: String
